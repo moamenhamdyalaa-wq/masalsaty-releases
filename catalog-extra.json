@@ -331,6 +331,132 @@
    "comp": "الدوري التركي — ملخص",
    "youtube": "EosnPXBFZ0Y",
    "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-asko-ahly-caf",
+   "title": "Asko de Cara vs Al Ahly",
+   "teams": "أسكو دي كارا × الأهلي",
+   "date": "2026-12-06",
+   "comp": "كأس الكونفدرالية الأفريقية — ملخص",
+   "youtube": "PWiC0iMKeME",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-horoya-pyramids-caf",
+   "title": "Horoya vs Pyramids",
+   "teams": "حوريا كوناكري × بيراميدز",
+   "date": "2026-12-06",
+   "comp": "دوري أبطال أفريقيا — ملخص",
+   "youtube": "Yws06XpQiBI",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-salah-goal-corum",
+   "title": "هدف محمد صلاح أمام تشوروم",
+   "teams": "طرابزون سبور × تشوروم",
+   "date": "2026-12-06",
+   "comp": "الدوري التركي — هدف",
+   "youtube": "PpI_Lp9pkeE",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-marseille-nice",
+   "title": "Marseille vs Nice",
+   "teams": "مارسيليا × نيس",
+   "date": "2026-12-06",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "ag7YjF0Job8",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-trabzonspor-corum",
+   "title": "Trabzonspor vs Çorum",
+   "teams": "طرابزون سبور × تشوروم",
+   "date": "2026-12-06",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "MTO6g_N4Z3o",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-tersana-entag-harby",
+   "title": "الترسانة 1-0 الإنتاج الحربي",
+   "teams": "الترسانة × الإنتاج الحربي",
+   "date": "2026-12-04",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "OsfEM55Ni6Q",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-baladeya-mahalla-dairut",
+   "title": "بلدية المحلة 1-0 ديروط",
+   "teams": "بلدية المحلة × ديروط",
+   "date": "2026-12-04",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "aXN5zjGbA1w",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-talaa-geish-ittihad",
+   "title": "طلائع الجيش 1-1 الاتحاد السكندري",
+   "teams": "طلائع الجيش × الاتحاد السكندري",
+   "date": "2026-12-03",
+   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+   "youtube": "TwPRQ134kmY",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-farco-ismaily",
+   "title": "فاركو 2-0 الإسماعيلي",
+   "teams": "فاركو × الإسماعيلي",
+   "date": "2026-12-03",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "kqYtXZQRDTw",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-mansoura-sikka-hadid",
+   "title": "المنصورة 2-2 السكة الحديد",
+   "teams": "المنصورة × السكة الحديد",
+   "date": "2026-12-03",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "gFVczip7MI0",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-petrol-assiut-mokawloon",
+   "title": "بترول أسيوط 0-2 المقاولون العرب",
+   "teams": "بترول أسيوط × المقاولون العرب",
+   "date": "2026-12-03",
+   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+   "youtube": "oIstfeGA3RA",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-ceramica-mahalla",
+   "title": "سيراميكا كليوباترا 3-0 غزل المحلة",
+   "teams": "سيراميكا كليوباترا × غزل المحلة",
+   "date": "2026-12-02",
+   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+   "youtube": "ypImsVI8M7Y",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-gouna-sharqia-enppi",
+   "title": "الجونة 0-2 الشرقية إنبي",
+   "teams": "الجونة × الشرقية إنبي",
+   "date": "2026-12-02",
+   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+   "youtube": "wbl1YQhMyog",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zed-wadi-degla",
+   "title": "زد 1-1 وادي دجلة",
+   "teams": "زد × وادي دجلة",
+   "date": "2026-12-02",
+   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+   "youtube": "HegUxSvdHSE",
+   "channel": "kora plus"
   }
  ]
 }
