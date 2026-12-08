@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.14",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.14/1-masalsaty-35.apk",
-  "notes": "روابطي بقت تفتح جوه التطبيق: متصفح داخلي بشريط رجوع وزرار ملء الشاشة، ولينك يوتيوب بيلعب جوه التطبيق"
+  "versionCode": 26,
+  "versionName": "2.15",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.15/1-masalsaty-36.apk",
+  "notes": "إصلاح: كل كارت في كل قسم بقى بيفتح (أفلام أجنبي كانت مش بتفتح). شريط التحديث بقى من غير كاش + زرار النسخة للتحقق اليدوي"
 }
