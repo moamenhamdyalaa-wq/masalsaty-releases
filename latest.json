@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "2.23",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.23/masalsaty-2.23.apk",
-  "notes": "إصلاح سبب توقف التطبيق عند فتح القنوات (مكتبة androidx.collection كانت ناقصة)، مع فحص تلقائي في البناء يمنع تكراره."
+  "versionCode": 35,
+  "versionName": "2.24",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.24/masalsaty-2.24.apk",
+  "notes": "إعدادات جوه المشغل المباشر (مقاس الصورة، الديكودر، التبطين، اختيار الصوت، إعادة تحميل البث)، ملء شاشة حقيقي مع مقاس ملء افتراضي، الشاشة بتفضل مفتوحة أثناء التشغيل، وقفل شاشة يمنع اللمس الغلط."
 }
