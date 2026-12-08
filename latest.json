@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "2.24",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.24/masalsaty-2.24.apk",
-  "notes": "إعدادات جوه المشغل المباشر (مقاس الصورة، الديكودر، التبطين، اختيار الصوت، إعادة تحميل البث)، ملء شاشة حقيقي مع مقاس ملء افتراضي، الشاشة بتفضل مفتوحة أثناء التشغيل، وقفل شاشة يمنع اللمس الغلط."
+  "versionCode": 36,
+  "versionName": "2.25",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.25/masalsaty-2.25.apk",
+  "notes": "شريط التحكم العلوي بقى بيختفي ويظهر مع الأزرار في طبقة واحدة، ومفيش أي كتابة فوق الفيديو (أيقونات بس). نفس المعالجة في مشغل الفيديو، مع إعدادات المشغل وملء الشاشة والقفل."
 }
