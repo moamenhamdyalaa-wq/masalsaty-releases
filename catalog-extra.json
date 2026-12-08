@@ -252,6 +252,46 @@
       "duration": 10069,
       "channel": "EMPC TV",
       "description": "فيلم بطولة دينا، دراما."
+    },
+    {
+      "id": "fm-ury446nsr5q",
+      "title": "فيلم عشماوي ضد عشماوي",
+      "youtube": "uRY446NSR5Q",
+      "duration": 5488,
+      "channel": "ماسبيرو دراما",
+      "description": "فيلم من أرشيف ماسبيرو دراما"
+    },
+    {
+      "id": "fm-inpnsu34tzg",
+      "title": "فيلم لصوص خمس نجوم Five Star Thieves Movie",
+      "youtube": "Inpnsu34tzg",
+      "duration": 4913,
+      "channel": "ماسبيرو دراما",
+      "description": "فيلم من أرشيف ماسبيرو دراما"
+    },
+    {
+      "id": "fm-2a6tlkxc1-0",
+      "title": "من روائع السينما المصريه الفيلم المصري الحرام",
+      "youtube": "2a6TlKXc1-0",
+      "duration": 5793,
+      "channel": "ماسبيرو زمان",
+      "description": "فيلم من أرشيف ماسبيرو زمان"
+    },
+    {
+      "id": "fm-65a-tzeffd8",
+      "title": "افلام مصريه قديمه جدا الفيلم النادر المتسول بطولة عادل إمام وهياتم",
+      "youtube": "65a-TZeffD8",
+      "duration": 7366,
+      "channel": "ماسبيرو زمان",
+      "description": "فيلم من أرشيف ماسبيرو زمان"
+    },
+    {
+      "id": "fm-ghz0gnptijq",
+      "title": "افلام مصريه قديمه البحث عن المتاعب الفنان عادل امام",
+      "youtube": "GHz0gNptijQ",
+      "duration": 6599,
+      "channel": "ماسبيرو زمان",
+      "description": "فيلم من أرشيف ماسبيرو زمان"
     }
   ],
   "live": [
@@ -953,6 +993,53 @@
       "youtube": "a9wj4pau4zM",
       "channel": "beIN SPORTS",
       "external": true
+    }
+  ],
+  "specials": [
+    {
+      "id": "sp-aou4qorxpnq",
+      "title": "مسرحية غربة بطولة دريد لحام ونهاد قلعي - نسخة محسّنة بالذكاء الاصطناعي",
+      "guest": "مسرحية كاملة",
+      "youtube": "AoU4QORXpnQ",
+      "duration": 9704,
+      "channel": "القناة الرسمية للفنان دريد لحام",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-zyejemqmxqq",
+      "title": "مسرحية كامل ابتسم - مسرح مصر",
+      "guest": "مسرحية كاملة",
+      "youtube": "zyejEMqMXQQ",
+      "duration": 5804,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-8eenpdank7w",
+      "title": "مسرحية ضيعة تشرين بطولة دريد لحام ونهاد قلعي - دقة محسّنة بالذكاء الاصطناعي",
+      "guest": "مسرحية كاملة",
+      "youtube": "8eEnPDAnK7w",
+      "duration": 8616,
+      "channel": "القناة الرسمية للفنان دريد لحام",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-aoqvtevgom4",
+      "title": "مسرحية صعيدي فوق صفيح ساخن | مسرح مصر",
+      "guest": "مسرحية كاملة",
+      "youtube": "AoqvTevGoM4",
+      "duration": 4340,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-zld6apat9d8",
+      "title": "مسرحية المغامرون | مسرح مصر",
+      "guest": "مسرحية كاملة",
+      "youtube": "Zld6aPAT9d8",
+      "duration": 5284,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
     }
   ]
 }
