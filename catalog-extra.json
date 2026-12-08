@@ -583,6 +583,376 @@
       "comp": "الدوري المصري — الجولة 10",
       "youtube": "hUhJFYGgFNo",
       "channel": "kora plus"
+    },
+    {
+      "id": "sp-bein-uitlz-ncnrm",
+      "title": "ملخص مباراة الهلال والعين | دوري أبطال آسيا للنخبة - الجولة السادسة",
+      "teams": "الهلال والعين",
+      "date": "2026-12-07",
+      "comp": "دوري أبطال آسيا للنخبة",
+      "youtube": "uitLZ-NCnrM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-wl6wlavvdgs",
+      "title": "ملخص مباراة السد والقوة الجوية | دوري أبطال آسيا للنخبة - الجولة السادسة",
+      "teams": "السد والقوة الجوية",
+      "date": "2026-12-07",
+      "comp": "دوري أبطال آسيا للنخبة",
+      "youtube": "WL6wlavvdGs",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-vaavi-ofjru",
+      "title": "ملخص مباراة أتليتيكو مدريد وريال بيتيس | الدوري الإسباني - الجولة 15",
+      "teams": "أتليتيكو مدريد وريال بيتيس",
+      "date": "2026-12-06",
+      "comp": "الدوري الإسباني",
+      "youtube": "VAAvI-oFjrU",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-acz_asyu9os",
+      "title": "ملخص مباراة إف سي نواذيبو الموريتاني والترجي التونسي | دوري أبطال إفريقيا - الجولة 2",
+      "teams": "إف سي نواذيبو الموريتاني والترجي التونسي",
+      "date": "2026-12-06",
+      "comp": "دوري أبطال إفريقيا",
+      "youtube": "ACz_asyU9Os",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-iirkavmp2cg",
+      "title": "ملخص مباراة طرابزون سبور وتشوروم | الدوري التركي - الجولة 14",
+      "teams": "طرابزون سبور وتشوروم",
+      "date": "2026-12-06",
+      "comp": "الدوري التركي",
+      "youtube": "iIRkaVmP2Cg",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-nntd4hls3hk",
+      "title": "ملخص مباراة أسكو دي كارا والأهلي المصري | كأس الاتحاد الإفريقي - الجولة 2",
+      "teams": "أسكو دي كارا والأهلي المصري",
+      "date": "2026-12-06",
+      "comp": "كأس الاتحاد الإفريقي",
+      "youtube": "nntd4hLS3Hk",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-6wce6yumzuq",
+      "title": "ملخص مباراة توتنهام وأرسنال | الدوري الإنجليزي الممتاز - الجولة 14",
+      "teams": "توتنهام وأرسنال",
+      "date": "2026-12-06",
+      "comp": "الدوري الإنجليزي الممتاز",
+      "youtube": "6WcE6yumzUQ",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-jz5n8f8skh0",
+      "title": "ملخص مباراة أتلتيك بلباو وريال مدريد | الدوري الإسباني - الجولة 15",
+      "teams": "أتلتيك بلباو وريال مدريد",
+      "date": "2026-12-06",
+      "comp": "الدوري الإسباني",
+      "youtube": "jz5n8F8sKh0",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-kvjacu4xlus",
+      "title": "ملخص مباراة الأردن والمغرب (2-3) | كأس العرب FIFA قطر 2025™ - النهائي",
+      "teams": "الأردن والمغرب (2-3)",
+      "date": "قبل 11 شهرًا",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "KvJAcU4xlUs",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ydfnm_qck9a",
+      "title": "ملخص مباراة المغرب والإمارات (3-0) | كأس العرب FIFA قطر 2025™ - الدور النصف النهائي",
+      "teams": "المغرب والإمارات (3-0)",
+      "date": "قبل 11 شهرًا",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "YDfnM_QCK9A",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein--7mlwixrnmm",
+      "title": "ملخص مباراة تونس وسوريا (0-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "تونس وسوريا (0-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "-7mlwixrnMM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ycgq8ybcuku",
+      "title": "ملخص مباراة مصر والأردن (0-3) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "مصر والأردن (0-3)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "Ycgq8YbcUKU",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-xsakpelgdp8",
+      "title": "ملخص مباراة البحرين والجزائر (1-5) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "البحرين والجزائر (1-5)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "XsakpelGDP8",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ponf4dmfmkm",
+      "title": "ملخص مباراة فلسطين والسعودية (1-2) | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
+      "teams": "فلسطين والسعودية (1-2)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "PoNf4DmFmkM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-uufiz4e14is",
+      "title": "ملخص مباراة الكويت والأردن (1-3) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "uufiZ4E14Is",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-jgogmtf3_r8",
+      "title": "ملخص مباراة الأردن والإمارات (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "الأردن والإمارات (2-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "jgOGMTf3_R8",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-3tgruga2bs4",
+      "title": "ملخص مباراة سوريا وقطر (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "3tGRUgA2Bs4",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-qdnrs6cxrli",
+      "title": "ملخص مباراة سوريا وفلسطين (0-0) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "سوريا وفلسطين (0-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "QdNRS6cXrLI",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-snjspxneppq",
+      "title": "ملخص مباراة الأردن والعراق (1-0) | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
+      "teams": "الأردن والعراق (1-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "sNjSPXneppQ",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-jshm7yjoic4",
+      "title": "ملخص مباراة فلسطين وتونس (2-2) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "jShM7yJOIc4",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-0oz0n9vqjhk",
+      "title": "ملخص مباراة الجزائر والإمارات | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
+      "teams": "الجزائر والإمارات",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "0oZ0N9vQjhk",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ppt1-4c3t3u",
+      "title": "ملخص مباراة السعودية والأردن (0-1) | كأس العرب FIFA قطر 2025™ - الدور النصف النهائي",
+      "teams": "السعودية والأردن (0-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "PPt1-4c3t3U",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-609j_eqsv2o",
+      "title": "ملخص مباراة جزر القمر والسعودية (1-3) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "609j_eqSV2o",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-uxvaqj-rqpi",
+      "title": "ملخص مباراة السعودية وعُمان (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "UXVAQj-rqPI",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-o1xhe1n2i78",
+      "title": "ملخص مباراة السودان والعراق (0-2) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "السودان والعراق (0-2)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "o1XhE1N2i78",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-99f4izl3fvs",
+      "title": "ملخص مباراة المغرب وسوريا (1-0) | | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
+      "teams": "المغرب وسوريا (1-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "99F4izl3fvs",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-qmw_fo6_9ys",
+      "title": "ملخص مباراة الإمارات ومصر (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "الإمارات ومصر (1-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "qMW_FO6_9ys",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-hm1x5p9g30s",
+      "title": "ملخص مباراة عُمان والمغرب (0-0) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "عُمان والمغرب (0-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "Hm1x5P9g30s",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-_p8grsvu7ya",
+      "title": "ملخص مباراة المغرب والسعودية (1-0) | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "المغرب والسعودية (1-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "_P8GrsVu7yA",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-rpabgwtaqhm",
+      "title": "ملخص مباراة مصر والكويت (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "RPAbGwTAQhM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-jlhp0shj7_4",
+      "title": "ملخص مباراة عُمان وجزر القمر (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "عُمان وجزر القمر (2-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "jlHp0sHJ7_4",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-hky7mvyyrga",
+      "title": "ملخص مباراة الإمارات والكويت (3-1) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "الإمارات والكويت (3-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "HKY7MvYyRGA",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-c3uh2ts-ehm",
+      "title": "ملخص مباراة المغرب وجزر القمر (3-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "المغرب وجزر القمر (3-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "c3UH2TS-EhM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-f3btzqlndqk",
+      "title": "ملخص مباراة الجزائر والعراق (2-0) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "الجزائر والعراق (2-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "f3BTzqlNDqk",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ml0mjadcyry",
+      "title": "ملخص مباراة قطر وتونس (0-3) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "قطر وتونس (0-3)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "ml0mJAdcyRY",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-z2zdvbc10u0",
+      "title": "ملخص مباراة الجزائر والسودان (0-0) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "z2ZdVbC10U0",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-a9wj4pau4zm",
+      "title": "ملخص مباراة العراق والبحرين (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "a9wj4pau4zM",
+      "channel": "beIN SPORTS",
+      "external": true
     }
   ]
 }
