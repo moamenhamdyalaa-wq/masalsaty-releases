@@ -217,5 +217,52 @@
    "category": "دينية",
    "youtube": "IsJTAdC3-Jw"
   }
+ ],
+ "sports": [
+  {
+   "id": "sp-zamalek-ahly-r26",
+   "title": "الزمالك 0-3 الأهلي",
+   "teams": "الزمالك × الأهلي",
+   "date": "2026-05-02",
+   "comp": "الدوري المصري — الجولة 26",
+   "youtube": "tkhjJXANAO4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-ahly-goals",
+   "title": "أهداف الزمالك 0-3 الأهلي",
+   "teams": "الزمالك × الأهلي",
+   "date": "2026-05-01",
+   "comp": "الدوري المصري — الجولة 26",
+   "youtube": "msxCR_1Csf4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-ahly-2024",
+   "title": "الزمالك 2-1 الأهلي",
+   "teams": "الزمالك × الأهلي",
+   "date": "2024-04-15",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "hUhJFYGgFNo",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-marseille-strasbourg",
+   "title": "Marseille vs Strasbourg",
+   "teams": "مارسيليا × ستراسبورج",
+   "date": "2026-08-22",
+   "comp": "Ligue 1 — ملخص ممتد",
+   "youtube": "d9rKKsvjv7I",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-galatasary-corum",
+   "title": "Galatasaray vs Çorum FK",
+   "teams": "جالطة سراي × تشوروم",
+   "date": "2026-08-14",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "EosnPXBFZ0Y",
+   "channel": "beIN SPORTS USA"
+  }
  ]
 }
