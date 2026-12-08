@@ -284,62 +284,6 @@
       "name": "قناة القرآن الكريم",
       "category": "دينية",
       "youtube": "IsJTAdC3-Jw"
-    },
-    {
-      "id": "lv-aghapy",
-      "name": "أغابي TV",
-      "category": "دينية",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",
-      "hls": "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8"
-    },
-    {
-      "id": "lv-ghad",
-      "name": "الغد",
-      "category": "أخبار",
-      "logo": "https://i.imgur.com/ga6NXb9.png",
-      "hls": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8"
-    },
-    {
-      "id": "lv-alfath",
-      "name": "الفتح سنّة",
-      "category": "دينية",
-      "logo": "https://i.imgur.com/7VYJStp.png",
-      "hls": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8"
-    },
-    {
-      "id": "lv-atvsat",
-      "name": "ATV سات",
-      "category": "دينية",
-      "logo": "https://i.imgur.com/pwM5txv.png",
-      "hls": "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8"
-    },
-    {
-      "id": "lv-beshara",
-      "name": "البشارة TV",
-      "category": "دينية",
-      "logo": "https://i.imgur.com/b0Wx7pE.png",
-      "hls": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8"
-    },
-    {
-      "id": "lv-koogi",
-      "name": "كوجي TV",
-      "category": "دينية",
-      "logo": "https://i.imgur.com/zojMTP9.png",
-      "hls": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
-    },
-    {
-      "id": "lv-mbcdrama",
-      "name": "MBC مصر دراما",
-      "category": "دراما",
-      "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
-      "hls": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
-    },
-    {
-      "id": "lv-mekameleen",
-      "name": "مكملين",
-      "category": "أخبار",
-      "logo": "https://i.imgur.com/q7iVchl.png",
-      "hls": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8"
     }
   ],
   "sports": [
