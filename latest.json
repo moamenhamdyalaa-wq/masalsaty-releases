@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.15",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.15/1-masalsaty-36.apk",
-  "notes": "إصلاح: كل كارت في كل قسم بقى بيفتح (أفلام أجنبي كانت مش بتفتح). شريط التحديث بقى من غير كاش + زرار النسخة للتحقق اليدوي"
+  "versionCode": 27,
+  "versionName": "2.16",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.16/3-masalsaty-38.apk",
+  "notes": "تاب الأفلام بثلاث أقسام: أجنبي، عربية، قصيرة (16 فيلم قصير مصري). وإصلاح فشل تثبيت التحديث."
 }
