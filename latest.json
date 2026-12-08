@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.21",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.21/masalsaty-2.21.apk",
-  "notes": "المشغّل بقى يشغّل قنوات MPEG-TS المباشرة اللي من غير امتداد، وشاشة الخطأ بقت تقول السبب الحقيقي (كود السيرفر أو كود المشغّل)."
+  "versionCode": 33,
+  "versionName": "2.22",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.22/masalsaty-2.22.apk",
+  "notes": "المشغّل بقى ما يقفلش التطبيق: أي خطأ يظهر على شاشة الخطأ بسبب مقروء، مع مسار MPEG-TS أوضح وتراجع تلقائي لـHLS."
 }
