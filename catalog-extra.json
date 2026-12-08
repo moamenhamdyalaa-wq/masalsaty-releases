@@ -184,6 +184,74 @@
    "channel": "دراما كلاسيك",
    "description": "من أفلام التليفزيون الكلاسيكية.",
    "year": 1987
+  },
+  {
+   "id": "fm-safi",
+   "title": "صافي",
+   "youtube": "2UVlNAfj5OY",
+   "duration": 6650,
+   "channel": "EMPC TV",
+   "description": "فيلم بطولة دينا، عرض أول على يوتيوب."
+  },
+  {
+   "id": "fm-8-percent",
+   "title": "8%",
+   "youtube": "ALIt3wuchtY",
+   "duration": 6122,
+   "channel": "EMPC TV",
+   "description": "أوكا وأورتيجا في فيلم كوميدي.",
+   "year": 2013
+  },
+  {
+   "id": "fm-el-zawga-el-taysha",
+   "title": "الزوجة الطائشة",
+   "youtube": "EVOB2tekRUY",
+   "duration": 4233,
+   "channel": "ماسبيرو دراما",
+   "description": "تمثيلية تليفزيونية من أرشيف ماسبيرو."
+  },
+  {
+   "id": "fm-el-ragol-el-monaseb",
+   "title": "الرجل المناسب",
+   "youtube": "XwbgnJvrGUs",
+   "duration": 4206,
+   "channel": "ماسبيرو دراما",
+   "description": "تمثيلية تليفزيونية من أرشيف ماسبيرو."
+  },
+  {
+   "id": "fm-el-taqm-el-modahhab",
+   "title": "الطقم المدهب",
+   "youtube": "_bw_FrHYOc8",
+   "duration": 5317,
+   "channel": "ماسبيرو دراما",
+   "description": "فيلم عربي من أرشيف ماسبيرو.",
+   "year": 1990
+  },
+  {
+   "id": "fm-kan-yom-hobak",
+   "title": "كان يوم حبك",
+   "youtube": "Q31PrA0f5gA",
+   "duration": 5693,
+   "channel": "EMPC TV",
+   "description": "خالد سليم وداليا البحيري في فيلم رومانسي.",
+   "year": 2004
+  },
+  {
+   "id": "fm-enta-omri",
+   "title": "انت عمري",
+   "youtube": "fVspGNOWhVg",
+   "duration": 7509,
+   "channel": "EMPC TV",
+   "description": "هاني سلامة ونيللي كريم في فيلم رومانسي.",
+   "year": 2005
+  },
+  {
+   "id": "fm-el-madi",
+   "title": "الماضي",
+   "youtube": "CLszDxz9FSE",
+   "duration": 10069,
+   "channel": "EMPC TV",
+   "description": "فيلم بطولة دينا، دراما."
   }
  ],
  "live": [
