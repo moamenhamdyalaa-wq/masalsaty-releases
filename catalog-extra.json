@@ -288,51 +288,6 @@
  ],
  "sports": [
   {
-   "id": "sp-zamalek-ahly-r26",
-   "title": "الزمالك 0-3 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2026-05-02",
-   "comp": "الدوري المصري — الجولة 26",
-   "youtube": "tkhjJXANAO4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ahly-goals",
-   "title": "أهداف الزمالك 0-3 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2026-05-01",
-   "comp": "الدوري المصري — الجولة 26",
-   "youtube": "msxCR_1Csf4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ahly-2024",
-   "title": "الزمالك 2-1 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2024-04-15",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "hUhJFYGgFNo",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-marseille-strasbourg",
-   "title": "Marseille vs Strasbourg",
-   "teams": "مارسيليا × ستراسبورج",
-   "date": "2026-08-22",
-   "comp": "Ligue 1 — ملخص ممتد",
-   "youtube": "d9rKKsvjv7I",
-   "channel": "beIN SPORTS USA"
-  },
-  {
-   "id": "sp-galatasary-corum",
-   "title": "Galatasaray vs Çorum FK",
-   "teams": "جالطة سراي × تشوروم",
-   "date": "2026-08-14",
-   "comp": "الدوري التركي — ملخص",
-   "youtube": "EosnPXBFZ0Y",
-   "channel": "beIN SPORTS USA"
-  },
-  {
    "id": "sp-asko-ahly-caf",
    "title": "Asko de Cara vs Al Ahly",
    "teams": "أسكو دي كارا × الأهلي",
@@ -375,6 +330,33 @@
    "date": "2026-12-06",
    "comp": "الدوري التركي — ملخص",
    "youtube": "MTO6g_N4Z3o",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-strasbourg-lorient",
+   "title": "Strasbourg vs Lorient",
+   "teams": "ستراسبورج × لوريان",
+   "date": "2026-12-06",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "Q9lPKYdv_Is",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-rennes-brest",
+   "title": "Rennes vs Brest",
+   "teams": "رين × بريست",
+   "date": "2026-12-06",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "V1gW9galvTE",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-toulouse-psg",
+   "title": "Toulouse vs Paris Saint-Germain",
+   "teams": "تولوز × باريس سان جيرمان",
+   "date": "2026-12-05",
+   "comp": "الدوري الفرنسي — ملخص ممتد",
+   "youtube": "WvTL2sKo1U4",
    "channel": "beIN SPORTS USA"
   },
   {
@@ -456,6 +438,249 @@
    "date": "2026-12-02",
    "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
    "youtube": "HegUxSvdHSE",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-pyramids-future-goals",
+   "title": "أهداف بيراميدز 4-2 مودرن فيوتشر",
+   "teams": "بيراميدز × مودرن فيوتشر",
+   "date": "2026-12-01",
+   "comp": "كأس عاصمة مصر — الجولة 3",
+   "youtube": "L9j4u6BJOfY",
+   "channel": "ON Sport"
+  },
+  {
+   "id": "sp-psg-lorient",
+   "title": "Paris Saint-Germain vs Lorient",
+   "teams": "باريس سان جيرمان × لوريان",
+   "date": "2026-11-29",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "-U72bGdXzrw",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-ahly-pyramids-r9",
+   "title": "الأهلي 0-2 بيراميدز",
+   "teams": "الأهلي × بيراميدز",
+   "date": "2026-11-23",
+   "comp": "الدوري المصري — الجولة 9",
+   "youtube": "FV-v8quQ-io",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-gouna-zamalek-r9",
+   "title": "الجونة 1-2 الزمالك",
+   "teams": "الجونة × الزمالك",
+   "date": "2026-11-23",
+   "comp": "الدوري المصري — الجولة 9",
+   "youtube": "VO0iiTWfVP8",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-trabzonspor-eyupspor",
+   "title": "Trabzonspor vs Eyupspor",
+   "teams": "طرابزون سبور × أيوب سبور",
+   "date": "2026-11-22",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "JBhP4JlOObg",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-ahly-sikka-cup",
+   "title": "الأهلي 3-0 السكة الحديد",
+   "teams": "الأهلي × السكة الحديد",
+   "date": "2026-11-07",
+   "comp": "كأس مصر — دور الـ32",
+   "youtube": "0UmvKSIdELY",
+   "channel": "Sports United"
+  },
+  {
+   "id": "sp-ceramica-zed-goals",
+   "title": "أهداف سيراميكا كليوباترا 2-1 زد",
+   "teams": "سيراميكا كليوباترا × زد",
+   "date": "2026-10-31",
+   "comp": "دوري ORA — الجولة 8",
+   "youtube": "N6nlIjXBL6M",
+   "channel": "ON Sport"
+  },
+  {
+   "id": "sp-ahly-modern-r8",
+   "title": "الأهلي 0-1 مودرن سبورت",
+   "teams": "الأهلي × مودرن سبورت",
+   "date": "2026-10-29",
+   "comp": "دوري ORA — الجولة 8",
+   "youtube": "AN0j70b5JQs",
+   "channel": "ON Sport"
+  },
+  {
+   "id": "sp-zamalek-mokawloon-r8",
+   "title": "الزمالك 2-1 المقاولون العرب",
+   "teams": "الزمالك × المقاولون العرب",
+   "date": "2026-10-28",
+   "comp": "الدوري المصري — الجولة 8",
+   "youtube": "OL4KgkwDlZA",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-assiut-zamalek-r7",
+   "title": "بترول أسيوط 0-1 الزمالك",
+   "teams": "بترول أسيوط × الزمالك",
+   "date": "2026-10-20",
+   "comp": "الدوري المصري — الجولة 7",
+   "youtube": "NMJQBR7r0Q8",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-smouha-ceramica-goals",
+   "title": "أهداف سموحة 0-2 سيراميكا كليوباترا",
+   "teams": "سموحة × سيراميكا كليوباترا",
+   "date": "2026-09-08",
+   "comp": "الدوري المصري — الجولة 4",
+   "youtube": "FRNdzwTIX74",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-suez-masry-goals",
+   "title": "أهداف منتخب السويس بتروجت 2-1 المصري",
+   "teams": "منتخب السويس بتروجت × المصري",
+   "date": "2026-09-07",
+   "comp": "الدوري المصري — الجولة 4",
+   "youtube": "Y-1rg5YKKVQ",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-ittihad-assiut-r4",
+   "title": "الاتحاد السكندري 1-0 بترول أسيوط",
+   "teams": "الاتحاد السكندري × بترول أسيوط",
+   "date": "2026-09-07",
+   "comp": "دوري ORA — الجولة 4",
+   "youtube": "5rEFe14M9d4",
+   "channel": "Sports United"
+  },
+  {
+   "id": "sp-round3-goals",
+   "title": "جميع أهداف الجولة 3",
+   "teams": "الدوري المصري",
+   "date": "2026-09-05",
+   "comp": "الدوري المصري — الجولة 3",
+   "youtube": "VSV5k9yBJH8",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-suez-r3",
+   "title": "الزمالك 2-1 منتخب السويس بتروجت",
+   "teams": "الزمالك × منتخب السويس بتروجت",
+   "date": "2026-08-31",
+   "comp": "الدوري المصري — الجولة 3",
+   "youtube": "QLXoo9dTjp4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-masry-pyramids-r3",
+   "title": "المصري 0-1 بيراميدز",
+   "teams": "المصري × بيراميدز",
+   "date": "2026-08-31",
+   "comp": "دوري ORA — الجولة 3",
+   "youtube": "6xcBMk7wpYQ",
+   "channel": "Sports United"
+  },
+  {
+   "id": "sp-mokawloon-masry-goals",
+   "title": "أهداف المقاولون العرب 2-3 المصري",
+   "teams": "المقاولون العرب × المصري",
+   "date": "2026-08-27",
+   "comp": "دوري ORA — الجولة 2",
+   "youtube": "N155mEuF4bE",
+   "channel": "ON Sport"
+  },
+  {
+   "id": "sp-ahly-sharqia-r1",
+   "title": "الأهلي 3-2 الشرقية إنبي",
+   "teams": "الأهلي × الشرقية إنبي",
+   "date": "2026-08-23",
+   "comp": "الدوري المصري — الجولة 1",
+   "youtube": "9OcELOXQg2c",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-ceramica-qanah-goals",
+   "title": "أهداف سيراميكا كيلوباترا 2-1 القناة",
+   "teams": "سيراميكا كيلوباترا × القناة",
+   "date": "2026-08-23",
+   "comp": "دوري ORA — الجولة 1",
+   "youtube": "3Xid8kijkFc",
+   "channel": "ON Sport"
+  },
+  {
+   "id": "sp-marseille-strasbourg",
+   "title": "Marseille vs Strasbourg",
+   "teams": "مارسيليا × ستراسبورج",
+   "date": "2026-08-22",
+   "comp": "Ligue 1 — ملخص ممتد",
+   "youtube": "d9rKKsvjv7I",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-mahalla-pyramids-r1",
+   "title": "غزل المحلة 0-3 بيراميدز",
+   "teams": "غزل المحلة × بيراميدز",
+   "date": "2026-08-22",
+   "comp": "الدوري المصري — الجولة 1",
+   "youtube": "UgdSPZ1XtUM",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-mahalla-pyramids-goals",
+   "title": "أهداف غزل المحلة 0-3 بيراميدز",
+   "teams": "غزل المحلة × بيراميدز",
+   "date": "2026-08-22",
+   "comp": "الدوري المصري — الجولة 1",
+   "youtube": "JxDy5OgICrU",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-ittihad-r1",
+   "title": "الزمالك 0-0 الاتحاد السكندري",
+   "teams": "الزمالك × الاتحاد السكندري",
+   "date": "2026-08-21",
+   "comp": "الدوري المصري — الجولة 1",
+   "youtube": "HeRmcdc98fc",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-galatasary-corum",
+   "title": "Galatasaray vs Çorum FK",
+   "teams": "جالطة سراي × تشوروم",
+   "date": "2026-08-14",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "EosnPXBFZ0Y",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-zamalek-ahly-r26",
+   "title": "الزمالك 0-3 الأهلي",
+   "teams": "الزمالك × الأهلي",
+   "date": "2026-05-02",
+   "comp": "الدوري المصري — الجولة 26",
+   "youtube": "tkhjJXANAO4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-ahly-goals",
+   "title": "أهداف الزمالك 0-3 الأهلي",
+   "teams": "الزمالك × الأهلي",
+   "date": "2026-05-01",
+   "comp": "الدوري المصري — الجولة 26",
+   "youtube": "msxCR_1Csf4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-ahly-2024",
+   "title": "الزمالك 2-1 الأهلي",
+   "teams": "الزمالك × الأهلي",
+   "date": "2024-04-15",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "hUhJFYGgFNo",
    "channel": "kora plus"
   }
  ]
