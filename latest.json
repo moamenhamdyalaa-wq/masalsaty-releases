@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.18",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.18/1-masalsaty.apk",
-  "notes": "قسم OSN+ جديد: ٢٥ عنوان ببوسترات رسمية، الكارت يفتح صفحة OSN+ أو تطبيق OSN+ — المشاهدة محتاجة اشتراكك. + حماية المتصفح الداخلي."
+  "versionCode": 30,
+  "versionName": "2.19",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.19/masalsaty-2.19.apk",
+  "notes": "تحديث أمان لروابط التحديث والتنزيل، وتشغيل مباشر لملفات MP4 و MKV و WEBM جوه المشغّل، وتنظيف الكتالوج."
 }
