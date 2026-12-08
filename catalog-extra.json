@@ -291,6 +291,104 @@
    "category": "رياضة",
    "youtube": "ekMxMIexsJ8",
    "external": true
+  },
+  {
+   "id": "lv-aghapy",
+   "name": "أغابي TV",
+   "category": "دينية",
+   "logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",
+   "hls": "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8"
+  },
+  {
+   "id": "lv-ghad",
+   "name": "الغد",
+   "category": "أخبار",
+   "logo": "https://i.imgur.com/ga6NXb9.png",
+   "hls": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8"
+  },
+  {
+   "id": "lv-alfath",
+   "name": "الفتح سنّة",
+   "category": "دينية",
+   "logo": "https://i.imgur.com/7VYJStp.png",
+   "hls": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8"
+  },
+  {
+   "id": "lv-atvsat",
+   "name": "ATV سات",
+   "category": "دينية",
+   "logo": "https://i.imgur.com/pwM5txv.png",
+   "hls": "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8"
+  },
+  {
+   "id": "lv-radio9090",
+   "name": "راديو 9090",
+   "category": "منوعات",
+   "logo": "https://www.9090.fm/images/logo.png",
+   "hls": "https://9090video.mobtada.com/hls/stream.m3u8"
+  },
+  {
+   "id": "lv-beshara",
+   "name": "البشارة TV",
+   "category": "دينية",
+   "logo": "https://i.imgur.com/b0Wx7pE.png",
+   "hls": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8"
+  },
+  {
+   "id": "lv-koogi",
+   "name": "كوجي TV",
+   "category": "دينية",
+   "logo": "https://i.imgur.com/zojMTP9.png",
+   "hls": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
+  },
+  {
+   "id": "lv-mbc1",
+   "name": "MBC 1",
+   "category": "منوعات",
+   "logo": "https://i.imgur.com/CiA3plN.png",
+   "hls": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8"
+  },
+  {
+   "id": "lv-mbcmasr2",
+   "name": "MBC مصر 2",
+   "category": "منوعات",
+   "logo": "https://i.imgur.com/KHo7Gtn.png",
+   "hls": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8"
+  },
+  {
+   "id": "lv-mbcmasr",
+   "name": "MBC مصر",
+   "category": "منوعات",
+   "logo": "https://i.imgur.com/o2elx0u.png",
+   "hls": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
+  },
+  {
+   "id": "lv-mbcdrama",
+   "name": "MBC مصر دراما",
+   "category": "دراما",
+   "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+   "hls": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
+  },
+  {
+   "id": "lv-mekameleen",
+   "name": "مكملين",
+   "category": "أخبار",
+   "logo": "https://i.imgur.com/q7iVchl.png",
+   "hls": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8"
+  },
+  {
+   "id": "lv-nogoum",
+   "name": "نجوم إف إم",
+   "category": "منوعات",
+   "logo": "https://i.imgur.com/krp3kgv.png",
+   "hls": "https://nogoumtv.nrpstream.com/hls/stream.m3u8"
+  },
+  {
+   "id": "lv-watan",
+   "name": "وطن TV",
+   "category": "منوعات",
+   "logo": "https://i.imgur.com/pZyKaUH.png",
+   "hls": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8"
   }
  ],
  "sports": [
