@@ -289,7 +289,8 @@
    "id": "lv-bein-sports",
    "name": "beIN SPORTS",
    "category": "رياضة",
-   "youtube": "ekMxMIexsJ8"
+   "youtube": "ekMxMIexsJ8",
+   "external": true
   }
  ],
  "sports": [
