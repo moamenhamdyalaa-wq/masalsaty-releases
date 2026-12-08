@@ -292,23 +292,6 @@
    "duration": 6599,
    "channel": "ماسبيرو زمان",
    "description": "فيلم من أرشيف ماسبيرو زمان"
-  },
-  {
-   "id": "fm-el-kanz",
-   "title": "الكنز",
-   "youtube": "KL9viSYxrBY",
-   "duration": 9406,
-   "channel": "روتانا سينما",
-   "description": "فيلم الكنز بطولة محمد رمضان ومحمد سعد وهند صبري — نسخة كاملة من قناة روتانا سينما الرسمية.",
-   "year": 2017
-  },
-  {
-   "id": "fm-emraa-men-el-saeed-el-gawni",
-   "title": "امرأة من الصعيد الجواني",
-   "youtube": "tBhWN3o5mGI",
-   "duration": 7656,
-   "channel": "EMPC TV",
-   "description": "فيلم من روائع الدراما الصعيدية — عرض كامل من قناة EMPC الرسمية."
   }
  ],
  "live": [
@@ -1059,6 +1042,114 @@
    "description": "عرض مسرحي كامل من القناة الرسمية"
   },
   {
+   "id": "sp-jrzkgps8dqm",
+   "title": "مسرحية سعيد بهججة",
+   "guest": "حمدي الميرغني",
+   "youtube": "JRZkgPS8DqM",
+   "duration": 2721,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-zyqsxnk-uqi",
+   "title": "مسرحية شكشوكة المحامي",
+   "guest": "حمدي الميرغني",
+   "youtube": "ZyqSXnk-uQI",
+   "duration": 2806,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-ci9lewwif58",
+   "title": "مسرحية سعيد كلهم",
+   "guest": "حمدي الميرغني",
+   "youtube": "ci9LEWwif58",
+   "duration": 2509,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-2g_3zyf9xqw",
+   "title": "مسرحية هريدي في مصر",
+   "guest": "حمدي الميرغني",
+   "youtube": "2g_3Zyf9XQw",
+   "duration": 2612,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-4xkx48qgnkk",
+   "title": "مسرحية ساعة ضحك مع علي ربيع",
+   "guest": "مسرحية كاملة",
+   "youtube": "4xkX48QGnkk",
+   "duration": 3866,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-5ivwzyqeo9o",
+   "title": "مسرحية الكينج",
+   "guest": "علي ربيع",
+   "youtube": "5iVwzyqeO9o",
+   "duration": 2820,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-mz_hg4wcjpy",
+   "title": "مسرحية المايسترو",
+   "guest": "علي ربيع",
+   "youtube": "Mz_hg4wCJPY",
+   "duration": 2850,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-raqiuhcwlno",
+   "title": "مسرحية الأعرج",
+   "guest": "علي ربيع",
+   "youtube": "RaQiuhCwlNo",
+   "duration": 2824,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-_-pabjh7qrg",
+   "title": "مسرحية شيكو وإبليس",
+   "guest": "اوس اوس",
+   "youtube": "_-Pabjh7Qrg",
+   "duration": 2718,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-a0eqchcet5m",
+   "title": "مسرحية دكتور فاهم",
+   "guest": "علي ربيع",
+   "youtube": "a0EqCHcET5M",
+   "duration": 2421,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-jq1pe0zclfg",
+   "title": "مسرحية المعلم شعبان",
+   "guest": "علي ربيع",
+   "youtube": "jQ1PE0ZclFg",
+   "duration": 2724,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-wrgix7dxcyu",
+   "title": "مسرحية القاتل",
+   "guest": "اوس اوس",
+   "youtube": "wrGIx7dxcyU",
+   "duration": 2399,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
    "id": "sp-8zpkkymi9zc",
    "title": "مسرحية فرقة عبد العال الشعبية",
    "guest": "مسرحية كاملة",
@@ -1145,6 +1236,420 @@
    "guest": "مسرحية كاملة",
    "youtube": "QT8Dj2fq-Lw",
    "duration": 2747,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-qfsqgx3dl1w",
+   "title": "مسرحية الأختين الحلوين",
+   "guest": "مسرحية كاملة",
+   "youtube": "qFSQgX3dl1w",
+   "duration": 3017,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-cizd_t85gs0",
+   "title": "مسرحية الست ثومة",
+   "guest": "مسرحية كاملة",
+   "youtube": "cIzd_T85GS0",
+   "duration": 4035,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-zu9fumv9alm",
+   "title": "مسرحية هنود ولكن ظرفاء",
+   "guest": "مسرحية كاملة",
+   "youtube": "zU9fUMv9alM",
+   "duration": 3137,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-nohlc0x-r5s",
+   "title": "مسرحية بساط الريح",
+   "guest": "مسرحية كاملة",
+   "youtube": "nOHlC0x-r5s",
+   "duration": 4585,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-3ishlxtkjjk",
+   "title": "مسرحية الباشا والفلاح",
+   "guest": "مسرحية كاملة",
+   "youtube": "3ISHlxTkjJk",
+   "duration": 3941,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-xcellaipzlo",
+   "title": "مسرحية المصلحة",
+   "guest": "مسرحية كاملة",
+   "youtube": "xcELlAipZLo",
+   "duration": 3959,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-mxk-_bnydj8",
+   "title": "مسرحية المصحة",
+   "guest": "مسرحية كاملة",
+   "youtube": "mxk-_bNyDJ8",
+   "duration": 4484,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-eydj8-ufrgs",
+   "title": "مسرحية صعيدي في ورطة",
+   "guest": "مسرحية كاملة",
+   "youtube": "eYdj8-UFrGs",
+   "duration": 3024,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-tarxltujkoi",
+   "title": "مسرحية النمر الأسود",
+   "guest": "مسرحية كاملة",
+   "youtube": "tARxltUJkoI",
+   "duration": 2438,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-1phzofjnvp4",
+   "title": "مسرحية سمك لبن تمر هندي",
+   "guest": "مسرحية كاملة",
+   "youtube": "1PHZoFJNvp4",
+   "duration": 5312,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-v71i_5npbgw",
+   "title": "مسرحية ابن الارندلي",
+   "guest": "مسرحية كاملة",
+   "youtube": "V71i_5npbgw",
+   "duration": 4263,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp--1etbyxcpl0",
+   "title": "مسرحية اللص والكتاب",
+   "guest": "مسرحية كاملة",
+   "youtube": "-1etByXCPL0",
+   "duration": 3753,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-hrjwxjqexsi",
+   "title": "مسرحية خلافات أسرية",
+   "guest": "مسرحية كاملة",
+   "youtube": "HRJWxJqeXsI",
+   "duration": 2697,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-2zpuuenpfbk",
+   "title": "مسرحية صندوق الأحلام",
+   "guest": "مسرحية كاملة",
+   "youtube": "2ZpuuENpFBk",
+   "duration": 3525,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-sbzvjsq4fxs",
+   "title": "مسرحية بواب العمارة",
+   "guest": "مسرحية كاملة",
+   "youtube": "SBZVJSQ4FXs",
+   "duration": 3945,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-6sjdrwnbf6e",
+   "title": "مسرحية جدو حبيبي",
+   "guest": "مسرحية كاملة",
+   "youtube": "6SJdRWnBf6E",
+   "duration": 4269,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-r2v5yxmhjme",
+   "title": "مسرحية أوعى القطر",
+   "guest": "مسرحية كاملة",
+   "youtube": "r2V5yxmhjME",
+   "duration": 3720,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-oi6nsknvwra",
+   "title": "مسرحية من عابدين يا يابانيين",
+   "guest": "مسرحية كاملة",
+   "youtube": "OI6NSKnvwrA",
+   "duration": 4865,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-98j5r5zyuwg",
+   "title": "مسرحية معانا ولا علينا",
+   "guest": "مسرحية كاملة",
+   "youtube": "98J5R5zYUwg",
+   "duration": 4812,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-btraruw337i",
+   "title": "مسرحية خلاويص؟.. لسه!",
+   "guest": "مسرحية كاملة",
+   "youtube": "BtRAruw337I",
+   "duration": 3354,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-wnmyo8idxmg",
+   "title": "مسرحية شاطئ الأسرار",
+   "guest": "مسرحية كاملة",
+   "youtube": "WNmyO8idXmg",
+   "duration": 4012,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-crzleljz6l4",
+   "title": "مسرحية العيادة",
+   "guest": "مسرحية كاملة",
+   "youtube": "crZLELjz6l4",
+   "duration": 3156,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-_p5nnjq7jny",
+   "title": "مسرحية مشكل جبن",
+   "guest": "مسرحية كاملة",
+   "youtube": "_P5nNJQ7JNY",
+   "duration": 3283,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-2epy1_dy1e8",
+   "title": "مسرحية العروسة حامل",
+   "guest": "مسرحية كاملة",
+   "youtube": "2EPY1_Dy1E8",
+   "duration": 4517,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-r3ntz8yrgy8",
+   "title": "مسرحية واحد ياباني",
+   "guest": "مسرحية كاملة",
+   "youtube": "R3ntz8YRGY8",
+   "duration": 4865,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-h6ppforf1_w",
+   "title": "مسرحية بحب الفلوس أوي",
+   "guest": "مسرحية كاملة",
+   "youtube": "H6PpForF1_w",
+   "duration": 4689,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-rorg1ddivui",
+   "title": "مسرحية مطاردة غرامية",
+   "guest": "مسرحية كاملة",
+   "youtube": "RORg1ddIVUI",
+   "duration": 4928,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-sibfr3mx5a8",
+   "title": "مسرحية الشركة الألمانية",
+   "guest": "مسرحية كاملة",
+   "youtube": "sibfR3mx5a8",
+   "duration": 4247,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-rakum6byzy8",
+   "title": "مسرحية المارشال برعي",
+   "guest": "مسرحية كاملة",
+   "youtube": "raKUm6ByZy8",
+   "duration": 3995,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-ply6otx6wxe",
+   "title": "مسرحية كارت أحمر",
+   "guest": "مسرحية كاملة",
+   "youtube": "PlY6otx6WXE",
+   "duration": 4093,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-qqjqjpon6hg",
+   "title": "مسرحية عصابة حماده وسوسو",
+   "guest": "مسرحية كاملة",
+   "youtube": "qQjqjPon6Hg",
+   "duration": 5356,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-1lybg7dh_pu",
+   "title": "مسرحية يابخت من زار وسف",
+   "guest": "مسرحية كاملة",
+   "youtube": "1lyBG7DH_PU",
+   "duration": 3925,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-luin9-f429s",
+   "title": "مسرحية خاتم سليمان",
+   "guest": "مسرحية كاملة",
+   "youtube": "luIn9-F429s",
+   "duration": 3562,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-h3loukzmbhw",
+   "title": "مسرحية المهمة المستحيلة",
+   "guest": "مسرحية كاملة",
+   "youtube": "H3LOUKzmbHw",
+   "duration": 5100,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-ghstlhnlrww",
+   "title": "مسرحية شجيع السيما",
+   "guest": "مسرحية كاملة",
+   "youtube": "GHsTlHnlrww",
+   "duration": 5548,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-uufnnsaxpak",
+   "title": "مسرحية كده أوك",
+   "guest": "مسرحية كاملة",
+   "youtube": "UuFNnsAxpAk",
+   "duration": 4132,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-xgcwkdxjxi4",
+   "title": "مسرحية هي فوضى",
+   "guest": "مسرحية كاملة",
+   "youtube": "xgCWkdXjXi4",
+   "duration": 3851,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-exz9qswwwf8",
+   "title": "مسرحية مؤلف مع مرتبة الشرف",
+   "guest": "مسرحية كاملة",
+   "youtube": "eXZ9QsWwwf8",
+   "duration": 4811,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-ymmvbsvgpdu",
+   "title": "مسرحية السلطان والسياف",
+   "guest": "مسرحية كاملة",
+   "youtube": "yMmvbsVgPDU",
+   "duration": 4339,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-w6wbwus_ydy",
+   "title": "مسرحية أسد يلا",
+   "guest": "مسرحية كاملة",
+   "youtube": "w6WBwUS_YdY",
+   "duration": 4874,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-7i3wbknl2-8",
+   "title": "مسرحية اضحك مع مسرحية عريسي يا بوي",
+   "guest": "مسرحية كاملة",
+   "youtube": "7i3WbKNl2-8",
+   "duration": 3888,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-nrjs9kln3dy",
+   "title": "مسرحية لن أعيش في جلباب أبي",
+   "guest": "مسرحية كاملة",
+   "youtube": "NRjs9kLN3DY",
+   "duration": 6006,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-bbxd318mddq",
+   "title": "مسرحية ورا الكالوس",
+   "guest": "مسرحية كاملة",
+   "youtube": "BbxD318mdDQ",
+   "duration": 5458,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-90nscw6oafw",
+   "title": "مسرحية اللعب مع الكبار",
+   "guest": "مسرحية كاملة",
+   "youtube": "90nSCW6OaFw",
+   "duration": 4449,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-a6fhkgtbziq",
+   "title": "مسرحية بحيرة البجع",
+   "guest": "مسرحية كاملة",
+   "youtube": "a6fhKgtbzIQ",
+   "duration": 3919,
+   "channel": "مسرح مصر - Masrah Masr",
+   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+  },
+  {
+   "id": "sp-aqsiu6if4da",
+   "title": "مسرحية حاجه مهمة بس ناسيها",
+   "guest": "مسرحية كاملة",
+   "youtube": "aQsiu6IF4DA",
+   "duration": 3414,
    "channel": "مسرح مصر - Masrah Masr",
    "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
   }
