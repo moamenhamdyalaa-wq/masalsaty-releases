@@ -358,12 +358,147 @@
    "channel": "beIN SPORTS USA"
   },
   {
+   "id": "sp-nouadhibou-est",
+   "title": "FC Nouadhibou vs ES Tunis",
+   "teams": "نواذيبو × الترجي التونسي",
+   "date": "2026-12-06",
+   "comp": "دوري أبطال أفريقيا — ملخص",
+   "youtube": "Dt1G0Ywosg0",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-wiliete-petroleos",
+   "title": "Wiliete SC vs Atletico Petroleos",
+   "teams": "ويليتي × أتلتيكو بتروليو",
+   "date": "2026-12-06",
+   "comp": "دوري أبطال أفريقيا — ملخص",
+   "youtube": "4D9v2JF_8Ic",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-troyes-lyon",
+   "title": "Troyes vs Lyon",
+   "teams": "تروا × ليون",
+   "date": "2026-12-06",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "b42oPGiEr_o",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-blackbulls-usmalger",
+   "title": "Black Bulls vs USM Alger",
+   "teams": "بلاك بولز × اتحاد الجزائر",
+   "date": "2026-12-06",
+   "comp": "كأس الكونفدرالية — ملخص",
+   "youtube": "6SdQ6Lw2Hog",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-besiktas-samsunspor",
+   "title": "Besiktas vs Samsunspor",
+   "teams": "بشكتاش × صامسون سبور",
+   "date": "2026-12-06",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "qAjfAfM5zF4",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-parisfc-lemans",
+   "title": "Paris FC vs Le Mans",
+   "teams": "باريس إف سي × لومان",
+   "date": "2026-12-06",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "1RMf37jBCxs",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-lens-lehavre",
+   "title": "Lens vs Le Havre",
+   "teams": "لانس × لوهافر",
+   "date": "2026-12-06",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "B1G7NBfF27E",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-monaco-angers",
+   "title": "Monaco vs Angers",
+   "teams": "موناكو × أنجيه",
+   "date": "2026-12-06",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "erzFWwiw4Zg",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-singida-belouizdad",
+   "title": "Singida Black Stars vs CR Belouizdad",
+   "teams": "سينجيدا بلاك ستارز × شباب بلوزداد",
+   "date": "2026-12-06",
+   "comp": "كأس الكونفدرالية — ملخص",
+   "youtube": "JTiv2o5p9gE",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-toulouse-psg",
    "title": "Toulouse vs Paris Saint-Germain",
    "teams": "تولوز × باريس سان جيرمان",
    "date": "2026-12-05",
    "comp": "الدوري الفرنسي — ملخص ممتد",
    "youtube": "WvTL2sKo1U4",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-clubafricain-yanga",
+   "title": "Club Africain vs Young Africans",
+   "teams": "النادي الإفريقي × يانغ أفريكانز",
+   "date": "2026-12-05",
+   "comp": "دوري أبطال أفريقيا — ملخص",
+   "youtube": "flMfroIhV7c",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-santaclara-porto",
+   "title": "Santa Clara vs FC Porto",
+   "teams": "سانتا كلارا × بورتو",
+   "date": "2026-12-05",
+   "comp": "الدوري البرتغالي — ملخص",
+   "youtube": "zpjD9Prba5U",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-lille-auxerre",
+   "title": "Lille vs Auxerre",
+   "teams": "ليل × أوكسير",
+   "date": "2026-12-05",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "dsOAHMUAMik",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-agosto-raja",
+   "title": "CD Primeiro de Agosto vs Raja CA",
+   "teams": "بريميرو دي أغوستو × الرجاء",
+   "date": "2026-12-05",
+   "comp": "كأس الكونفدرالية — ملخص",
+   "youtube": "LsValNikFyo",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-basaksehir-fener",
+   "title": "İstanbul Başakşehir vs Fenerbahçe",
+   "teams": "باشاك شهير × فنربخشة",
+   "date": "2026-12-05",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "fkSwK4okp8A",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-nacional-benfica",
+   "title": "Nacional vs Benfica",
+   "teams": "ناسيونال × بنفيكا",
+   "date": "2026-12-05",
+   "comp": "الدوري البرتغالي — ملخص",
+   "youtube": "sO6oPgkQw7E",
    "channel": "beIN SPORTS USA"
   },
   {
@@ -418,6 +553,15 @@
    "date": "2026-12-03",
    "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
    "youtube": "oIstfeGA3RA",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-suez-abuqir-goals",
+   "title": "منتخب السويس بتروجت 0-2 أبو قير للأسمدة",
+   "teams": "منتخب السويس بتروجت × أبو قير للأسمدة",
+   "date": "2026-12-03",
+   "comp": "كأس عاصمة مصر — ملخص",
+   "youtube": "2hL14_vXPNk",
    "channel": "kora plus"
   },
   {
