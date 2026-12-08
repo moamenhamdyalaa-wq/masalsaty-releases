@@ -168,5 +168,37 @@
    "channel": "دراما كلاسيك",
    "description": "من أفلام التليفزيون الكلاسيكية."
   }
+ ],
+ "live": [
+  {
+   "id": "lv-alqahera-news",
+   "name": "القاهرة الإخبارية",
+   "category": "أخبار",
+   "youtube": "6dcQ5sh99YQ"
+  },
+  {
+   "id": "lv-alkahera-walnas",
+   "name": "القاهرة والناس",
+   "category": "أخبار",
+   "youtube": "ENOR_-SUZkA"
+  },
+  {
+   "id": "lv-maspero-drama",
+   "name": "ماسبيرو دراما",
+   "category": "دراما",
+   "youtube": "oEUNOgvim1s"
+  },
+  {
+   "id": "lv-maspero-zaman",
+   "name": "ماسبيرو زمان",
+   "category": "دراما",
+   "youtube": "RpOyP0JmtVs"
+  },
+  {
+   "id": "lv-quran-makkah",
+   "name": "قناة القرآن الكريم",
+   "category": "دينية",
+   "youtube": "IsJTAdC3-Jw"
+  }
  ]
 }
