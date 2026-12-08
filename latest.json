@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.22",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.22/masalsaty-2.22.apk",
-  "notes": "المشغّل بقى ما يقفلش التطبيق: أي خطأ يظهر على شاشة الخطأ بسبب مقروء، مع مسار MPEG-TS أوضح وتراجع تلقائي لـHLS."
+  "versionCode": 34,
+  "versionName": "2.23",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.23/masalsaty-2.23.apk",
+  "notes": "إصلاح سبب توقف التطبيق عند فتح القنوات (مكتبة androidx.collection كانت ناقصة)، مع فحص تلقائي في البناء يمنع تكراره."
 }
