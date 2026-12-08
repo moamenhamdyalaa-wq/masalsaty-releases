@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "2.20",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.20/masalsaty-2.20.apk",
-  "notes": "شكل جديد بلون أخضر على أسود، مع كل تحسينات الأمان في 2.19 وتشغيل MP4 و MKV و WEBM."
+  "versionCode": 32,
+  "versionName": "2.21",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.21/masalsaty-2.21.apk",
+  "notes": "المشغّل بقى يشغّل قنوات MPEG-TS المباشرة اللي من غير امتداد، وشاشة الخطأ بقت تقول السبب الحقيقي (كود السيرفر أو كود المشغّل)."
 }
