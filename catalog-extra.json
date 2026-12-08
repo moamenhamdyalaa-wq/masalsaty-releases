@@ -2381,5 +2381,182 @@
    "channel": "MaidoOo",
    "description": "أول فيلم رعب قصير مصري — من قناة صنّاعه."
   }
+ ],
+ "osn": [
+  {
+   "id": "osn-gia",
+   "title": "جيا",
+   "url": "https://open.osnplus.com/kR3fQvG7G8b",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR376720/MV009070_LTT150430924.jpg?width=480",
+   "note": "الرابط اللي بعته — المشاهدة محتاجة اشتراك OSN+"
+  },
+  {
+   "id": "osn-weapons-70637",
+   "title": "ويبونز",
+   "url": "https://osnplus.com/ar-eg/movie/weapons-70637",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR693500/MV017667_LTT094345339.jpg?width=480",
+   "note": "شاهد فيلم ويبونز بأعلى جودة HD. انضم إلى +OSN لمشاهدة ويبونز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  },
+  {
+   "id": "osn-edge-of-tomorrow-22130",
+   "title": "إيدج أوف تومورو",
+   "url": "https://osnplus.com/ar-eg/movie/edge-of-tomorrow-22130",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR338038/MV006680_LTT093548464.jpg?width=480",
+   "note": "شاهد فيلم إيدج أوف تومورو بأعلى جودة HD. انضم إلى +OSN لمشاهدة إيدج أوف تومورو وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآ"
+  },
+  {
+   "id": "osn-the-prestige-22701",
+   "title": "ذا بريستيج",
+   "url": "https://osnplus.com/ar-eg/movie/the-prestige-22701",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR201694/MV000583_LTT152411675.jpg?width=480",
+   "note": "شاهد فيلم ذا بريستيج بأعلى جودة HD. انضم إلى +OSN لمشاهدة ذا بريستيج وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  },
+  {
+   "id": "osn-dune-part-two-43748",
+   "title": "كثيب: الجزء الثاني - ديون: الجزء الثاني",
+   "url": "https://osnplus.com/ar-eg/movie/dune-part-two-43748",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR647003/MV016338_LTT111111156.jpg?width=480",
+   "note": "يقوم بول بالكشف عن رحلته الملحمية مع شاني وفريمين، ساعياً للانتقام من أعداء عائلته."
+  },
+  {
+   "id": "osn-dune-21189",
+   "title": "ديون",
+   "url": "https://osnplus.com/ar-eg/movie/dune-21189",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR597473/MV014703_LTT081409048.jpg?width=480",
+   "note": "بول أريتريديس يجب أن يبحر في عالم خطير لضمان مستقبل شعبه على كوكب خطير."
+  },
+  {
+   "id": "osn-interstellar-19038",
+   "title": "بين النجوم - إنترستيلر",
+   "url": "https://osnplus.com/ar-eg/movie/interstellar-19038",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR350552/MV007397_LTT110040126.jpg?width=480",
+   "note": "رائد فضاء سابق يتولى قيادة مهمة للعثور على موطن جديد للبشرية بين النجوم."
+  },
+  {
+   "id": "osn-batman-begins-22886",
+   "title": "بداية باتمان - باتمان بيغنز",
+   "url": "https://osnplus.com/ar-eg/movie/batman-begins-22886",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR368176/MV008533_LTT091210692.jpg?width=480",
+   "note": "بروس واين الشاب يصبح باتمان لمحاربة الجريمة في مدينة جوثام."
+  },
+  {
+   "id": "osn-mortal-kombat-18518",
+   "title": "مورتال كومبات",
+   "url": "https://osnplus.com/ar-eg/movie/mortal-kombat-18518",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR586594/MV014347_LTT084342926.jpg?width=480",
+   "note": "شاهد فيلم مورتال كومبات بأعلى جودة HD. انضم إلى +OSN لمشاهدة مورتال كومبات وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  },
+  {
+   "id": "osn-troy-21070",
+   "title": "تروي",
+   "url": "https://osnplus.com/ar-eg/movie/troy-21070",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR287624/MV003664_LTT123333113.jpg?width=480",
+   "note": "شاهد فيلم تروي بأعلى جودة HD. انضم إلى +OSN لمشاهدة تروي وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  },
+  {
+   "id": "osn-tenet-15642",
+   "title": "تينيت",
+   "url": "https://osnplus.com/ar-eg/movie/tenet-15642",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR545963/MV013477_LTT100439767.jpg?width=480",
+   "note": "عميل في وكالة المخابرات المركزية يخوض في عالم الجاسوسية لإنقاذ العالم في زمن واقعي مرن."
+  },
+  {
+   "id": "osn-backrooms-77706",
+   "title": "باك روومز",
+   "url": "https://osnplus.com/ar-eg/movie/backrooms-77706",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR701158/MV018117_LTT134706838.jpg?width=480",
+   "note": "شاهد فيلم باك روومز بأعلى جودة HD. انضم إلى +OSN لمشاهدة باك روومز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  },
+  {
+   "id": "osn-the-hangover-31700",
+   "title": "ذا هانغوفر",
+   "url": "https://osnplus.com/ar-eg/movie/the-hangover-31700",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR203020/MV000939_LTT153429453.jpg?width=480",
+   "note": "بعد حفلة توديع عزوبية جامحة في فيغاس، يحاول ثلاثة أصدقاء تذكر ما حدث للعثور على العريس قبل حفل زفافه في هذه الكوميديا المثيرة."
+  },
+  {
+   "id": "osn-the-substance-46590",
+   "title": "ذا سبستانس",
+   "url": "https://osnplus.com/ar-eg/movie/the-substance-46590",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR669667/MV017077_LTT.jpg?width=480",
+   "note": "مشاهير يتناولون عقار سري للشباب. اكتشف الثمن الحقيقي للغرور في هذا المزيج الجذاب من الدراما والرعب والخيال العلمي."
+  },
+  {
+   "id": "osn-gone-girl-23251",
+   "title": "غون غيرل",
+   "url": "https://osnplus.com/ar-eg/movie/gone-girl-23251",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR344334/MV007159_LTT091445079.jpg?width=480",
+   "note": "تثار الأسئلة حول براءة رجل بعد اختفاء زوجته في دوامة إعلامية. إثارة."
+  },
+  {
+   "id": "osn-the-lord-of-the-rings-the-fellowship-of-the-ring-20986",
+   "title": "سيد الخواتم: رفقة الخاتم",
+   "url": "https://osnplus.com/ar-eg/movie/the-lord-of-the-rings-the-fellowship-of-the-ring-20986",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR585185/MV014293_LTT092129690.jpg?width=480",
+   "note": "يرث الهوبيت الشاب خاتماً قوياً يحمل مفتاح مصير العالم. انضم إلى المغامرة لإنقاذ العالم الأوسط في هذه الرحلة الخيالية الملحمية."
+  },
+  {
+   "id": "osn-superman-69842",
+   "title": "سوبرمان",
+   "url": "https://osnplus.com/ar-eg/movie/superman-69842",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR690763/MV017522_LTT112438561.jpg?width=480",
+   "note": "شاهد فيلم سوبرمان بأعلى جودة HD. انضم إلى +OSN لمشاهدة سوبرمان وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  },
+  {
+   "id": "osn-final-destination-bloodlines-68321",
+   "title": "فاينل دستنيشن بلودلاينز",
+   "url": "https://osnplus.com/ar-eg/movie/final-destination-bloodlines-68321",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR686742/MV017419_LTT063608102.jpg?width=480",
+   "note": "شاهد فيلم فاينل دستنيشن بلودلاينز بأعلى جودة HD. انضم إلى +OSN لمشاهدة فاينل دستنيشن بلودلاينز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إب"
+  },
+  {
+   "id": "osn-i-am-legend-22203",
+   "title": "آيم لاجيند",
+   "url": "https://osnplus.com/ar-eg/movie/i-am-legend-22203",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR201698/MV000587_LTT094836473.jpg?width=480",
+   "note": "شاهد فيلم آيم لاجيند بأعلى جودة HD. انضم إلى +OSN لمشاهدة آيم لاجيند وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  },
+  {
+   "id": "osn-godzilla-vs-kong-16211",
+   "title": "غودزيلا فيرزس كونغ",
+   "url": "https://osnplus.com/ar-eg/movie/godzilla-vs-kong-16211",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR580345/MV014221_LTT113228990.jpg?width=480",
+   "note": "شاهد فيلم غودزيلا فيرزس كونغ بأعلى جودة HD. انضم إلى +OSN لمشاهدة غودزيلا فيرزس كونغ وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاه"
+  },
+  {
+   "id": "osn-one-battle-after-another-70553",
+   "title": "وان باتل أفتر أناذر",
+   "url": "https://osnplus.com/ar-eg/movie/one-battle-after-another-70553",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR694387/MV017750_LTT153839232.jpg?width=480",
+   "note": "شاهد فيلم وان باتل أفتر أناذر بأعلى جودة HD. انضم إلى +OSN لمشاهدة وان باتل أفتر أناذر وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمش"
+  },
+  {
+   "id": "osn-a-minecraft-movie-65332",
+   "title": "أيه ماينكرافت موفي",
+   "url": "https://osnplus.com/ar-eg/movie/a-minecraft-movie-65332",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR682938/MV017283_LTT094848725.jpg?width=480",
+   "note": "شاهد فيلم أيه ماينكرافت موفي بأعلى جودة HD. انضم إلى +OSN لمشاهدة أيه ماينكرافت موفي وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاه"
+  },
+  {
+   "id": "osn-the-shawshank-redemption-19607",
+   "title": "ذا شوشانك ريدمبشن",
+   "url": "https://osnplus.com/ar-eg/movie/the-shawshank-redemption-19607",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR481892/MV011960_ltt.jpg?width=480",
+   "note": "شاهد فيلم ذا شوشانك ريدمبشن بأعلى جودة HD. انضم إلى +OSN لمشاهدة ذا شوشانك ريدمبشن وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة"
+  },
+  {
+   "id": "osn-v-for-vendetta-21825",
+   "title": "في فور فانديتا",
+   "url": "https://osnplus.com/ar-eg/movie/v-for-vendetta-21825",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR353556/MV007522_LTT160818689.jpg?width=480",
+   "note": "شاهد فيلم في فور فانديتا بأعلى جودة HD. انضم إلى +OSN لمشاهدة في فور فانديتا وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  },
+  {
+   "id": "osn-sinners-65330",
+   "title": "سينيرز",
+   "url": "https://osnplus.com/ar-eg/movie/sinners-65330",
+   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR686743/MV017420_LTT063118703.jpg?width=480",
+   "note": "شاهد فيلم سينيرز بأعلى جودة HD. انضم إلى +OSN لمشاهدة سينيرز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+  }
  ]
 }
