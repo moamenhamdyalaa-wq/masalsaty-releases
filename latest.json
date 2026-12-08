@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.17",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.17/1-masalsaty.apk",
-  "notes": "تحديث أمني: عزل المتصفح الداخلي (منع الوصول للملفات، رفض أي رابط غير http/https، تنظيف الكاش والكوكيز عند الإغلاق). + تاب الأفلام بثلاث أقسام وفيلم قصير."
+  "versionCode": 29,
+  "versionName": "2.18",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.18/1-masalsaty.apk",
+  "notes": "قسم OSN+ جديد: ٢٥ عنوان ببوسترات رسمية، الكارت يفتح صفحة OSN+ أو تطبيق OSN+ — المشاهدة محتاجة اشتراكك. + حماية المتصفح الداخلي."
 }
