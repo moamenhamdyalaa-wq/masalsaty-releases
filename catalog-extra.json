@@ -783,6 +783,176 @@
  ],
  "sports": [
   {
+   "id": "sp-mahalla-ahly-r10",
+   "title": "غزل المحلة 1-2 الأهلي",
+   "teams": "غزل المحلة × الأهلي",
+   "date": "2026-12-10",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "u9vw4yRNJ1w",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-petrol-zed-r10",
+   "title": "بترول أسيوط 0-2 زد",
+   "teams": "بترول أسيوط × زد",
+   "date": "2026-12-10",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "uNZ80qqBiC0",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-suez-pyramids-r10",
+   "title": "منتخب السويس بتروجت 0-2 بيراميدز",
+   "teams": "منتخب السويس بتروجت × بيراميدز",
+   "date": "2026-12-10",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "bHsmU7bPlh4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-modern-qanah-r10",
+   "title": "مودرن سبورت 0-0 القناة",
+   "teams": "مودرن سبورت × القناة",
+   "date": "2026-12-09",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "SSP1caM1Xcw",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-masry-r10",
+   "title": "الزمالك 1-1 المصري",
+   "teams": "الزمالك × المصري",
+   "date": "2026-12-09",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "lJuwwXPGL8M",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-palmeiras-toluca-ic",
+   "title": "Palmeiras vs Toluca",
+   "teams": "بالميراس × تولوكا",
+   "date": "2026-12-09",
+   "comp": "كأس إنتركونتيننتال FIFA — ملخص",
+   "youtube": "35dhGgsYzOE",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-ceramica-mokawloon-r10",
+   "title": "سيراميكا كليوباترا 0-0 المقاولون العرب",
+   "teams": "سيراميكا كليوباترا × المقاولون العرب",
+   "date": "2026-12-08",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "8aGlHRVV4eM",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-ittihad-sharqia-r10",
+   "title": "الاتحاد السكندري 2-2 الشرقية إنبي",
+   "teams": "الاتحاد السكندري × الشرقية إنبي",
+   "date": "2026-12-08",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "giJy5EAWyK4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-talaa-geish-wadi-degla-r10",
+   "title": "طلائع الجيش 1-1 وادي دجلة",
+   "teams": "طلائع الجيش × وادي دجلة",
+   "date": "2026-12-08",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "u91Cbbo5U8I",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-bank-ahly-gouna-r10",
+   "title": "البنك الأهلي 3-0 الجونة",
+   "teams": "البنك الأهلي × الجونة",
+   "date": "2026-12-08",
+   "comp": "الدوري المصري — الجولة 10",
+   "youtube": "ZpH78DCtCug",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-bein-uitlz-ncnrm",
+   "title": "ملخص مباراة الهلال والعين | دوري أبطال آسيا للنخبة - الجولة السادسة",
+   "teams": "الهلال والعين",
+   "date": "2026-12-07",
+   "comp": "دوري أبطال آسيا للنخبة",
+   "youtube": "uitLZ-NCnrM",
+   "channel": "beIN SPORTS",
+   "external": true
+  },
+  {
+   "id": "sp-bein-wl6wlavvdgs",
+   "title": "ملخص مباراة السد والقوة الجوية | دوري أبطال آسيا للنخبة - الجولة السادسة",
+   "teams": "السد والقوة الجوية",
+   "date": "2026-12-07",
+   "comp": "دوري أبطال آسيا للنخبة",
+   "youtube": "WL6wlavvdGs",
+   "channel": "beIN SPORTS",
+   "external": true
+  },
+  {
+   "id": "sp-bein-vaavi-ofjru",
+   "title": "ملخص مباراة أتليتيكو مدريد وريال بيتيس | الدوري الإسباني - الجولة 15",
+   "teams": "أتليتيكو مدريد وريال بيتيس",
+   "date": "2026-12-06",
+   "comp": "الدوري الإسباني",
+   "youtube": "VAAvI-oFjrU",
+   "channel": "beIN SPORTS",
+   "external": true
+  },
+  {
+   "id": "sp-bein-acz_asyu9os",
+   "title": "ملخص مباراة إف سي نواذيبو الموريتاني والترجي التونسي | دوري أبطال إفريقيا - الجولة 2",
+   "teams": "إف سي نواذيبو الموريتاني والترجي التونسي",
+   "date": "2026-12-06",
+   "comp": "دوري أبطال إفريقيا",
+   "youtube": "ACz_asyU9Os",
+   "channel": "beIN SPORTS",
+   "external": true
+  },
+  {
+   "id": "sp-bein-iirkavmp2cg",
+   "title": "ملخص مباراة طرابزون سبور وتشوروم | الدوري التركي - الجولة 14",
+   "teams": "طرابزون سبور وتشوروم",
+   "date": "2026-12-06",
+   "comp": "الدوري التركي",
+   "youtube": "iIRkaVmP2Cg",
+   "channel": "beIN SPORTS",
+   "external": true
+  },
+  {
+   "id": "sp-bein-nntd4hls3hk",
+   "title": "ملخص مباراة أسكو دي كارا والأهلي المصري | كأس الاتحاد الإفريقي - الجولة 2",
+   "teams": "أسكو دي كارا والأهلي المصري",
+   "date": "2026-12-06",
+   "comp": "كأس الاتحاد الإفريقي",
+   "youtube": "nntd4hLS3Hk",
+   "channel": "beIN SPORTS",
+   "external": true
+  },
+  {
+   "id": "sp-bein-6wce6yumzuq",
+   "title": "ملخص مباراة توتنهام وأرسنال | الدوري الإنجليزي الممتاز - الجولة 14",
+   "teams": "توتنهام وأرسنال",
+   "date": "2026-12-06",
+   "comp": "الدوري الإنجليزي الممتاز",
+   "youtube": "6WcE6yumzUQ",
+   "channel": "beIN SPORTS",
+   "external": true
+  },
+  {
+   "id": "sp-bein-jz5n8f8skh0",
+   "title": "ملخص مباراة أتلتيك بلباو وريال مدريد | الدوري الإسباني - الجولة 15",
+   "teams": "أتلتيك بلباو وريال مدريد",
+   "date": "2026-12-06",
+   "comp": "الدوري الإسباني",
+   "youtube": "jz5n8F8sKh0",
+   "channel": "beIN SPORTS",
+   "external": true
+  },
+  {
    "id": "sp-tersana-entag-harby",
    "title": "الترسانة 1-0 الإنتاج الحربي",
    "teams": "الترسانة × الإنتاج الحربي",
@@ -1078,86 +1248,6 @@
    "comp": "الدوري المصري — الجولة 10",
    "youtube": "hUhJFYGgFNo",
    "channel": "kora plus"
-  },
-  {
-   "id": "sp-bein-uitlz-ncnrm",
-   "title": "ملخص مباراة الهلال والعين | دوري أبطال آسيا للنخبة - الجولة السادسة",
-   "teams": "الهلال والعين",
-   "date": "2026-12-07",
-   "comp": "دوري أبطال آسيا للنخبة",
-   "youtube": "uitLZ-NCnrM",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-wl6wlavvdgs",
-   "title": "ملخص مباراة السد والقوة الجوية | دوري أبطال آسيا للنخبة - الجولة السادسة",
-   "teams": "السد والقوة الجوية",
-   "date": "2026-12-07",
-   "comp": "دوري أبطال آسيا للنخبة",
-   "youtube": "WL6wlavvdGs",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-vaavi-ofjru",
-   "title": "ملخص مباراة أتليتيكو مدريد وريال بيتيس | الدوري الإسباني - الجولة 15",
-   "teams": "أتليتيكو مدريد وريال بيتيس",
-   "date": "2026-12-06",
-   "comp": "الدوري الإسباني",
-   "youtube": "VAAvI-oFjrU",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-acz_asyu9os",
-   "title": "ملخص مباراة إف سي نواذيبو الموريتاني والترجي التونسي | دوري أبطال إفريقيا - الجولة 2",
-   "teams": "إف سي نواذيبو الموريتاني والترجي التونسي",
-   "date": "2026-12-06",
-   "comp": "دوري أبطال إفريقيا",
-   "youtube": "ACz_asyU9Os",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-iirkavmp2cg",
-   "title": "ملخص مباراة طرابزون سبور وتشوروم | الدوري التركي - الجولة 14",
-   "teams": "طرابزون سبور وتشوروم",
-   "date": "2026-12-06",
-   "comp": "الدوري التركي",
-   "youtube": "iIRkaVmP2Cg",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-nntd4hls3hk",
-   "title": "ملخص مباراة أسكو دي كارا والأهلي المصري | كأس الاتحاد الإفريقي - الجولة 2",
-   "teams": "أسكو دي كارا والأهلي المصري",
-   "date": "2026-12-06",
-   "comp": "كأس الاتحاد الإفريقي",
-   "youtube": "nntd4hLS3Hk",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-6wce6yumzuq",
-   "title": "ملخص مباراة توتنهام وأرسنال | الدوري الإنجليزي الممتاز - الجولة 14",
-   "teams": "توتنهام وأرسنال",
-   "date": "2026-12-06",
-   "comp": "الدوري الإنجليزي الممتاز",
-   "youtube": "6WcE6yumzUQ",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-jz5n8f8skh0",
-   "title": "ملخص مباراة أتلتيك بلباو وريال مدريد | الدوري الإسباني - الجولة 15",
-   "teams": "أتلتيك بلباو وريال مدريد",
-   "date": "2026-12-06",
-   "comp": "الدوري الإسباني",
-   "youtube": "jz5n8F8sKh0",
-   "channel": "beIN SPORTS",
-   "external": true
   },
   {
    "id": "sp-bein-kvjacu4xlus",
