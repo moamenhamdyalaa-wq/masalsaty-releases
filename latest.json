@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "2.29",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.29/masalsaty-2.29.apk",
-  "notes": "«مسلسلاتي من روابطي»: ضيف مسلسلك انت من لينك قائمة تشغيل أو لينك في كل سطر، ببوستر اختياري، وبيظهر مع كتالوج المسلسلات وفي البحث وعليه علامة «من روابطي». تعديل وحذف، وكله على جهازك."
+  "versionCode": 41,
+  "versionName": "2.30",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.30/masalsaty-2.30.apk",
+  "notes": "إصلاحات روابطي: أسماء الحلقات بتتحفظ، الحلقة الجاية بتعدّي بين يوتيوب واللينكات، الفورم مش بيضيع اللي كتبته، الحذف بيسأل، مكان الوقوف مش بيتلخبط بعد الترتيب، لينكات list= والليستات الطويلة بتتكمّل، ولينكات http بقت تشتغل. وكمان ترتيب وتسمية الحلقات ونسخة احتياطية لروابطي."
 }
