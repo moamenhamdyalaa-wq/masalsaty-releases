@@ -3206,6 +3206,138 @@
       ],
       "backdrop": "https://i.ytimg.com/vi/AkgxFsAcifc/maxresdefault.jpg",
       "posterImage": "https://i.ytimg.com/vi/AkgxFsAcifc/mqdefault.jpg"
+    },
+    {
+      "id": "el-burkan",
+      "title": "البركان",
+      "genres": [
+        "دراما"
+      ],
+      "description": "مسلسل مصري من أرشيف صوت القاهرة، ١٧ حلقة كاملة على قناة «صوت القاهرة - قناة الدراما» الرسمية على يوتيوب.",
+      "popularity": 88,
+      "episodes": [
+        {
+          "id": "e1",
+          "number": 1,
+          "title": "الحلقة 1",
+          "youtube": "JY6pYva_ihY",
+          "duration": 2680
+        },
+        {
+          "id": "e2",
+          "number": 2,
+          "title": "الحلقة 2",
+          "youtube": "dN9oEFm0Nnk",
+          "duration": 2448
+        },
+        {
+          "id": "e3",
+          "number": 3,
+          "title": "الحلقة 3",
+          "youtube": "BulWbabBN-Y",
+          "duration": 2410
+        },
+        {
+          "id": "e4",
+          "number": 4,
+          "title": "الحلقة 4",
+          "youtube": "ZkSOZn5Th2E",
+          "duration": 2497
+        },
+        {
+          "id": "e5",
+          "number": 5,
+          "title": "الحلقة 5",
+          "youtube": "s-zVL5IpqZc",
+          "duration": 2458
+        },
+        {
+          "id": "e6",
+          "number": 6,
+          "title": "الحلقة 6",
+          "youtube": "ZCZwl8qBzR0",
+          "duration": 2510
+        },
+        {
+          "id": "e7",
+          "number": 7,
+          "title": "الحلقة 7",
+          "youtube": "CNjoatu9rDw",
+          "duration": 2440
+        },
+        {
+          "id": "e8",
+          "number": 8,
+          "title": "الحلقة 8",
+          "youtube": "dapExjmpFG4",
+          "duration": 2462
+        },
+        {
+          "id": "e9",
+          "number": 9,
+          "title": "الحلقة 9",
+          "youtube": "INfvN6YTcDE",
+          "duration": 2503
+        },
+        {
+          "id": "e10",
+          "number": 10,
+          "title": "الحلقة 10",
+          "youtube": "pAmDbYY0Mco",
+          "duration": 2429
+        },
+        {
+          "id": "e11",
+          "number": 11,
+          "title": "الحلقة 11",
+          "youtube": "e4NUI3sRlN8",
+          "duration": 2680
+        },
+        {
+          "id": "e12",
+          "number": 12,
+          "title": "الحلقة 12",
+          "youtube": "u-iq9t3QGxs",
+          "duration": 2607
+        },
+        {
+          "id": "e13",
+          "number": 13,
+          "title": "الحلقة 13",
+          "youtube": "DssuSYyKgVk",
+          "duration": 2740
+        },
+        {
+          "id": "e14",
+          "number": 14,
+          "title": "الحلقة 14",
+          "youtube": "0qVOsSMfSG4",
+          "duration": 2735
+        },
+        {
+          "id": "e15",
+          "number": 15,
+          "title": "الحلقة 15",
+          "youtube": "Tnh38B4InxY",
+          "duration": 2515
+        },
+        {
+          "id": "e16",
+          "number": 16,
+          "title": "الحلقة 16",
+          "youtube": "viLjfyjv3_g",
+          "duration": 2671
+        },
+        {
+          "id": "e17",
+          "number": 17,
+          "title": "الحلقة 17",
+          "youtube": "Balr5jLoLJc",
+          "duration": 3220
+        }
+      ],
+      "backdrop": "https://i.ytimg.com/vi/JY6pYva_ihY/maxresdefault.jpg",
+      "posterImage": "https://i.ytimg.com/vi/JY6pYva_ihY/mqdefault.jpg"
     }
   ]
 }
