@@ -1,2984 +1,3211 @@
 {
- "films": [
-  {
-   "id": "fm-hayet-el-batolat",
-   "title": "حائط البطولات",
-   "youtube": "IdYwIgqa_2o",
-   "duration": 8286,
-   "channel": "ماسبيرو زمان",
-   "description": "فيلم حربي من أرشيف ماسبيرو، اتمنع من العرض سنين.",
-   "year": 1998
-  },
-  {
-   "id": "fm-el-baqeya-la-tati",
-   "title": "البقية لا تأتي",
-   "youtube": "Z-9Q3AEhkPQ",
-   "duration": 5289,
-   "channel": "ماسبيرو زمان",
-   "description": "دراما من أرشيف ماسبيرو عن الغموض والصراع.",
-   "year": 1988
-  },
-  {
-   "id": "fm-el-malyonera-el-hafya",
-   "title": "المليونيرة الحافية",
-   "youtube": "gEPTkyk0niU",
-   "duration": 7403,
-   "channel": "ماسبيرو زمان",
-   "description": "صلاح ذو الفقار وهالة فؤاد في كوميديا من أرشيف ماسبيرو.",
-   "year": 1987
-  },
-  {
-   "id": "fm-da3wet-om",
-   "title": "دعوة أم",
-   "youtube": "pCZo4nwywT0",
-   "duration": 5189,
-   "channel": "ماسبيرو زمان",
-   "description": "تمثيلية تليفزيونية مع أحمد راتب واعتدال شاهين."
-  },
-  {
-   "id": "fm-el-ostaa-el-modeer",
-   "title": "الأسطى المدير",
-   "youtube": "ai4sp1lKjy4",
-   "duration": 6080,
-   "channel": "ماسبيرو دراما",
-   "description": "فيلم تليفزيوني من إنتاج ماسبيرو.",
-   "year": 1988
-  },
-  {
-   "id": "fm-fe-sha22et-masr-el-gedida",
-   "title": "في شقة مصر الجديدة",
-   "youtube": "Ug7zN4ottXM",
-   "duration": 6762,
-   "channel": "EMPC TV",
-   "description": "فيلم من إنتاج مدينة الإنتاج الإعلامي.",
-   "year": 2007
-  },
-  {
-   "id": "fm-el-ze2ab",
-   "title": "الذئاب",
-   "youtube": "KgAWxtNDrOo",
-   "duration": 6606,
-   "channel": "EMPC TV",
-   "description": "فاروق الفيشاوي ونرمين الفقي في فيلم كامل.",
-   "year": 1983
-  },
-  {
-   "id": "fm-ashab-el-maqam-el-rafee3",
-   "title": "أصحاب المقام الرفيع",
-   "youtube": "buFlztD4jiI",
-   "duration": 8862,
-   "channel": "EMPC TV",
-   "description": "فيلم كامل من إنتاج مدينة الإنتاج الإعلامي."
-  },
-  {
-   "id": "fm-le3bet-el-hob",
-   "title": "لعبة الحب",
-   "youtube": "-J61rxPa8W8",
-   "duration": 6025,
-   "channel": "EMPC TV",
-   "description": "فيلم السهرة، عرض أول.",
-   "year": 2006
-  },
-  {
-   "id": "fm-fo2sh-el-geel",
-   "title": "فؤش الجيل",
-   "youtube": "hVpGVcDqXH8",
-   "duration": 7374,
-   "channel": "EMPC TV",
-   "description": "كوميديا من إنتاج مدينة الإنتاج الإعلامي."
-  },
-  {
-   "id": "fm-hendy",
-   "title": "هندي",
-   "youtube": "ZypWaD7jNcE",
-   "duration": 6522,
-   "channel": "EMPC TV",
-   "description": "أحمد آدم ومنة شلبي وسامح حسين في كوميديا.",
-   "year": 2003
-  },
-  {
-   "id": "fm-fawzeya-el-borgwazeya",
-   "title": "فوزية البرجوازية",
-   "youtube": "3fwXF6kWqaI",
-   "duration": 6714,
-   "channel": "ذاكرة ماسبيرو",
-   "description": "كوميديا كلاسيكية من أرشيف ماسبيرو.",
-   "year": 1985
-  },
-  {
-   "id": "fm-saheb-el-emara",
-   "title": "صاحب العمارة",
-   "youtube": "4dneyFT1gho",
-   "duration": 6497,
-   "channel": "صباحو دراما",
-   "description": "من أفلام ماسبيرو الكلاسيكية.",
-   "year": 1988
-  },
-  {
-   "id": "fm-tarweed-el-ragol",
-   "title": "ترويض الرجل",
-   "youtube": "IznRVFY1KBQ",
-   "duration": 7036,
-   "channel": "ماستر دراما",
-   "description": "دراما اجتماعية كلاسيكية من أرشيف ماسبيرو.",
-   "year": 1989
-  },
-  {
-   "id": "fm-seid-el-heetan",
-   "title": "صيد الحيتان",
-   "youtube": "Pvtox35ntdM",
-   "duration": 5331,
-   "channel": "ماستر دراما",
-   "description": "من أرشيف ماسبيرو الكلاسيكي.",
-   "year": 2002
-  },
-  {
-   "id": "fm-el-rehla-el-mashboha",
-   "title": "الرحلة المشبوهة",
-   "youtube": "L8zeMOnxfOk",
-   "duration": 6462,
-   "channel": "أنتيكا دراما",
-   "description": "محمود عبد العزيز ووفاء عامر في دراما من أرشيف ماسبيرو.",
-   "year": 2002
-  },
-  {
-   "id": "fm-el-ragol-wel-qodban",
-   "title": "الرجل والقضبان",
-   "youtube": "NlBkugvXNh0",
-   "duration": 5302,
-   "channel": "ماستر دراما",
-   "description": "من روائع أفلام ماسبيرو زمان."
-  },
-  {
-   "id": "fm-shoroo3-fy-qatl",
-   "title": "شروع في قتل",
-   "youtube": "szKzTHhVr-0",
-   "duration": 6612,
-   "channel": "Golden TV",
-   "description": "من أرشيف السينما المصرية.",
-   "year": 2000
-  },
-  {
-   "id": "fm-gawaz-fel-serr",
-   "title": "جواز في السر",
-   "youtube": "gdM0kheXebQ",
-   "duration": 5941,
-   "channel": "Egyptian Sitcom",
-   "description": "كوميديا من أرشيف ماسبيرو.",
-   "year": 1988
-  },
-  {
-   "id": "fm-el-awda-wel-osfoor",
-   "title": "العودة والعصفور",
-   "youtube": "bEYeZ4iIVXw",
-   "duration": 5573,
-   "channel": "أفلام عربي",
-   "description": "فيلم مصري كلاسيكي كامل.",
-   "year": 1991
-  },
-  {
-   "id": "fm-qabl-el-wosool",
-   "title": "قبل الوصول لسن الانتحار",
-   "youtube": "cXQPIMyMuLw",
-   "duration": 5680,
-   "channel": "دراما كلاسيك",
-   "description": "من أفلام التليفزيون الكلاسيكية.",
-   "year": 1987
-  },
-  {
-   "id": "fm-safi",
-   "title": "صافي",
-   "youtube": "2UVlNAfj5OY",
-   "duration": 6650,
-   "channel": "EMPC TV",
-   "description": "فيلم بطولة دينا، عرض أول على يوتيوب."
-  },
-  {
-   "id": "fm-8-percent",
-   "title": "8%",
-   "youtube": "ALIt3wuchtY",
-   "duration": 6122,
-   "channel": "EMPC TV",
-   "description": "أوكا وأورتيجا في فيلم كوميدي.",
-   "year": 2013
-  },
-  {
-   "id": "fm-el-zawga-el-taysha",
-   "title": "الزوجة الطائشة",
-   "youtube": "EVOB2tekRUY",
-   "duration": 4233,
-   "channel": "ماسبيرو دراما",
-   "description": "تمثيلية تليفزيونية من أرشيف ماسبيرو."
-  },
-  {
-   "id": "fm-el-ragol-el-monaseb",
-   "title": "الرجل المناسب",
-   "youtube": "XwbgnJvrGUs",
-   "duration": 4206,
-   "channel": "ماسبيرو دراما",
-   "description": "تمثيلية تليفزيونية من أرشيف ماسبيرو."
-  },
-  {
-   "id": "fm-el-taqm-el-modahhab",
-   "title": "الطقم المدهب",
-   "youtube": "_bw_FrHYOc8",
-   "duration": 5317,
-   "channel": "ماسبيرو دراما",
-   "description": "فيلم عربي من أرشيف ماسبيرو.",
-   "year": 1990
-  },
-  {
-   "id": "fm-kan-yom-hobak",
-   "title": "كان يوم حبك",
-   "youtube": "Q31PrA0f5gA",
-   "duration": 5693,
-   "channel": "EMPC TV",
-   "description": "خالد سليم وداليا البحيري في فيلم رومانسي.",
-   "year": 2004
-  },
-  {
-   "id": "fm-enta-omri",
-   "title": "انت عمري",
-   "youtube": "fVspGNOWhVg",
-   "duration": 7509,
-   "channel": "EMPC TV",
-   "description": "هاني سلامة ونيللي كريم في فيلم رومانسي.",
-   "year": 2005
-  },
-  {
-   "id": "fm-el-madi",
-   "title": "الماضي",
-   "youtube": "CLszDxz9FSE",
-   "duration": 10069,
-   "channel": "EMPC TV",
-   "description": "فيلم بطولة دينا، دراما."
-  },
-  {
-   "id": "fm-ury446nsr5q",
-   "title": "فيلم عشماوي ضد عشماوي",
-   "youtube": "uRY446NSR5Q",
-   "duration": 5488,
-   "channel": "ماسبيرو دراما",
-   "description": "فيلم من أرشيف ماسبيرو دراما"
-  },
-  {
-   "id": "fm-inpnsu34tzg",
-   "title": "فيلم لصوص خمس نجوم Five Star Thieves Movie",
-   "youtube": "Inpnsu34tzg",
-   "duration": 4913,
-   "channel": "ماسبيرو دراما",
-   "description": "فيلم من أرشيف ماسبيرو دراما"
-  },
-  {
-   "id": "fm-2a6tlkxc1-0",
-   "title": "من روائع السينما المصريه الفيلم المصري الحرام",
-   "youtube": "2a6TlKXc1-0",
-   "duration": 5793,
-   "channel": "ماسبيرو زمان",
-   "description": "فيلم من أرشيف ماسبيرو زمان"
-  },
-  {
-   "id": "fm-65a-tzeffd8",
-   "title": "افلام مصريه قديمه جدا الفيلم النادر المتسول بطولة عادل إمام وهياتم",
-   "youtube": "65a-TZeffD8",
-   "duration": 7366,
-   "channel": "ماسبيرو زمان",
-   "description": "فيلم من أرشيف ماسبيرو زمان"
-  },
-  {
-   "id": "fm-ghz0gnptijq",
-   "title": "افلام مصريه قديمه البحث عن المتاعب الفنان عادل امام",
-   "youtube": "GHz0gNptijQ",
-   "duration": 6599,
-   "channel": "ماسبيرو زمان",
-   "description": "فيلم من أرشيف ماسبيرو زمان"
-  },
-  {
-   "id": "fm-el-kanz",
-   "title": "الكنز",
-   "youtube": "KL9viSYxrBY",
-   "duration": 9406,
-   "channel": "روتانا سينما",
-   "description": "فيلم الكنز بطولة محمد رمضان ومحمد سعد وهند صبري — نسخة كاملة من قناة روتانا سينما الرسمية.",
-   "year": 2017
-  },
-  {
-   "id": "fm-emraa-men-el-saeed-el-gawni",
-   "title": "امرأة من الصعيد الجواني",
-   "youtube": "tBhWN3o5mGI",
-   "duration": 7656,
-   "channel": "EMPC TV",
-   "description": "فيلم من روائع الدراما الصعيدية — عرض كامل من قناة EMPC الرسمية."
-  },
-  {
-   "id": "fm-yt_q4s24jtnzi",
-   "title": "الحرب العالمية الثالثة",
-   "youtube": "-q4S24JTNZI",
-   "duration": 6333,
-   "channel": "السبكي للإنتاج الفني",
-   "description": "كوميديا الحرب العالمية الثالثة بطولة أحمد فهمي وشيكو وهشام ماجد — الفيلم كامل من قناة شركة السبكي الرسمية."
-  },
-  {
-   "id": "fm-yt4b8v52oxjve",
-   "title": "عسل أسود",
-   "youtube": "4B8V52OxJvE",
-   "duration": 7908,
-   "channel": "روتانا ستوديوز",
-   "description": "فيلم عسل أسود كامل بطولة أحمد حلمي — نسخة روتانا ستوديوز الرسمية."
-  },
-  {
-   "id": "fm-ytikl1d9fjy7o",
-   "title": "سيدة القصر",
-   "youtube": "IKl1d9FjY7o",
-   "duration": 5206,
-   "channel": "روتانا كلاسيك",
-   "description": "دراما كلاسيكية بطولة فاتن حمامة وعمر الشريف — نسخة روتانا كلاسيك."
-  },
-  {
-   "id": "fm-ytgghwhulhulc",
-   "title": "لن أبكي أبدا",
-   "youtube": "GghwHulhULc",
-   "duration": 7115,
-   "channel": "روتانا كلاسيك",
-   "description": "من أفلام الخمسينات بطولة فاتن حمامة وعماد حمدي ورشدي أباظة — روتانا كلاسيك."
-  },
-  {
-   "id": "fm-ytu8mrksqm_uk",
-   "title": "قلب من دهب",
-   "youtube": "u8MrKsqm_uk",
-   "duration": 5365,
-   "channel": "روتانا كلاسيك",
-   "description": "بطولة مريم فخر الدين وعماد حمدي وعبد الوارث عسر — نسخة روتانا كلاسيك."
-  },
-  {
-   "id": "fm-ytxpzfvbfxty0",
-   "title": "توبة",
-   "youtube": "xpzFVbFxTy0",
-   "duration": 7537,
-   "channel": "روتانا كلاسيك",
-   "description": "فيلم رومانسي بطولة صباح وعماد حمدي ومحمود المليجي — روتانا كلاسيك."
-  },
-  {
-   "id": "fm-yt10lsotd9s_e",
-   "title": "بيت النتاش",
-   "youtube": "10LSoTD9s_E",
-   "duration": 5482,
-   "channel": "روتانا كلاسيك",
-   "description": "فيلم نادر بطولة شادية وإسماعيل يس وزينات صدقي — نسخة HD من روتانا كلاسيك."
-  },
-  {
-   "id": "fm-ytmkwnxsfqzbg",
-   "title": "المرأة الأخرى",
-   "youtube": "MKWNxSfQzbg",
-   "duration": 4715,
-   "channel": "روتانا سينما السعودية",
-   "description": "بطولة ميرفت أمين ونور الشريف ونبيلة عبيد — نسخة روتانا سينما الرسمية."
-  },
-  {
-   "id": "fm-ytdsrtd669i90",
-   "title": "المعلم بلبل",
-   "youtube": "DSrtd669I90",
-   "duration": 5902,
-   "channel": "روتانا كلاسيك",
-   "description": "كوميديا بطولة إسماعيل يس وكمال الشناوي ومحمود شكوكو — روتانا كلاسيك."
-  },
-  {
-   "id": "fm-ytssbz4rr3fts",
-   "title": "محاكمة علي بابا",
-   "youtube": "SsBz4rr3fTs",
-   "duration": 6157,
-   "channel": "ماسبيرو زمان",
-   "description": "فيلم عربي بطولة يحيى الفخراني من أرشيف ماسبيرو زمان الرسمي."
-  },
-  {
-   "id": "fm-ytztp2f_x2tjg",
-   "title": "رأفت الهجان",
-   "youtube": "ztp2F_X2TJg",
-   "duration": 12986,
-   "channel": "ماسبيرو زمان",
-   "description": "الفيلم التليفزيوني بطولة محمود عبد العزيز — من أرشيف ماسبيرو زمان."
-  },
-  {
-   "id": "fm-ytq4mgftwrls8",
-   "title": "الستات مايعرفوش يكدبوا",
-   "youtube": "q4mGFtWRlS8",
-   "duration": 5923,
-   "channel": "ميلودي كلاسيك",
-   "description": "فيلم كلاسيكي من قناة ميلودي كلاسيك الرسمية."
-  },
-  {
-   "id": "fm-ytyioufskj_co",
-   "title": "انت حبيبي وبس",
-   "youtube": "yIOUFskj_Co",
-   "duration": 4897,
-   "channel": "روتانا سينما",
-   "description": "كوميديا بطولة محمود الليثي وبوسي وصافينار — نسخة روتانا سينما."
-  },
-  {
-   "id": "fm-yt4d9rnsseizo",
-   "title": "الهاربة",
-   "youtube": "4D9rNSSeIZo",
-   "duration": 5238,
-   "channel": "شركة أفلام النصر",
-   "description": "بطولة شادية وشكري سرحان وزكي رستم — من قناة شركة أفلام النصر الرسمية."
-  },
-  {
-   "id": "fm-ytcuflewlkv54",
-   "title": "كلم ماما",
-   "youtube": "CUFlewlkV54",
-   "duration": 5211,
-   "channel": "السبكي للإنتاج الفني",
-   "description": "كوميديا بطولة عبلة كامل وحسن حسني ومنة شلبي — السبكي للإنتاج الفني."
-  },
-  {
-   "id": "fm-yt1obs9emxnai",
-   "title": "اوعى وشك",
-   "youtube": "1obs9eMxNAI",
-   "duration": 6357,
-   "channel": "روتانا ستوديوز",
-   "description": "بطولة أحمد رزق وأحمد عيد — نسخة روتانا ستوديوز بجودة عالية."
-  },
-  {
-   "id": "fm-yth08nyebav9i",
-   "title": "محمد حسين",
-   "youtube": "H08Nyebav9I",
-   "duration": 6426,
-   "channel": "روتانا ستوديوز",
-   "description": "فيلم بطولة محمد سعد — نسخة روتانا ستوديوز الرسمية."
-  },
-  {
-   "id": "fm-ytjctetmqpgf0",
-   "title": "رغدة متوحشة",
-   "youtube": "JCTETMqpgf0",
-   "duration": 5345,
-   "channel": "روتانا ستوديوز",
-   "description": "كوميديا بطولة رامز جلال ومحمد ثروت — نسخة روتانا ستوديوز."
-  },
-  {
-   "id": "fm-ytostslxafjg4",
-   "title": "كركر",
-   "youtube": "oSTslxAfJG4",
-   "duration": 6299,
-   "channel": "روتانا ستوديوز",
-   "description": "بطولة محمد سعد وحسن حسني وياسمين عبد العزيز — روتانا ستوديوز."
-  },
-  {
-   "id": "fm-ytucvmpxr8yna",
-   "title": "بنك الحظ",
-   "youtube": "UCvmPXR8YNA",
-   "duration": 7048,
-   "channel": "روتانا ستوديوز",
-   "description": "كوميديا بطولة محمد ممدوح وأكرم حسني ومحمد ثروت — روتانا ستوديوز."
-  },
-  {
-   "id": "fm-ytmwlaml50d_e",
-   "title": "الكنز: الحقيقة والخيال",
-   "youtube": "mwlAMl50d-E",
-   "duration": 9407,
-   "channel": "روتانا سينما السعودية",
-   "description": "بطولة محمد سعد ومحمد رمضان وهند صبري — نسخة روتانا سينما الرسمية."
-  },
-  {
-   "id": "fm-ytubfvkb5vmdg",
-   "title": "الغسالة",
-   "youtube": "UBFVkb5VMDg",
-   "duration": 5062,
-   "channel": "روتانا كوميدي",
-   "description": "كوميديا ومغامرة — أول عرض من قناة روتانا كوميدي الرسمية."
-  },
-  {
-   "id": "fm-ytahh1krokviq",
-   "title": "المجنون",
-   "youtube": "aHH1kROKviQ",
-   "duration": 7197,
-   "channel": "ماسبيرو زمان",
-   "description": "بطولة وحيد سيف وأنعام سالوسة — من أرشيف ماسبيرو زمان الرسمي."
-  },
-  {
-   "id": "fm-ytjpevjqdaaay",
-   "title": "131 أشغال",
-   "youtube": "JPevjQDAAaY",
-   "duration": 6879,
-   "channel": "شركة أفلام النصر",
-   "description": "بطولة نور الشريف ونجاح الموجي — الفيلم الكامل من شركة أفلام النصر."
-  },
-  {
-   "id": "fm-ytqd9__5afe00",
-   "title": "شد أجزاء",
-   "youtube": "Qd9__5aFE00",
-   "duration": 5962,
-   "channel": "السبكي للإنتاج الفني",
-   "description": "بطولة محمد رمضان ودونيا سمير غانم وياسر جلال — السبكي للإنتاج الفني."
-  },
-  {
-   "id": "fm-yti6pc_oyjrhi",
-   "title": "حياتي مبهدلة 2 — تتح",
-   "youtube": "I6pc_OYjRHI",
-   "duration": 6042,
-   "channel": "السبكي للإنتاج الفني",
-   "description": "الجزء الثاني بطولة محمد سعد ونيكول سابا — السبكي للإنتاج الفني."
-  },
-  {
-   "id": "fm-ytakt6jx42dek",
-   "title": "حد سامع حاجة",
-   "youtube": "AkT6jx42Dek",
-   "duration": 5056,
-   "channel": "السبكي للإنتاج الفني",
-   "description": "كوميديا بطولة رامز جلال وماجد الكدواني ومحيي إسماعيل — السبكي للإنتاج الفني."
-  },
-  {
-   "id": "fm-ytc7zdcg2w92i",
-   "title": "حماتي بتحبني",
-   "youtube": "C7zdCG2w92I",
-   "duration": 5740,
-   "channel": "السبكي للإنتاج الفني",
-   "description": "بطولة حمادة هلال وإيمان العاصي وسمير غانم — السبكي للإنتاج الفني."
-  },
-  {
-   "id": "fm-ytzvy56r6a_fo",
-   "title": "أبو شنب",
-   "youtube": "ZVy56r6a-Fo",
-   "duration": 6544,
-   "channel": "السبكي للإنتاج الفني",
-   "description": "بطولة ياسمين عبد العزيز وظافر العابدين وبيومي فؤاد — السبكي للإنتاج الفني."
-  },
-  {
-   "id": "fm-yttzw_enyl74m",
-   "title": "أنا الماضي",
-   "youtube": "Tzw-enyl74M",
-   "duration": 7934,
-   "channel": "ميلودي كلاسيك",
-   "description": "فيلم أنا الماضي — نسخة قناة ميلودي كلاسيك الرسمية."
-  },
-  {
-   "id": "fm-ytp2bmrle2qsi",
-   "title": "1000 حمدالله ع السلامة",
-   "youtube": "P2BmrLE2QSI",
-   "duration": 6773,
-   "channel": "مجموعة العدل",
-   "description": "كوميديا ومغامرة بطولة يسرا وشيماء سيف — مجموعة العدل الرسمية."
-  },
-  {
-   "id": "fm-131-ashghal",
-   "title": "131 أشغال",
-   "youtube": "HhTMndrWO54",
-   "duration": 7329,
-   "channel": "شركة أفلام النصر",
-   "description": "فيلم من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/HhTMndrWO54/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-el-ragol-el-shares",
-   "title": "الرجل الشرس",
-   "youtube": "lm6GNpHy7m0",
-   "duration": 7030,
-   "channel": "شركة أفلام النصر",
-   "description": "فيلم أكشن من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/lm6GNpHy7m0/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-ghaltet-om",
-   "title": "غلطة أم",
-   "youtube": "SdBaCqR_TWU",
-   "duration": 7005,
-   "channel": "شركة أفلام النصر",
-   "description": "دراما عائلية من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/SdBaCqR_TWU/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-abna2-el-samt",
-   "title": "أبناء الصمت",
-   "youtube": "PZpoh02Mf_A",
-   "duration": 6756,
-   "channel": "شركة أفلام النصر",
-   "description": "دراما من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/PZpoh02Mf_A/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-el-raseef",
-   "title": "الرصيف",
-   "youtube": "oRWUYmNM7-g",
-   "duration": 6568,
-   "channel": "شركة أفلام النصر",
-   "description": "فيلم من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/oRWUYmNM7-g/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-mostafa-kamel",
-   "title": "مصطفى كامل",
-   "youtube": "pJ_5_Zhy4Uc",
-   "duration": 6515,
-   "channel": "شركة أفلام النصر",
-   "description": "فيلم تاريخي من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/pJ_5_Zhy4Uc/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-asfor-laho-anyab",
-   "title": "عصفور له أنياب",
-   "youtube": "PbAO8zOsbPA",
-   "duration": 6022,
-   "channel": "شركة أفلام النصر",
-   "description": "دراما من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/PbAO8zOsbPA/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-khafaya-el-donia",
-   "title": "خفايا الدنيا",
-   "youtube": "YOI-CBSMEGU",
-   "duration": 5548,
-   "channel": "شركة أفلام النصر",
-   "description": "من أندر الأفلام المصرية، من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/YOI-CBSMEGU/maxresdefault.jpg",
-   "year": 1942
-  },
-  {
-   "id": "fm-set-el-qasr",
-   "title": "سيدة القصر",
-   "youtube": "dPNER-h9KLQ",
-   "duration": 5192,
-   "channel": "شركة أفلام النصر",
-   "description": "فيلم من أرشيف شركة أفلام النصر الرسمية.",
-   "poster": "https://i.ytimg.com/vi/dPNER-h9KLQ/hqdefault.jpg"
-  },
-  {
-   "id": "fm-ayoub",
-   "title": "أيوب",
-   "youtube": "9gKx7RbSTcM",
-   "duration": 6525,
-   "channel": "ماسبيرو زمان",
-   "description": "الفيلم العربي من أرشيف ماسبيرو زمان الرسمي.",
-   "poster": "https://i.ytimg.com/vi/9gKx7RbSTcM/hqdefault.jpg"
-  },
-  {
-   "id": "fm-saheb-el-emara",
-   "title": "صاحب العمارة",
-   "youtube": "dZS1YGsAFfU",
-   "duration": 6497,
-   "channel": "ماسبيرو زمان",
-   "description": "الفيلم العربي من أرشيف ماسبيرو زمان الرسمي.",
-   "poster": "https://i.ytimg.com/vi/dZS1YGsAFfU/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-el-ragol-wel-qodban",
-   "title": "الرجل والقضبان",
-   "youtube": "kKjIgJc61Qs",
-   "duration": 5302,
-   "channel": "ماسبيرو زمان",
-   "description": "الفيلم العربي من أرشيف ماسبيرو زمان الرسمي.",
-   "poster": "https://i.ytimg.com/vi/kKjIgJc61Qs/hqdefault.jpg"
-  },
-  {
-   "id": "fm-el-moraheqat",
-   "title": "المراهقات",
-   "youtube": "VXsHNjD4b-E",
-   "duration": 6991,
-   "channel": "ميلودي كلاسيك",
-   "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
-   "poster": "https://i.ytimg.com/vi/VXsHNjD4b-E/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-qessa-mamnoua",
-   "title": "قصة ممنوعة",
-   "youtube": "9T4-khJWNtw",
-   "duration": 6439,
-   "channel": "ميلودي كلاسيك",
-   "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
-   "poster": "https://i.ytimg.com/vi/9T4-khJWNtw/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-el-mal-wel-banoun",
-   "title": "المال والبنون",
-   "youtube": "dd1Zh2iqaqg",
-   "duration": 6238,
-   "channel": "ميلودي كلاسيك",
-   "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
-   "poster": "https://i.ytimg.com/vi/dd1Zh2iqaqg/sddefault.jpg"
-  },
-  {
-   "id": "fm-bent-17",
-   "title": "بنت 17",
-   "youtube": "ZbkhG8WCs8A",
-   "duration": 6222,
-   "channel": "ميلودي كلاسيك",
-   "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
-   "poster": "https://i.ytimg.com/vi/ZbkhG8WCs8A/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-nashid-el-amal",
-   "title": "نشيد الأمل",
-   "youtube": "0l3vHgETuG8",
-   "duration": 5463,
-   "channel": "ميلودي كلاسيك",
-   "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
-   "poster": "https://i.ytimg.com/vi/0l3vHgETuG8/sddefault.jpg"
-  },
-  {
-   "id": "fm-ala-kifak",
-   "title": "على كيفك",
-   "youtube": "Q1-EltXwiDM",
-   "duration": 5378,
-   "channel": "ميلودي كلاسيك",
-   "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
-   "poster": "https://i.ytimg.com/vi/Q1-EltXwiDM/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-el-regal-la-yatazawagon",
-   "title": "الرجال لا يتزوجون الجميلات",
-   "youtube": "npYJtHjkxD0",
-   "duration": 5296,
-   "channel": "ميلودي كلاسيك",
-   "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
-   "poster": "https://i.ytimg.com/vi/npYJtHjkxD0/sddefault.jpg"
-  },
-  {
-   "id": "fm-said-el-hitan",
-   "title": "صيد الحيتان",
-   "youtube": "UYdU_8PxJUY",
-   "duration": 5331,
-   "channel": "أنتيكا دراما",
-   "description": "من أرشيف السينما المصرية على قناة أنتيكا دراما.",
-   "poster": "https://i.ytimg.com/vi/UYdU_8PxJUY/maxresdefault.jpg"
-  },
-  {
-   "id": "fm-el-shaytan-yastaeed",
-   "title": "الشيطان يستعد للرحيل",
-   "youtube": "wT0q8Cgy7Uo",
-   "duration": 5481,
-   "channel": "صباحو دراما",
-   "description": "من أرشيف ماسبيرو زمان على قناة صباحو دراما.",
-   "poster": "https://i.ytimg.com/vi/wT0q8Cgy7Uo/maxresdefault.jpg"
-  }
- ],
- "live": [
-  {
-   "id": "lv-alqahera-news",
-   "name": "القاهرة الإخبارية",
-   "category": "أخبار",
-   "youtube": "6dcQ5sh99YQ"
-  },
-  {
-   "id": "lv-alkahera-walnas",
-   "name": "القاهرة والناس",
-   "category": "أخبار",
-   "youtube": "ENOR_-SUZkA"
-  },
-  {
-   "id": "lv-maspero-drama",
-   "name": "ماسبيرو دراما",
-   "category": "دراما",
-   "youtube": "oEUNOgvim1s"
-  },
-  {
-   "id": "lv-maspero-zaman",
-   "name": "ماسبيرو زمان",
-   "category": "دراما",
-   "youtube": "RpOyP0JmtVs"
-  },
-  {
-   "id": "lv-quran-makkah",
-   "name": "قناة القرآن الكريم",
-   "category": "دينية",
-   "youtube": "IsJTAdC3-Jw"
-  }
- ],
- "sports": [
-  {
-   "id": "sp-mahalla-ahly-r10",
-   "title": "غزل المحلة 1-2 الأهلي",
-   "teams": "غزل المحلة × الأهلي",
-   "date": "2026-12-10",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "u9vw4yRNJ1w",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-petrol-zed-r10",
-   "title": "بترول أسيوط 0-2 زد",
-   "teams": "بترول أسيوط × زد",
-   "date": "2026-12-10",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "uNZ80qqBiC0",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-suez-pyramids-r10",
-   "title": "منتخب السويس بتروجت 0-2 بيراميدز",
-   "teams": "منتخب السويس بتروجت × بيراميدز",
-   "date": "2026-12-10",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "bHsmU7bPlh4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-modern-qanah-r10",
-   "title": "مودرن سبورت 0-0 القناة",
-   "teams": "مودرن سبورت × القناة",
-   "date": "2026-12-09",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "SSP1caM1Xcw",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-masry-r10",
-   "title": "الزمالك 1-1 المصري",
-   "teams": "الزمالك × المصري",
-   "date": "2026-12-09",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "lJuwwXPGL8M",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-palmeiras-toluca-ic",
-   "title": "Palmeiras vs Toluca",
-   "teams": "بالميراس × تولوكا",
-   "date": "2026-12-09",
-   "comp": "كأس إنتركونتيننتال FIFA — ملخص",
-   "youtube": "35dhGgsYzOE",
-   "channel": "beIN SPORTS USA"
-  },
-  {
-   "id": "sp-ceramica-mokawloon-r10",
-   "title": "سيراميكا كليوباترا 0-0 المقاولون العرب",
-   "teams": "سيراميكا كليوباترا × المقاولون العرب",
-   "date": "2026-12-08",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "8aGlHRVV4eM",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-ittihad-sharqia-r10",
-   "title": "الاتحاد السكندري 2-2 الشرقية إنبي",
-   "teams": "الاتحاد السكندري × الشرقية إنبي",
-   "date": "2026-12-08",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "giJy5EAWyK4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-talaa-geish-wadi-degla-r10",
-   "title": "طلائع الجيش 1-1 وادي دجلة",
-   "teams": "طلائع الجيش × وادي دجلة",
-   "date": "2026-12-08",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "u91Cbbo5U8I",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-bank-ahly-gouna-r10",
-   "title": "البنك الأهلي 3-0 الجونة",
-   "teams": "البنك الأهلي × الجونة",
-   "date": "2026-12-08",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "ZpH78DCtCug",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-bein-uitlz-ncnrm",
-   "title": "ملخص مباراة الهلال والعين | دوري أبطال آسيا للنخبة - الجولة السادسة",
-   "teams": "الهلال والعين",
-   "date": "2026-12-07",
-   "comp": "دوري أبطال آسيا للنخبة",
-   "youtube": "uitLZ-NCnrM",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-wl6wlavvdgs",
-   "title": "ملخص مباراة السد والقوة الجوية | دوري أبطال آسيا للنخبة - الجولة السادسة",
-   "teams": "السد والقوة الجوية",
-   "date": "2026-12-07",
-   "comp": "دوري أبطال آسيا للنخبة",
-   "youtube": "WL6wlavvdGs",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-vaavi-ofjru",
-   "title": "ملخص مباراة أتليتيكو مدريد وريال بيتيس | الدوري الإسباني - الجولة 15",
-   "teams": "أتليتيكو مدريد وريال بيتيس",
-   "date": "2026-12-06",
-   "comp": "الدوري الإسباني",
-   "youtube": "VAAvI-oFjrU",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-acz_asyu9os",
-   "title": "ملخص مباراة إف سي نواذيبو الموريتاني والترجي التونسي | دوري أبطال إفريقيا - الجولة 2",
-   "teams": "إف سي نواذيبو الموريتاني والترجي التونسي",
-   "date": "2026-12-06",
-   "comp": "دوري أبطال إفريقيا",
-   "youtube": "ACz_asyU9Os",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-iirkavmp2cg",
-   "title": "ملخص مباراة طرابزون سبور وتشوروم | الدوري التركي - الجولة 14",
-   "teams": "طرابزون سبور وتشوروم",
-   "date": "2026-12-06",
-   "comp": "الدوري التركي",
-   "youtube": "iIRkaVmP2Cg",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-nntd4hls3hk",
-   "title": "ملخص مباراة أسكو دي كارا والأهلي المصري | كأس الاتحاد الإفريقي - الجولة 2",
-   "teams": "أسكو دي كارا والأهلي المصري",
-   "date": "2026-12-06",
-   "comp": "كأس الاتحاد الإفريقي",
-   "youtube": "nntd4hLS3Hk",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-6wce6yumzuq",
-   "title": "ملخص مباراة توتنهام وأرسنال | الدوري الإنجليزي الممتاز - الجولة 14",
-   "teams": "توتنهام وأرسنال",
-   "date": "2026-12-06",
-   "comp": "الدوري الإنجليزي الممتاز",
-   "youtube": "6WcE6yumzUQ",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-jz5n8f8skh0",
-   "title": "ملخص مباراة أتلتيك بلباو وريال مدريد | الدوري الإسباني - الجولة 15",
-   "teams": "أتلتيك بلباو وريال مدريد",
-   "date": "2026-12-06",
-   "comp": "الدوري الإسباني",
-   "youtube": "jz5n8F8sKh0",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-tersana-entag-harby",
-   "title": "الترسانة 1-0 الإنتاج الحربي",
-   "teams": "الترسانة × الإنتاج الحربي",
-   "date": "2026-12-04",
-   "comp": "دوري المحترفين المصري — ملخص",
-   "youtube": "OsfEM55Ni6Q",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-baladeya-mahalla-dairut",
-   "title": "بلدية المحلة 1-0 ديروط",
-   "teams": "بلدية المحلة × ديروط",
-   "date": "2026-12-04",
-   "comp": "دوري المحترفين المصري — ملخص",
-   "youtube": "aXN5zjGbA1w",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-talaa-geish-ittihad",
-   "title": "طلائع الجيش 1-1 الاتحاد السكندري",
-   "teams": "طلائع الجيش × الاتحاد السكندري",
-   "date": "2026-12-03",
-   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
-   "youtube": "TwPRQ134kmY",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-farco-ismaily",
-   "title": "فاركو 2-0 الإسماعيلي",
-   "teams": "فاركو × الإسماعيلي",
-   "date": "2026-12-03",
-   "comp": "دوري المحترفين المصري — ملخص",
-   "youtube": "kqYtXZQRDTw",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-mansoura-sikka-hadid",
-   "title": "المنصورة 2-2 السكة الحديد",
-   "teams": "المنصورة × السكة الحديد",
-   "date": "2026-12-03",
-   "comp": "دوري المحترفين المصري — ملخص",
-   "youtube": "gFVczip7MI0",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-petrol-assiut-mokawloon",
-   "title": "بترول أسيوط 0-2 المقاولون العرب",
-   "teams": "بترول أسيوط × المقاولون العرب",
-   "date": "2026-12-03",
-   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
-   "youtube": "oIstfeGA3RA",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-suez-abuqir-goals",
-   "title": "منتخب السويس بتروجت 0-2 أبو قير للأسمدة",
-   "teams": "منتخب السويس بتروجت × أبو قير للأسمدة",
-   "date": "2026-12-03",
-   "comp": "كأس عاصمة مصر — ملخص",
-   "youtube": "2hL14_vXPNk",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-ceramica-mahalla",
-   "title": "سيراميكا كليوباترا 3-0 غزل المحلة",
-   "teams": "سيراميكا كليوباترا × غزل المحلة",
-   "date": "2026-12-02",
-   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
-   "youtube": "ypImsVI8M7Y",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-gouna-sharqia-enppi",
-   "title": "الجونة 0-2 الشرقية إنبي",
-   "teams": "الجونة × الشرقية إنبي",
-   "date": "2026-12-02",
-   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
-   "youtube": "wbl1YQhMyog",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zed-wadi-degla",
-   "title": "زد 1-1 وادي دجلة",
-   "teams": "زد × وادي دجلة",
-   "date": "2026-12-02",
-   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
-   "youtube": "HegUxSvdHSE",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-pyramids-future-goals",
-   "title": "أهداف بيراميدز 4-2 مودرن فيوتشر",
-   "teams": "بيراميدز × مودرن فيوتشر",
-   "date": "2026-12-01",
-   "comp": "كأس عاصمة مصر — الجولة 3",
-   "youtube": "L9j4u6BJOfY",
-   "channel": "ON Sport"
-  },
-  {
-   "id": "sp-ahly-pyramids-r9",
-   "title": "الأهلي 0-2 بيراميدز",
-   "teams": "الأهلي × بيراميدز",
-   "date": "2026-11-23",
-   "comp": "الدوري المصري — الجولة 9",
-   "youtube": "FV-v8quQ-io",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-gouna-zamalek-r9",
-   "title": "الجونة 1-2 الزمالك",
-   "teams": "الجونة × الزمالك",
-   "date": "2026-11-23",
-   "comp": "الدوري المصري — الجولة 9",
-   "youtube": "VO0iiTWfVP8",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-ahly-sikka-cup",
-   "title": "الأهلي 3-0 السكة الحديد",
-   "teams": "الأهلي × السكة الحديد",
-   "date": "2026-11-07",
-   "comp": "كأس مصر — دور الـ32",
-   "youtube": "0UmvKSIdELY",
-   "channel": "Sports United"
-  },
-  {
-   "id": "sp-ceramica-zed-goals",
-   "title": "أهداف سيراميكا كليوباترا 2-1 زد",
-   "teams": "سيراميكا كليوباترا × زد",
-   "date": "2026-10-31",
-   "comp": "دوري ORA — الجولة 8",
-   "youtube": "N6nlIjXBL6M",
-   "channel": "ON Sport"
-  },
-  {
-   "id": "sp-ahly-modern-r8",
-   "title": "الأهلي 0-1 مودرن سبورت",
-   "teams": "الأهلي × مودرن سبورت",
-   "date": "2026-10-29",
-   "comp": "دوري ORA — الجولة 8",
-   "youtube": "AN0j70b5JQs",
-   "channel": "ON Sport"
-  },
-  {
-   "id": "sp-zamalek-mokawloon-r8",
-   "title": "الزمالك 2-1 المقاولون العرب",
-   "teams": "الزمالك × المقاولون العرب",
-   "date": "2026-10-28",
-   "comp": "الدوري المصري — الجولة 8",
-   "youtube": "OL4KgkwDlZA",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-assiut-zamalek-r7",
-   "title": "بترول أسيوط 0-1 الزمالك",
-   "teams": "بترول أسيوط × الزمالك",
-   "date": "2026-10-20",
-   "comp": "الدوري المصري — الجولة 7",
-   "youtube": "NMJQBR7r0Q8",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-smouha-ceramica-goals",
-   "title": "أهداف سموحة 0-2 سيراميكا كليوباترا",
-   "teams": "سموحة × سيراميكا كليوباترا",
-   "date": "2026-09-08",
-   "comp": "الدوري المصري — الجولة 4",
-   "youtube": "FRNdzwTIX74",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-suez-masry-goals",
-   "title": "أهداف منتخب السويس بتروجت 2-1 المصري",
-   "teams": "منتخب السويس بتروجت × المصري",
-   "date": "2026-09-07",
-   "comp": "الدوري المصري — الجولة 4",
-   "youtube": "Y-1rg5YKKVQ",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-ittihad-assiut-r4",
-   "title": "الاتحاد السكندري 1-0 بترول أسيوط",
-   "teams": "الاتحاد السكندري × بترول أسيوط",
-   "date": "2026-09-07",
-   "comp": "دوري ORA — الجولة 4",
-   "youtube": "5rEFe14M9d4",
-   "channel": "Sports United"
-  },
-  {
-   "id": "sp-round3-goals",
-   "title": "جميع أهداف الجولة 3",
-   "teams": "الدوري المصري",
-   "date": "2026-09-05",
-   "comp": "الدوري المصري — الجولة 3",
-   "youtube": "VSV5k9yBJH8",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-suez-r3",
-   "title": "الزمالك 2-1 منتخب السويس بتروجت",
-   "teams": "الزمالك × منتخب السويس بتروجت",
-   "date": "2026-08-31",
-   "comp": "الدوري المصري — الجولة 3",
-   "youtube": "QLXoo9dTjp4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-masry-pyramids-r3",
-   "title": "المصري 0-1 بيراميدز",
-   "teams": "المصري × بيراميدز",
-   "date": "2026-08-31",
-   "comp": "دوري ORA — الجولة 3",
-   "youtube": "6xcBMk7wpYQ",
-   "channel": "Sports United"
-  },
-  {
-   "id": "sp-mokawloon-masry-goals",
-   "title": "أهداف المقاولون العرب 2-3 المصري",
-   "teams": "المقاولون العرب × المصري",
-   "date": "2026-08-27",
-   "comp": "دوري ORA — الجولة 2",
-   "youtube": "N155mEuF4bE",
-   "channel": "ON Sport"
-  },
-  {
-   "id": "sp-ahly-sharqia-r1",
-   "title": "الأهلي 3-2 الشرقية إنبي",
-   "teams": "الأهلي × الشرقية إنبي",
-   "date": "2026-08-23",
-   "comp": "الدوري المصري — الجولة 1",
-   "youtube": "9OcELOXQg2c",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-ceramica-qanah-goals",
-   "title": "أهداف سيراميكا كيلوباترا 2-1 القناة",
-   "teams": "سيراميكا كيلوباترا × القناة",
-   "date": "2026-08-23",
-   "comp": "دوري ORA — الجولة 1",
-   "youtube": "3Xid8kijkFc",
-   "channel": "ON Sport"
-  },
-  {
-   "id": "sp-mahalla-pyramids-r1",
-   "title": "غزل المحلة 0-3 بيراميدز",
-   "teams": "غزل المحلة × بيراميدز",
-   "date": "2026-08-22",
-   "comp": "الدوري المصري — الجولة 1",
-   "youtube": "UgdSPZ1XtUM",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-mahalla-pyramids-goals",
-   "title": "أهداف غزل المحلة 0-3 بيراميدز",
-   "teams": "غزل المحلة × بيراميدز",
-   "date": "2026-08-22",
-   "comp": "الدوري المصري — الجولة 1",
-   "youtube": "JxDy5OgICrU",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ittihad-r1",
-   "title": "الزمالك 0-0 الاتحاد السكندري",
-   "teams": "الزمالك × الاتحاد السكندري",
-   "date": "2026-08-21",
-   "comp": "الدوري المصري — الجولة 1",
-   "youtube": "HeRmcdc98fc",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ahly-r26",
-   "title": "الزمالك 0-3 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2026-05-02",
-   "comp": "الدوري المصري — الجولة 26",
-   "youtube": "tkhjJXANAO4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ahly-goals",
-   "title": "أهداف الزمالك 0-3 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2026-05-01",
-   "comp": "الدوري المصري — الجولة 26",
-   "youtube": "msxCR_1Csf4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ahly-2024",
-   "title": "الزمالك 2-1 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2024-04-15",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "hUhJFYGgFNo",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-bein-kvjacu4xlus",
-   "title": "ملخص مباراة الأردن والمغرب (2-3) | كأس العرب FIFA قطر 2025™ - النهائي",
-   "teams": "الأردن والمغرب (2-3)",
-   "date": "قبل 11 شهرًا",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "KvJAcU4xlUs",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-ydfnm_qck9a",
-   "title": "ملخص مباراة المغرب والإمارات (3-0) | كأس العرب FIFA قطر 2025™ - الدور النصف النهائي",
-   "teams": "المغرب والإمارات (3-0)",
-   "date": "قبل 11 شهرًا",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "YDfnM_QCK9A",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein--7mlwixrnmm",
-   "title": "ملخص مباراة تونس وسوريا (0-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
-   "teams": "تونس وسوريا (0-1)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "-7mlwixrnMM",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-ycgq8ybcuku",
-   "title": "ملخص مباراة مصر والأردن (0-3) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
-   "teams": "مصر والأردن (0-3)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "Ycgq8YbcUKU",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-xsakpelgdp8",
-   "title": "ملخص مباراة البحرين والجزائر (1-5) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
-   "teams": "البحرين والجزائر (1-5)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "XsakpelGDP8",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-ponf4dmfmkm",
-   "title": "ملخص مباراة فلسطين والسعودية (1-2) | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
-   "teams": "فلسطين والسعودية (1-2)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "PoNf4DmFmkM",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-uufiz4e14is",
-   "title": "ملخص مباراة الكويت والأردن (1-3) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
-   "teams": "",
-   "date": "",
-   "comp": "ملخص مباراة",
-   "youtube": "uufiZ4E14Is",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-jgogmtf3_r8",
-   "title": "ملخص مباراة الأردن والإمارات (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
-   "teams": "الأردن والإمارات (2-1)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "jgOGMTf3_R8",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-3tgruga2bs4",
-   "title": "ملخص مباراة سوريا وقطر (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
-   "teams": "",
-   "date": "",
-   "comp": "ملخص مباراة",
-   "youtube": "3tGRUgA2Bs4",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-qdnrs6cxrli",
-   "title": "ملخص مباراة سوريا وفلسطين (0-0) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
-   "teams": "سوريا وفلسطين (0-0)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "QdNRS6cXrLI",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-snjspxneppq",
-   "title": "ملخص مباراة الأردن والعراق (1-0) | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
-   "teams": "الأردن والعراق (1-0)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "sNjSPXneppQ",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-jshm7yjoic4",
-   "title": "ملخص مباراة فلسطين وتونس (2-2) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
-   "teams": "",
-   "date": "",
-   "comp": "ملخص مباراة",
-   "youtube": "jShM7yJOIc4",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-0oz0n9vqjhk",
-   "title": "ملخص مباراة الجزائر والإمارات | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
-   "teams": "الجزائر والإمارات",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "0oZ0N9vQjhk",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-ppt1-4c3t3u",
-   "title": "ملخص مباراة السعودية والأردن (0-1) | كأس العرب FIFA قطر 2025™ - الدور النصف النهائي",
-   "teams": "السعودية والأردن (0-1)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "PPt1-4c3t3U",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-609j_eqsv2o",
-   "title": "ملخص مباراة جزر القمر والسعودية (1-3) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
-   "teams": "",
-   "date": "",
-   "comp": "ملخص مباراة",
-   "youtube": "609j_eqSV2o",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-uxvaqj-rqpi",
-   "title": "ملخص مباراة السعودية وعُمان (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
-   "teams": "",
-   "date": "",
-   "comp": "ملخص مباراة",
-   "youtube": "UXVAQj-rqPI",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-o1xhe1n2i78",
-   "title": "ملخص مباراة السودان والعراق (0-2) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
-   "teams": "السودان والعراق (0-2)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "o1XhE1N2i78",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-99f4izl3fvs",
-   "title": "ملخص مباراة المغرب وسوريا (1-0) | | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
-   "teams": "المغرب وسوريا (1-0)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "99F4izl3fvs",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-qmw_fo6_9ys",
-   "title": "ملخص مباراة الإمارات ومصر (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
-   "teams": "الإمارات ومصر (1-1)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "qMW_FO6_9ys",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-hm1x5p9g30s",
-   "title": "ملخص مباراة عُمان والمغرب (0-0) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
-   "teams": "عُمان والمغرب (0-0)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "Hm1x5P9g30s",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-_p8grsvu7ya",
-   "title": "ملخص مباراة المغرب والسعودية (1-0) | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
-   "teams": "المغرب والسعودية (1-0)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "_P8GrsVu7yA",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-rpabgwtaqhm",
-   "title": "ملخص مباراة مصر والكويت (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
-   "teams": "",
-   "date": "",
-   "comp": "ملخص مباراة",
-   "youtube": "RPAbGwTAQhM",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-jlhp0shj7_4",
-   "title": "ملخص مباراة عُمان وجزر القمر (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
-   "teams": "عُمان وجزر القمر (2-1)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "jlHp0sHJ7_4",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-hky7mvyyrga",
-   "title": "ملخص مباراة الإمارات والكويت (3-1) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
-   "teams": "الإمارات والكويت (3-1)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "HKY7MvYyRGA",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-c3uh2ts-ehm",
-   "title": "ملخص مباراة المغرب وجزر القمر (3-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
-   "teams": "المغرب وجزر القمر (3-1)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "c3UH2TS-EhM",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-f3btzqlndqk",
-   "title": "ملخص مباراة الجزائر والعراق (2-0) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
-   "teams": "الجزائر والعراق (2-0)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "f3BTzqlNDqk",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-ml0mjadcyry",
-   "title": "ملخص مباراة قطر وتونس (0-3) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
-   "teams": "قطر وتونس (0-3)",
-   "date": "",
-   "comp": "كأس العرب FIFA قطر 2025",
-   "youtube": "ml0mJAdcyRY",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-z2zdvbc10u0",
-   "title": "ملخص مباراة الجزائر والسودان (0-0) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
-   "teams": "",
-   "date": "",
-   "comp": "ملخص مباراة",
-   "youtube": "z2ZdVbC10U0",
-   "channel": "beIN SPORTS",
-   "external": true
-  },
-  {
-   "id": "sp-bein-a9wj4pau4zm",
-   "title": "ملخص مباراة العراق والبحرين (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
-   "teams": "",
-   "date": "",
-   "comp": "ملخص مباراة",
-   "youtube": "a9wj4pau4zM",
-   "channel": "beIN SPORTS",
-   "external": true
-  }
- ],
- "specials": [
-  {
-   "id": "sp-aou4qorxpnq",
-   "title": "مسرحية غربة بطولة دريد لحام ونهاد قلعي - نسخة محسّنة بالذكاء الاصطناعي",
-   "guest": "مسرحية كاملة",
-   "youtube": "AoU4QORXpnQ",
-   "duration": 9704,
-   "channel": "القناة الرسمية للفنان دريد لحام",
-   "description": "عرض مسرحي كامل من القناة الرسمية"
-  },
-  {
-   "id": "sp-zyejemqmxqq",
-   "title": "مسرحية كامل ابتسم - مسرح مصر",
-   "guest": "مسرحية كاملة",
-   "youtube": "zyejEMqMXQQ",
-   "duration": 5804,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية"
-  },
-  {
-   "id": "sp-8eenpdank7w",
-   "title": "مسرحية ضيعة تشرين بطولة دريد لحام ونهاد قلعي - دقة محسّنة بالذكاء الاصطناعي",
-   "guest": "مسرحية كاملة",
-   "youtube": "8eEnPDAnK7w",
-   "duration": 8616,
-   "channel": "القناة الرسمية للفنان دريد لحام",
-   "description": "عرض مسرحي كامل من القناة الرسمية"
-  },
-  {
-   "id": "sp-aoqvtevgom4",
-   "title": "مسرحية صعيدي فوق صفيح ساخن | مسرح مصر",
-   "guest": "مسرحية كاملة",
-   "youtube": "AoqvTevGoM4",
-   "duration": 4340,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية"
-  },
-  {
-   "id": "sp-zld6apat9d8",
-   "title": "مسرحية المغامرون | مسرح مصر",
-   "guest": "مسرحية كاملة",
-   "youtube": "Zld6aPAT9d8",
-   "duration": 5284,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية"
-  },
-  {
-   "id": "sp-jrzkgps8dqm",
-   "title": "مسرحية سعيد بهججة",
-   "guest": "حمدي الميرغني",
-   "youtube": "JRZkgPS8DqM",
-   "duration": 2721,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-zyqsxnk-uqi",
-   "title": "مسرحية شكشوكة المحامي",
-   "guest": "حمدي الميرغني",
-   "youtube": "ZyqSXnk-uQI",
-   "duration": 2806,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-ci9lewwif58",
-   "title": "مسرحية سعيد كلهم",
-   "guest": "حمدي الميرغني",
-   "youtube": "ci9LEWwif58",
-   "duration": 2509,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-2g_3zyf9xqw",
-   "title": "مسرحية هريدي في مصر",
-   "guest": "حمدي الميرغني",
-   "youtube": "2g_3Zyf9XQw",
-   "duration": 2612,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-4xkx48qgnkk",
-   "title": "مسرحية ساعة ضحك مع علي ربيع",
-   "guest": "مسرحية كاملة",
-   "youtube": "4xkX48QGnkk",
-   "duration": 3866,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-5ivwzyqeo9o",
-   "title": "مسرحية الكينج",
-   "guest": "علي ربيع",
-   "youtube": "5iVwzyqeO9o",
-   "duration": 2820,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-mz_hg4wcjpy",
-   "title": "مسرحية المايسترو",
-   "guest": "علي ربيع",
-   "youtube": "Mz_hg4wCJPY",
-   "duration": 2850,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-raqiuhcwlno",
-   "title": "مسرحية الأعرج",
-   "guest": "علي ربيع",
-   "youtube": "RaQiuhCwlNo",
-   "duration": 2824,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-_-pabjh7qrg",
-   "title": "مسرحية شيكو وإبليس",
-   "guest": "اوس اوس",
-   "youtube": "_-Pabjh7Qrg",
-   "duration": 2718,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-a0eqchcet5m",
-   "title": "مسرحية دكتور فاهم",
-   "guest": "علي ربيع",
-   "youtube": "a0EqCHcET5M",
-   "duration": 2421,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-jq1pe0zclfg",
-   "title": "مسرحية المعلم شعبان",
-   "guest": "علي ربيع",
-   "youtube": "jQ1PE0ZclFg",
-   "duration": 2724,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-wrgix7dxcyu",
-   "title": "مسرحية القاتل",
-   "guest": "اوس اوس",
-   "youtube": "wrGIx7dxcyU",
-   "duration": 2399,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-8zpkkymi9zc",
-   "title": "مسرحية فرقة عبد العال الشعبية",
-   "guest": "مسرحية كاملة",
-   "youtube": "8zPKkYmi9zc",
-   "duration": 3217,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-swmwjnzf25m",
-   "title": "مسرحية الي فاكر فاكر",
-   "guest": "مسرحية كاملة",
-   "youtube": "sWMwJnzF25M",
-   "duration": 3797,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-wnch1ukm6nw",
-   "title": "مسرحية ساعة الصفر",
-   "guest": "مسرحية كاملة",
-   "youtube": "wNCh1uKM6nw",
-   "duration": 4420,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-n12t423uk9m",
-   "title": "مسرحية هروب ليلة الدخلة",
-   "guest": "مسرحية كاملة",
-   "youtube": "N12t423uK9M",
-   "duration": 4107,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-ntikurwpzss",
-   "title": "مسرحية البضاعة معايا",
-   "guest": "مسرحية كاملة",
-   "youtube": "ntiKuRwPzss",
-   "duration": 6119,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-0w6uuz3bwi0",
-   "title": "مسرحية آخر العنقود",
-   "guest": "مسرحية كاملة",
-   "youtube": "0w6uuZ3Bwi0",
-   "duration": 4776,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-u3aumd90g8g",
-   "title": "مسرحية صفقة العمر",
-   "guest": "مسرحية كاملة",
-   "youtube": "U3AuMd90G8g",
-   "duration": 4162,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-ulhkrnrudla",
-   "title": "مسرحية جدو حبيبي",
-   "guest": "مسرحية كاملة",
-   "youtube": "ULhkrnRudLA",
-   "duration": 4782,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-n60czhdf1lg",
-   "title": "مسرحية يوم ملوش لازمة",
-   "guest": "مسرحية كاملة",
-   "youtube": "N60Czhdf1lg",
-   "duration": 5578,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-qt8dj2fq-lw",
-   "title": "مسرحية البطل الخارق",
-   "guest": "مسرحية كاملة",
-   "youtube": "QT8Dj2fq-Lw",
-   "duration": 2747,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-qfsqgx3dl1w",
-   "title": "مسرحية الأختين الحلوين",
-   "guest": "مسرحية كاملة",
-   "youtube": "qFSQgX3dl1w",
-   "duration": 3017,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-cizd_t85gs0",
-   "title": "مسرحية الست ثومة",
-   "guest": "مسرحية كاملة",
-   "youtube": "cIzd_T85GS0",
-   "duration": 4035,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-zu9fumv9alm",
-   "title": "مسرحية هنود ولكن ظرفاء",
-   "guest": "مسرحية كاملة",
-   "youtube": "zU9fUMv9alM",
-   "duration": 3137,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-nohlc0x-r5s",
-   "title": "مسرحية بساط الريح",
-   "guest": "مسرحية كاملة",
-   "youtube": "nOHlC0x-r5s",
-   "duration": 4585,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-3ishlxtkjjk",
-   "title": "مسرحية الباشا والفلاح",
-   "guest": "مسرحية كاملة",
-   "youtube": "3ISHlxTkjJk",
-   "duration": 3941,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-xcellaipzlo",
-   "title": "مسرحية المصلحة",
-   "guest": "مسرحية كاملة",
-   "youtube": "xcELlAipZLo",
-   "duration": 3959,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-mxk-_bnydj8",
-   "title": "مسرحية المصحة",
-   "guest": "مسرحية كاملة",
-   "youtube": "mxk-_bNyDJ8",
-   "duration": 4484,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-eydj8-ufrgs",
-   "title": "مسرحية صعيدي في ورطة",
-   "guest": "مسرحية كاملة",
-   "youtube": "eYdj8-UFrGs",
-   "duration": 3024,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-tarxltujkoi",
-   "title": "مسرحية النمر الأسود",
-   "guest": "مسرحية كاملة",
-   "youtube": "tARxltUJkoI",
-   "duration": 2438,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-1phzofjnvp4",
-   "title": "مسرحية سمك لبن تمر هندي",
-   "guest": "مسرحية كاملة",
-   "youtube": "1PHZoFJNvp4",
-   "duration": 5312,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-v71i_5npbgw",
-   "title": "مسرحية ابن الارندلي",
-   "guest": "مسرحية كاملة",
-   "youtube": "V71i_5npbgw",
-   "duration": 4263,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp--1etbyxcpl0",
-   "title": "مسرحية اللص والكتاب",
-   "guest": "مسرحية كاملة",
-   "youtube": "-1etByXCPL0",
-   "duration": 3753,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-hrjwxjqexsi",
-   "title": "مسرحية خلافات أسرية",
-   "guest": "مسرحية كاملة",
-   "youtube": "HRJWxJqeXsI",
-   "duration": 2697,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-2zpuuenpfbk",
-   "title": "مسرحية صندوق الأحلام",
-   "guest": "مسرحية كاملة",
-   "youtube": "2ZpuuENpFBk",
-   "duration": 3525,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-sbzvjsq4fxs",
-   "title": "مسرحية بواب العمارة",
-   "guest": "مسرحية كاملة",
-   "youtube": "SBZVJSQ4FXs",
-   "duration": 3945,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-6sjdrwnbf6e",
-   "title": "مسرحية جدو حبيبي",
-   "guest": "مسرحية كاملة",
-   "youtube": "6SJdRWnBf6E",
-   "duration": 4269,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-r2v5yxmhjme",
-   "title": "مسرحية أوعى القطر",
-   "guest": "مسرحية كاملة",
-   "youtube": "r2V5yxmhjME",
-   "duration": 3720,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-oi6nsknvwra",
-   "title": "مسرحية من عابدين يا يابانيين",
-   "guest": "مسرحية كاملة",
-   "youtube": "OI6NSKnvwrA",
-   "duration": 4865,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-98j5r5zyuwg",
-   "title": "مسرحية معانا ولا علينا",
-   "guest": "مسرحية كاملة",
-   "youtube": "98J5R5zYUwg",
-   "duration": 4812,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-btraruw337i",
-   "title": "مسرحية خلاويص؟.. لسه!",
-   "guest": "مسرحية كاملة",
-   "youtube": "BtRAruw337I",
-   "duration": 3354,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-wnmyo8idxmg",
-   "title": "مسرحية شاطئ الأسرار",
-   "guest": "مسرحية كاملة",
-   "youtube": "WNmyO8idXmg",
-   "duration": 4012,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-crzleljz6l4",
-   "title": "مسرحية العيادة",
-   "guest": "مسرحية كاملة",
-   "youtube": "crZLELjz6l4",
-   "duration": 3156,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-_p5nnjq7jny",
-   "title": "مسرحية مشكل جبن",
-   "guest": "مسرحية كاملة",
-   "youtube": "_P5nNJQ7JNY",
-   "duration": 3283,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-2epy1_dy1e8",
-   "title": "مسرحية العروسة حامل",
-   "guest": "مسرحية كاملة",
-   "youtube": "2EPY1_Dy1E8",
-   "duration": 4517,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-r3ntz8yrgy8",
-   "title": "مسرحية واحد ياباني",
-   "guest": "مسرحية كاملة",
-   "youtube": "R3ntz8YRGY8",
-   "duration": 4865,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-h6ppforf1_w",
-   "title": "مسرحية بحب الفلوس أوي",
-   "guest": "مسرحية كاملة",
-   "youtube": "H6PpForF1_w",
-   "duration": 4689,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-rorg1ddivui",
-   "title": "مسرحية مطاردة غرامية",
-   "guest": "مسرحية كاملة",
-   "youtube": "RORg1ddIVUI",
-   "duration": 4928,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-sibfr3mx5a8",
-   "title": "مسرحية الشركة الألمانية",
-   "guest": "مسرحية كاملة",
-   "youtube": "sibfR3mx5a8",
-   "duration": 4247,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-rakum6byzy8",
-   "title": "مسرحية المارشال برعي",
-   "guest": "مسرحية كاملة",
-   "youtube": "raKUm6ByZy8",
-   "duration": 3995,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-ply6otx6wxe",
-   "title": "مسرحية كارت أحمر",
-   "guest": "مسرحية كاملة",
-   "youtube": "PlY6otx6WXE",
-   "duration": 4093,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-qqjqjpon6hg",
-   "title": "مسرحية عصابة حماده وسوسو",
-   "guest": "مسرحية كاملة",
-   "youtube": "qQjqjPon6Hg",
-   "duration": 5356,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-1lybg7dh_pu",
-   "title": "مسرحية يابخت من زار وسف",
-   "guest": "مسرحية كاملة",
-   "youtube": "1lyBG7DH_PU",
-   "duration": 3925,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-luin9-f429s",
-   "title": "مسرحية خاتم سليمان",
-   "guest": "مسرحية كاملة",
-   "youtube": "luIn9-F429s",
-   "duration": 3562,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-h3loukzmbhw",
-   "title": "مسرحية المهمة المستحيلة",
-   "guest": "مسرحية كاملة",
-   "youtube": "H3LOUKzmbHw",
-   "duration": 5100,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-ghstlhnlrww",
-   "title": "مسرحية شجيع السيما",
-   "guest": "مسرحية كاملة",
-   "youtube": "GHsTlHnlrww",
-   "duration": 5548,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-uufnnsaxpak",
-   "title": "مسرحية كده أوك",
-   "guest": "مسرحية كاملة",
-   "youtube": "UuFNnsAxpAk",
-   "duration": 4132,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-xgcwkdxjxi4",
-   "title": "مسرحية هي فوضى",
-   "guest": "مسرحية كاملة",
-   "youtube": "xgCWkdXjXi4",
-   "duration": 3851,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-exz9qswwwf8",
-   "title": "مسرحية مؤلف مع مرتبة الشرف",
-   "guest": "مسرحية كاملة",
-   "youtube": "eXZ9QsWwwf8",
-   "duration": 4811,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-ymmvbsvgpdu",
-   "title": "مسرحية السلطان والسياف",
-   "guest": "مسرحية كاملة",
-   "youtube": "yMmvbsVgPDU",
-   "duration": 4339,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-w6wbwus_ydy",
-   "title": "مسرحية أسد يلا",
-   "guest": "مسرحية كاملة",
-   "youtube": "w6WBwUS_YdY",
-   "duration": 4874,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-7i3wbknl2-8",
-   "title": "مسرحية اضحك مع مسرحية عريسي يا بوي",
-   "guest": "مسرحية كاملة",
-   "youtube": "7i3WbKNl2-8",
-   "duration": 3888,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-nrjs9kln3dy",
-   "title": "مسرحية لن أعيش في جلباب أبي",
-   "guest": "مسرحية كاملة",
-   "youtube": "NRjs9kLN3DY",
-   "duration": 6006,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-bbxd318mddq",
-   "title": "مسرحية ورا الكالوس",
-   "guest": "مسرحية كاملة",
-   "youtube": "BbxD318mdDQ",
-   "duration": 5458,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-90nscw6oafw",
-   "title": "مسرحية اللعب مع الكبار",
-   "guest": "مسرحية كاملة",
-   "youtube": "90nSCW6OaFw",
-   "duration": 4449,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-a6fhkgtbziq",
-   "title": "مسرحية بحيرة البجع",
-   "guest": "مسرحية كاملة",
-   "youtube": "a6fhKgtbzIQ",
-   "duration": 3919,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-aqsiu6if4da",
-   "title": "مسرحية حاجه مهمة بس ناسيها",
-   "guest": "مسرحية كاملة",
-   "youtube": "aQsiu6IF4DA",
-   "duration": 3414,
-   "channel": "مسرح مصر - Masrah Masr",
-   "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
-  },
-  {
-   "id": "sp-sooud-bela-nehaya",
-   "title": "صعود بلا نهاية",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "6fyO8NuELd4",
-   "duration": 6611,
-   "channel": "ART TV Network",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/6fyO8NuELd4/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-el-laab-ala-el-makshouf",
-   "title": "اللعب على المكشوف",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "Vk04EOcN3Sg",
-   "duration": 6697,
-   "channel": "ART TV Network",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/Vk04EOcN3Sg/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-el-ragol-el-mozaif",
-   "title": "الرجل المزيف",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "J8gX-z698VA",
-   "duration": 6673,
-   "channel": "ART TV Network",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/J8gX-z698VA/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-ana-w-okhti-wel-hob",
-   "title": "أنا وأختي والحب",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "Yd2nYH4QvLE",
-   "duration": 6126,
-   "channel": "ART TV Network",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/Yd2nYH4QvLE/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-sekat-rogoo",
-   "title": "سكة رجوع",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "ZMDDyWi40aQ",
-   "duration": 5416,
-   "channel": "ART TV Network",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/ZMDDyWi40aQ/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-moalefa-waqeaya",
-   "title": "مؤلفة واقعية جدًا",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "Di0O1o1mA78",
-   "duration": 5332,
-   "channel": "ART TV Network",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/Di0O1o1mA78/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-leabet-el-ayam",
-   "title": "لعبة الأيام",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "h3Kpe97PYZQ",
-   "duration": 5067,
-   "channel": "ART TV Network",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/h3Kpe97PYZQ/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-leil-bela-nehaya",
-   "title": "ليل بلا نهاية",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "dFOxFE_v4sI",
-   "duration": 4739,
-   "channel": "ART TV Network",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/dFOxFE_v4sI/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-el-rehan-el-qatel",
-   "title": "الرهان القاتل",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "4kmgxbeDpuw",
-   "duration": 4493,
-   "channel": "ماسبيرو زمان",
-   "description": "سهرة تلفزيونية من أرشيف ماسبيرو زمان الرسمي.",
-   "poster": "https://i.ytimg.com/vi/4kmgxbeDpuw/maxresdefault.jpg"
-  },
-  {
-   "id": "sp-el-rehla-el-mashbouha",
-   "title": "الرحلة المشبوهة",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "8eBk1jYnPoY",
-   "duration": 6519,
-   "channel": "دراما كلاسيك",
-   "description": "سهرة تشويق من قناة دراما كلاسيك.",
-   "poster": "https://i.ytimg.com/vi/8eBk1jYnPoY/hqdefault.jpg"
-  },
-  {
-   "id": "sp-el-shaboura",
-   "title": "الشبورة",
-   "guest": "سهرة تلفزيونية",
-   "youtube": "Bk3jvor-ZSs",
-   "duration": 6191,
-   "channel": "ART منوعات",
-   "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
-   "poster": "https://i.ytimg.com/vi/Bk3jvor-ZSs/maxresdefault.jpg"
-  }
- ],
- "filmsEn": [
-  {
-   "id": "fx-hbtoksbrwbs",
-   "title": "The Red Tent",
-   "youtube": "HBtOKSbRWbs",
-   "duration": 9360,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
-   "year": 1969
-  },
-  {
-   "id": "fx-cjgxi2yecym",
-   "title": "Ilya Muromets",
-   "youtube": "cjgXI2YecyM",
-   "duration": 5460,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
-   "year": 1956
-  },
-  {
-   "id": "fx-pbdfqrnvobm",
-   "title": "The Land of Sannikov",
-   "youtube": "PbdFQRNvObM",
-   "duration": 5580,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
-   "year": 1974
-  },
-  {
-   "id": "fx-pyjb7qnt8he",
-   "title": "The Garnet Bracelet",
-   "youtube": "PyJB7QnT8hE",
-   "duration": 5340,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
-   "year": 1964
-  },
-  {
-   "id": "fx-ua0bq306nq4",
-   "title": "Sportloto-82",
-   "youtube": "UA0Bq306Nq4",
-   "duration": 5580,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
-   "year": 1982
-  },
-  {
-   "id": "fx-qb_ldzl_poy",
-   "title": "Plumbum, or The Dangerous Game",
-   "youtube": "qb_LdzL_poY",
-   "duration": 5700,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
-   "year": 1987
-  },
-  {
-   "id": "fx-ci_sqa6olq0",
-   "title": "Lenin in Paris",
-   "youtube": "cI_sqa6olQ0",
-   "duration": 6240,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
-   "year": 1981
-  },
-  {
-   "id": "fx-c4zlmlrbgoc",
-   "title": "Dersu Uzala",
-   "youtube": "C4zLmLrbgoc",
-   "duration": 8460,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
-  },
-  {
-   "id": "fx-mfsqriz_wz0",
-   "title": "Take Care of Men!",
-   "youtube": "mfsqRIZ_wZ0",
-   "duration": 4740,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
-  },
-  {
-   "id": "fx-luzg5_fnxry",
-   "title": "Lunar Rainbow",
-   "youtube": "Luzg5_FNXrY",
-   "duration": 5340,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
-  },
-  {
-   "id": "fx-oebldsfpgyk",
-   "title": "Guys!",
-   "youtube": "oEbLdsfpgyk",
-   "duration": 5760,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
-  },
-  {
-   "id": "fx-llqjdenfa24",
-   "title": "In the Area of Special Attention",
-   "youtube": "LLQJDENFa24",
-   "duration": 5760,
-   "channel": "Mosfilm (القناة الرسمية)",
-   "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
-  }
- ],
- "shorts": [
-  {
-   "id": "open-WhWc3b3KhnY",
-   "title": "Spring",
-   "youtube": "WhWc3b3KhnY",
-   "year": 2019,
-   "channel": "Blender",
-   "description": "فيلم قصير مفتوح. © Blender Foundation / Blender Studio — رخصة CC BY 4.0 (creativecommons.org/licenses/by/4.0/)"
-  },
-  {
-   "id": "open-R6MlUcmOul8",
-   "title": "Tears of Steel",
-   "youtube": "R6MlUcmOul8",
-   "year": 2012,
-   "channel": "Blender",
-   "description": "فيلم قصير مفتوح. © Blender Foundation / Blender Studio — رخصة CC BY 3.0 (creativecommons.org/licenses/by/3.0/)"
-  },
-  {
-   "id": "open-eRsGyueVLvQ",
-   "title": "Sintel",
-   "youtube": "eRsGyueVLvQ",
-   "year": 2010,
-   "channel": "Blender",
-   "description": "فيلم قصير مفتوح. © Blender Foundation / Blender Studio — رخصة CC BY 3.0 (creativecommons.org/licenses/by/3.0/)"
-  },
-  {
-   "id": "open-aqz-KE-bpKQ",
-   "title": "Big Buck Bunny",
-   "youtube": "aqz-KE-bpKQ",
-   "year": 2008,
-   "channel": "Blender",
-   "description": "فيلم قصير مفتوح. © Blender Foundation / Blender Studio — رخصة CC BY 3.0 (creativecommons.org/licenses/by/3.0/)"
-  },
-  {
-   "id": "sh-malaz-gaps",
-   "title": "لا داعي للقلق — مسافات",
-   "youtube": "qH-itJgjiys",
-   "duration": 447,
-   "channel": "Malaz Films",
-   "description": "فيلم قصير من إنتاج Malaz Films على قناتهم الرسمية"
-  },
-  {
-   "id": "sh-600kilo",
-   "title": "٦٠٠ كيلو",
-   "youtube": "zw7avi-U6PQ",
-   "duration": 1019,
-   "channel": "ابن عثمان",
-   "year": "2021",
-   "description": "فيلم قصير ٢٠٢١ من قناة صانعه ابن عثمان"
-  },
-  {
-   "id": "sh-tuktuk",
-   "title": "توك توك",
-   "youtube": "roJeHIIB0W8",
-   "duration": 1613,
-   "channel": "Tuktuk Short Film",
-   "description": "فيلم قصير من القناة الرسمية للفيلم"
-  },
-  {
-   "id": "sh-mediterranean",
-   "title": "رحلة عبر المتوسط",
-   "youtube": "DBlJpuTXuwg",
-   "duration": 1061,
-   "channel": "Chesster Films",
-   "year": "2025",
-   "description": "فيلم قصير ٢٠٢٥ من شركة Chesster Films"
-  },
-  {
-   "id": "sh-nightshift",
-   "title": "شفت مسائي",
-   "youtube": "w-aamvlT5C4",
-   "duration": 853,
-   "channel": "كريم شعبان",
-   "description": "فيلم قصير من قناة المخرج كريم شعبان"
-  },
-  {
-   "id": "sh-worldcollapse",
-   "title": "إن شاالله الدنيا تتهد",
-   "youtube": "tjQudhs8LNQ",
-   "duration": 1229,
-   "channel": "كريم شعبان",
-   "description": "فيلم قصير من قناة المخرج كريم شعبان"
-  },
-  {
-   "id": "sh-fael-fade7",
-   "title": "فعل فاضح",
-   "youtube": "4NChmUhrPjM",
-   "duration": 1799,
-   "channel": "خالد خلة",
-   "description": "فيلم قصير لخالد خلة على قناته الرسمية"
-  },
-  {
-   "id": "sh-umm-eldunya",
-   "title": "أم الدنيا",
-   "youtube": "I0-M5WvOXgI",
-   "duration": 931,
-   "channel": "مروان طارق",
-   "description": "فيلم قصير من قناة صانعه مروان طارق"
-  },
-  {
-   "id": "sh-leila-ghariba",
-   "title": "ليلة غريبة",
-   "youtube": "uCeSGVmZPA8",
-   "duration": 1270,
-   "channel": "عمرو جودة",
-   "description": "فيلم قصير من قناة صانعه عمرو جودة"
-  },
-  {
-   "id": "sh-elsat7",
-   "title": "السطح — Watermelon Nights",
-   "youtube": "K-9woe7imV4",
-   "duration": 1048,
-   "channel": "حسن صبري",
-   "description": "فيلم قصير من قناة صانعه حسن صبري"
-  },
-  {
-   "id": "sh-catsaros",
-   "title": "كاتساروس",
-   "youtube": "lNqDzdlzK-s",
-   "duration": 1345,
-   "channel": "محمد الحديدي",
-   "description": "فيلم قصير من قناة صانعه محمد الحديدي"
-  },
-  {
-   "id": "sh-ila-rema",
-   "title": "إلي ريما",
-   "youtube": "4ko78q6yips",
-   "duration": 1238,
-   "channel": "حسام جمال",
-   "description": "فيلم قصير من قناة صانعه حسام جمال"
-  },
-  {
-   "id": "sh-leilat-elmilad",
-   "title": "ليلة الميلاد",
-   "youtube": "BCWr44t0KmM",
-   "duration": 1150,
-   "channel": "أحمد عماد خليفة",
-   "description": "فيلم قصير من قناة صانعه أحمد عماد خليفة"
-  },
-  {
-   "id": "sh-cairo-not-love",
-   "title": "القاهرة ليست مدينة للحب",
-   "youtube": "cu8VzIK1Hjk",
-   "duration": 756,
-   "channel": "محمود جودة",
-   "year": "2021",
-   "description": "فيلم قصير ٢٠٢١ من قناة صانعه محمود جودة"
-  },
-  {
-   "id": "sh-elmoqabla",
-   "title": "المقابلة",
-   "youtube": "H2hy_ZTeSCY",
-   "duration": 819,
-   "channel": "Threadlight",
-   "description": "فيلم قصير مصري من قناة فريق Threadlight"
-  },
-  {
-   "id": "sh-mesh-sodfa",
-   "title": "مش صدفة",
-   "youtube": "bhjSa1l4Hqo",
-   "duration": 1733,
-   "channel": "Bingbong",
-   "description": "فيلم قصير من قناة فريق Bingbong"
-  },
-  {
-   "id": "sh-ytyguayqbjsiy",
-   "title": "حاسب تحلم",
-   "youtube": "ygUaYqBjsIY",
-   "duration": 1424,
-   "channel": "إنه - Enaho",
-   "description": "فيلم قصير من إنتاج Enaho — فيلمهم الرسمي على قناتهم."
-  },
-  {
-   "id": "sh-ytvzkmxoxr1u4",
-   "title": "قاهرة",
-   "youtube": "vzKmXoxR1U4",
-   "duration": 365,
-   "channel": "Ahmad Alaa",
-   "description": "فيلم قصير قصير المدة عن القاهرة — من قناة صانعه."
-  },
-  {
-   "id": "sh-yt7w_a6kgvks0",
-   "title": "الإسم إنثى",
-   "youtube": "7W-A6Kgvks0",
-   "duration": 597,
-   "channel": "Ramy Rizkallah",
-   "description": "فيلم قصير عن اسم مؤنث — من قناة المخرج."
-  },
-  {
-   "id": "sh-ytbcu1ui_betc",
-   "title": "شيفون",
-   "youtube": "bcu1uI-betc",
-   "duration": 601,
-   "channel": "Ramy Rizkallah",
-   "description": "فيلم قصير من قناة المخرج."
-  },
-  {
-   "id": "sh-yt5_nmhlqmh3c",
-   "title": "نفس الدرجة",
-   "youtube": "5-NmHLqMh3c",
-   "duration": 1564,
-   "channel": "Mina El Dafashy",
-   "description": "فيلم قصير «نفس الدرجة» — من قناة صانعه."
-  },
-  {
-   "id": "sh-yt2vspriuqi0q",
-   "title": "سيف",
-   "youtube": "2VsprIUQi0Q",
-   "duration": 1538,
-   "channel": "Mohamed Abdelfatah Elshenawy",
-   "description": "فيلم قصير «سيف» — من قناة صانعه."
-  },
-  {
-   "id": "sh-ytnn3_pfjnbdm",
-   "title": "ضل حيطة",
-   "youtube": "NN3-PfJnBDM",
-   "duration": 1261,
-   "channel": "Ahmed Atif",
-   "description": "فيلم قصير «ضل حيطة» +18 — من قناة المخرج."
-  },
-  {
-   "id": "sh-ytugya61p9svq",
-   "title": "سيجارة",
-   "youtube": "UgyA61P9svQ",
-   "duration": 1376,
-   "channel": "Tarek Ezzat",
-   "description": "فيلم روائي قصير «سيجارة» — من قناة صانعه."
-  },
-  {
-   "id": "sh-ytcshiypog9zm",
-   "title": "الأحلام الممكنة",
-   "youtube": "CShIypog9ZM",
-   "duration": 1857,
-   "channel": "عطيات الأبنودي",
-   "description": "فيلم وثائقي قصير للمخرجة عطيات الأبنودي من قناتها الرسمية.",
-   "year": 1982
-  },
-  {
-   "id": "sh-ytb6isqvucjzw",
-   "title": "تصبح رماد",
-   "youtube": "b6isqVUcJZw",
-   "duration": 2423,
-   "channel": "Bingbong",
-   "description": "خمس حكايات عن الفقد — فيلم قصير من قناة صنّاعه."
-  },
-  {
-   "id": "sh-ytenmacpqo90k",
-   "title": "طاطا والكشك",
-   "youtube": "ENMAcpqO90k",
-   "duration": 2097,
-   "channel": "Kmedia Production",
-   "description": "فيلم قصير كوميدي من إنتاج Kmedia Production."
-  },
-  {
-   "id": "sh-ytkcz4szc__am",
-   "title": "أقولك على سر؟",
-   "youtube": "kcZ4szc__AM",
-   "duration": 888,
-   "channel": "Can You Keep a Secret?",
-   "description": "فيلم قصير مصري — من قناة صنّاعه الرسمية."
-  },
-  {
-   "id": "sh-yt9610jvtacv0",
-   "title": "من حُبي فيك يا جاري",
-   "youtube": "9610jVTaCv0",
-   "duration": 457,
-   "channel": "Reham El-Tahawy",
-   "description": "فيلم روائي قصير من قناة صانعته."
-  },
-  {
-   "id": "sh-ytrwyhlot6boc",
-   "title": "بعد التخرج",
-   "youtube": "RWyHlOt6BOc",
-   "duration": 288,
-   "channel": "أحمد رمزي",
-   "description": "فيلم قصير — After Grad."
-  },
-  {
-   "id": "sh-ytzhtgbxaqxle",
-   "title": "بطل رأس السنة",
-   "youtube": "zHtgBxaQXLE",
-   "duration": 676,
-   "channel": "Omar El Mohandes",
-   "description": "فيلم قصير من قناة صانعه."
-  },
-  {
-   "id": "sh-ytsz5lkagnp_8",
-   "title": "لما النور بيقطع",
-   "youtube": "sz5lkAgnP-8",
-   "duration": 940,
-   "channel": "Entertainment Pictures",
-   "description": "فيلم قصير — When The Lights Go Out."
-  },
-  {
-   "id": "sh-ytqvg6v5iad7y",
-   "title": "سَاكِنَّة",
-   "youtube": "QvG6V5Iad7Y",
-   "duration": 669,
-   "channel": "بص وراك",
-   "description": "فيلم رعب مصري قصير."
-  },
-  {
-   "id": "sh-yt0_cqpwwbtog",
-   "title": "أنا",
-   "youtube": "0-CqpwwbTOg",
-   "duration": 423,
-   "channel": "Ahmed Walid",
-   "description": "فيلم رعب مصري قصير — Me."
-  },
-  {
-   "id": "sh-ytio9ngfwbda8",
-   "title": "هان",
-   "youtube": "iO9NgfWbda8",
-   "duration": 1381,
-   "channel": "Hamdy Ashour",
-   "description": "فيلم قصير من قناة صانعه."
-  },
-  {
-   "id": "sh-ytuxuhznt8kw8",
-   "title": "باب معزول",
-   "youtube": "UxuHZnT8kW8",
-   "duration": 1448,
-   "channel": "Rezo Entertainment",
-   "description": "فيلم قصير بطولة إنجي المقدم — Rezo Entertainment."
-  },
-  {
-   "id": "sh-ytllhthcbt7m8",
-   "title": "حاضر مع المتهم",
-   "youtube": "llhTHcbt7M8",
-   "duration": 509,
-   "channel": "Alaa Ismail",
-   "description": "فيلم قصير من قناة صانعه."
-  },
-  {
-   "id": "sh-ytua9qoy8_mii",
-   "title": "غفوة",
-   "youtube": "uA9Qoy8-mII",
-   "duration": 434,
-   "channel": "Mahmoud Fooda",
-   "description": "فيلم وثائقي قصير بلغة الإشارة."
-  },
-  {
-   "id": "sh-ytids7dpcxgec",
-   "title": "فوق الركبة",
-   "youtube": "iDS7dpcxGEc",
-   "duration": 489,
-   "channel": "Ariu Production",
-   "description": "فيلم قصير من إنتاج Ariu Production."
-  },
-  {
-   "id": "sh-ytfj38i0jifdw",
-   "title": "سي في",
-   "youtube": "FJ38I0Jifdw",
-   "duration": 924,
-   "channel": "Scroll Comedy",
-   "description": "فيلم قصير كوميدي — C V."
-  },
-  {
-   "id": "sh-ytg1omiihswfm",
-   "title": "فاتورة العمر",
-   "youtube": "g1OMiIhSwfM",
-   "duration": 486,
-   "channel": "شير بلس",
-   "description": "فيلم قصير مصري — The Bill of a Lifetime."
-  },
-  {
-   "id": "sh-ytjn7cg4txhme",
-   "title": "سبرتايه",
-   "youtube": "jn7cG4TXhME",
-   "duration": 1872,
-   "channel": "Ahmed Haddad",
-   "description": "فيلم قصير 2013 من قناة صانعه."
-  },
-  {
-   "id": "sh-ytrcwd1jwaktu",
-   "title": "وحده كده",
-   "youtube": "rCwd1JWaktU",
-   "duration": 887,
-   "channel": "حلول",
-   "description": "فيلم قصير 2021."
-  },
-  {
-   "id": "sh-ytd5ckpr_ihkc",
-   "title": "الدمية — ألعاب الجن",
-   "youtube": "D5CkPR-ihkc",
-   "duration": 775,
-   "channel": "MaidoOo",
-   "description": "أول فيلم رعب قصير مصري — من قناة صنّاعه."
-  }
- ],
- "osn": [
-  {
-   "id": "osn-gia",
-   "title": "جيا",
-   "url": "https://open.osnplus.com/kR3fQvG7G8b",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR376720/MV009070_LTT150430924.jpg?width=480",
-   "note": "الرابط اللي بعته — المشاهدة محتاجة اشتراك OSN+"
-  },
-  {
-   "id": "osn-weapons-70637",
-   "title": "ويبونز",
-   "url": "https://osnplus.com/ar-eg/movie/weapons-70637",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR693500/MV017667_LTT094345339.jpg?width=480",
-   "note": "شاهد فيلم ويبونز بأعلى جودة HD. انضم إلى +OSN لمشاهدة ويبونز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  },
-  {
-   "id": "osn-edge-of-tomorrow-22130",
-   "title": "إيدج أوف تومورو",
-   "url": "https://osnplus.com/ar-eg/movie/edge-of-tomorrow-22130",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR338038/MV006680_LTT093548464.jpg?width=480",
-   "note": "شاهد فيلم إيدج أوف تومورو بأعلى جودة HD. انضم إلى +OSN لمشاهدة إيدج أوف تومورو وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآ"
-  },
-  {
-   "id": "osn-the-prestige-22701",
-   "title": "ذا بريستيج",
-   "url": "https://osnplus.com/ar-eg/movie/the-prestige-22701",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR201694/MV000583_LTT152411675.jpg?width=480",
-   "note": "شاهد فيلم ذا بريستيج بأعلى جودة HD. انضم إلى +OSN لمشاهدة ذا بريستيج وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  },
-  {
-   "id": "osn-dune-part-two-43748",
-   "title": "كثيب: الجزء الثاني - ديون: الجزء الثاني",
-   "url": "https://osnplus.com/ar-eg/movie/dune-part-two-43748",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR647003/MV016338_LTT111111156.jpg?width=480",
-   "note": "يقوم بول بالكشف عن رحلته الملحمية مع شاني وفريمين، ساعياً للانتقام من أعداء عائلته."
-  },
-  {
-   "id": "osn-dune-21189",
-   "title": "ديون",
-   "url": "https://osnplus.com/ar-eg/movie/dune-21189",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR597473/MV014703_LTT081409048.jpg?width=480",
-   "note": "بول أريتريديس يجب أن يبحر في عالم خطير لضمان مستقبل شعبه على كوكب خطير."
-  },
-  {
-   "id": "osn-interstellar-19038",
-   "title": "بين النجوم - إنترستيلر",
-   "url": "https://osnplus.com/ar-eg/movie/interstellar-19038",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR350552/MV007397_LTT110040126.jpg?width=480",
-   "note": "رائد فضاء سابق يتولى قيادة مهمة للعثور على موطن جديد للبشرية بين النجوم."
-  },
-  {
-   "id": "osn-batman-begins-22886",
-   "title": "بداية باتمان - باتمان بيغنز",
-   "url": "https://osnplus.com/ar-eg/movie/batman-begins-22886",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR368176/MV008533_LTT091210692.jpg?width=480",
-   "note": "بروس واين الشاب يصبح باتمان لمحاربة الجريمة في مدينة جوثام."
-  },
-  {
-   "id": "osn-mortal-kombat-18518",
-   "title": "مورتال كومبات",
-   "url": "https://osnplus.com/ar-eg/movie/mortal-kombat-18518",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR586594/MV014347_LTT084342926.jpg?width=480",
-   "note": "شاهد فيلم مورتال كومبات بأعلى جودة HD. انضم إلى +OSN لمشاهدة مورتال كومبات وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  },
-  {
-   "id": "osn-troy-21070",
-   "title": "تروي",
-   "url": "https://osnplus.com/ar-eg/movie/troy-21070",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR287624/MV003664_LTT123333113.jpg?width=480",
-   "note": "شاهد فيلم تروي بأعلى جودة HD. انضم إلى +OSN لمشاهدة تروي وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  },
-  {
-   "id": "osn-tenet-15642",
-   "title": "تينيت",
-   "url": "https://osnplus.com/ar-eg/movie/tenet-15642",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR545963/MV013477_LTT100439767.jpg?width=480",
-   "note": "عميل في وكالة المخابرات المركزية يخوض في عالم الجاسوسية لإنقاذ العالم في زمن واقعي مرن."
-  },
-  {
-   "id": "osn-backrooms-77706",
-   "title": "باك روومز",
-   "url": "https://osnplus.com/ar-eg/movie/backrooms-77706",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR701158/MV018117_LTT134706838.jpg?width=480",
-   "note": "شاهد فيلم باك روومز بأعلى جودة HD. انضم إلى +OSN لمشاهدة باك روومز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  },
-  {
-   "id": "osn-the-hangover-31700",
-   "title": "ذا هانغوفر",
-   "url": "https://osnplus.com/ar-eg/movie/the-hangover-31700",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR203020/MV000939_LTT153429453.jpg?width=480",
-   "note": "بعد حفلة توديع عزوبية جامحة في فيغاس، يحاول ثلاثة أصدقاء تذكر ما حدث للعثور على العريس قبل حفل زفافه في هذه الكوميديا المثيرة."
-  },
-  {
-   "id": "osn-the-substance-46590",
-   "title": "ذا سبستانس",
-   "url": "https://osnplus.com/ar-eg/movie/the-substance-46590",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR669667/MV017077_LTT.jpg?width=480",
-   "note": "مشاهير يتناولون عقار سري للشباب. اكتشف الثمن الحقيقي للغرور في هذا المزيج الجذاب من الدراما والرعب والخيال العلمي."
-  },
-  {
-   "id": "osn-gone-girl-23251",
-   "title": "غون غيرل",
-   "url": "https://osnplus.com/ar-eg/movie/gone-girl-23251",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR344334/MV007159_LTT091445079.jpg?width=480",
-   "note": "تثار الأسئلة حول براءة رجل بعد اختفاء زوجته في دوامة إعلامية. إثارة."
-  },
-  {
-   "id": "osn-the-lord-of-the-rings-the-fellowship-of-the-ring-20986",
-   "title": "سيد الخواتم: رفقة الخاتم",
-   "url": "https://osnplus.com/ar-eg/movie/the-lord-of-the-rings-the-fellowship-of-the-ring-20986",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR585185/MV014293_LTT092129690.jpg?width=480",
-   "note": "يرث الهوبيت الشاب خاتماً قوياً يحمل مفتاح مصير العالم. انضم إلى المغامرة لإنقاذ العالم الأوسط في هذه الرحلة الخيالية الملحمية."
-  },
-  {
-   "id": "osn-superman-69842",
-   "title": "سوبرمان",
-   "url": "https://osnplus.com/ar-eg/movie/superman-69842",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR690763/MV017522_LTT112438561.jpg?width=480",
-   "note": "شاهد فيلم سوبرمان بأعلى جودة HD. انضم إلى +OSN لمشاهدة سوبرمان وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  },
-  {
-   "id": "osn-final-destination-bloodlines-68321",
-   "title": "فاينل دستنيشن بلودلاينز",
-   "url": "https://osnplus.com/ar-eg/movie/final-destination-bloodlines-68321",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR686742/MV017419_LTT063608102.jpg?width=480",
-   "note": "شاهد فيلم فاينل دستنيشن بلودلاينز بأعلى جودة HD. انضم إلى +OSN لمشاهدة فاينل دستنيشن بلودلاينز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إب"
-  },
-  {
-   "id": "osn-i-am-legend-22203",
-   "title": "آيم لاجيند",
-   "url": "https://osnplus.com/ar-eg/movie/i-am-legend-22203",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR201698/MV000587_LTT094836473.jpg?width=480",
-   "note": "شاهد فيلم آيم لاجيند بأعلى جودة HD. انضم إلى +OSN لمشاهدة آيم لاجيند وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  },
-  {
-   "id": "osn-godzilla-vs-kong-16211",
-   "title": "غودزيلا فيرزس كونغ",
-   "url": "https://osnplus.com/ar-eg/movie/godzilla-vs-kong-16211",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR580345/MV014221_LTT113228990.jpg?width=480",
-   "note": "شاهد فيلم غودزيلا فيرزس كونغ بأعلى جودة HD. انضم إلى +OSN لمشاهدة غودزيلا فيرزس كونغ وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاه"
-  },
-  {
-   "id": "osn-one-battle-after-another-70553",
-   "title": "وان باتل أفتر أناذر",
-   "url": "https://osnplus.com/ar-eg/movie/one-battle-after-another-70553",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR694387/MV017750_LTT153839232.jpg?width=480",
-   "note": "شاهد فيلم وان باتل أفتر أناذر بأعلى جودة HD. انضم إلى +OSN لمشاهدة وان باتل أفتر أناذر وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمش"
-  },
-  {
-   "id": "osn-a-minecraft-movie-65332",
-   "title": "أيه ماينكرافت موفي",
-   "url": "https://osnplus.com/ar-eg/movie/a-minecraft-movie-65332",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR682938/MV017283_LTT094848725.jpg?width=480",
-   "note": "شاهد فيلم أيه ماينكرافت موفي بأعلى جودة HD. انضم إلى +OSN لمشاهدة أيه ماينكرافت موفي وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاه"
-  },
-  {
-   "id": "osn-the-shawshank-redemption-19607",
-   "title": "ذا شوشانك ريدمبشن",
-   "url": "https://osnplus.com/ar-eg/movie/the-shawshank-redemption-19607",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR481892/MV011960_ltt.jpg?width=480",
-   "note": "شاهد فيلم ذا شوشانك ريدمبشن بأعلى جودة HD. انضم إلى +OSN لمشاهدة ذا شوشانك ريدمبشن وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة"
-  },
-  {
-   "id": "osn-v-for-vendetta-21825",
-   "title": "في فور فانديتا",
-   "url": "https://osnplus.com/ar-eg/movie/v-for-vendetta-21825",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR353556/MV007522_LTT160818689.jpg?width=480",
-   "note": "شاهد فيلم في فور فانديتا بأعلى جودة HD. انضم إلى +OSN لمشاهدة في فور فانديتا وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  },
-  {
-   "id": "osn-sinners-65330",
-   "title": "سينيرز",
-   "url": "https://osnplus.com/ar-eg/movie/sinners-65330",
-   "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR686743/MV017420_LTT063118703.jpg?width=480",
-   "note": "شاهد فيلم سينيرز بأعلى جودة HD. انضم إلى +OSN لمشاهدة سينيرز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
-  }
- ]
+  "films": [
+    {
+      "id": "fm-hayet-el-batolat",
+      "title": "حائط البطولات",
+      "youtube": "IdYwIgqa_2o",
+      "duration": 8286,
+      "channel": "ماسبيرو زمان",
+      "description": "فيلم حربي من أرشيف ماسبيرو، اتمنع من العرض سنين.",
+      "year": 1998
+    },
+    {
+      "id": "fm-el-baqeya-la-tati",
+      "title": "البقية لا تأتي",
+      "youtube": "Z-9Q3AEhkPQ",
+      "duration": 5289,
+      "channel": "ماسبيرو زمان",
+      "description": "دراما من أرشيف ماسبيرو عن الغموض والصراع.",
+      "year": 1988
+    },
+    {
+      "id": "fm-el-malyonera-el-hafya",
+      "title": "المليونيرة الحافية",
+      "youtube": "gEPTkyk0niU",
+      "duration": 7403,
+      "channel": "ماسبيرو زمان",
+      "description": "صلاح ذو الفقار وهالة فؤاد في كوميديا من أرشيف ماسبيرو.",
+      "year": 1987
+    },
+    {
+      "id": "fm-da3wet-om",
+      "title": "دعوة أم",
+      "youtube": "pCZo4nwywT0",
+      "duration": 5189,
+      "channel": "ماسبيرو زمان",
+      "description": "تمثيلية تليفزيونية مع أحمد راتب واعتدال شاهين."
+    },
+    {
+      "id": "fm-el-ostaa-el-modeer",
+      "title": "الأسطى المدير",
+      "youtube": "ai4sp1lKjy4",
+      "duration": 6080,
+      "channel": "ماسبيرو دراما",
+      "description": "فيلم تليفزيوني من إنتاج ماسبيرو.",
+      "year": 1988
+    },
+    {
+      "id": "fm-fe-sha22et-masr-el-gedida",
+      "title": "في شقة مصر الجديدة",
+      "youtube": "Ug7zN4ottXM",
+      "duration": 6762,
+      "channel": "EMPC TV",
+      "description": "فيلم من إنتاج مدينة الإنتاج الإعلامي.",
+      "year": 2007
+    },
+    {
+      "id": "fm-el-ze2ab",
+      "title": "الذئاب",
+      "youtube": "KgAWxtNDrOo",
+      "duration": 6606,
+      "channel": "EMPC TV",
+      "description": "فاروق الفيشاوي ونرمين الفقي في فيلم كامل.",
+      "year": 1983
+    },
+    {
+      "id": "fm-ashab-el-maqam-el-rafee3",
+      "title": "أصحاب المقام الرفيع",
+      "youtube": "buFlztD4jiI",
+      "duration": 8862,
+      "channel": "EMPC TV",
+      "description": "فيلم كامل من إنتاج مدينة الإنتاج الإعلامي."
+    },
+    {
+      "id": "fm-le3bet-el-hob",
+      "title": "لعبة الحب",
+      "youtube": "-J61rxPa8W8",
+      "duration": 6025,
+      "channel": "EMPC TV",
+      "description": "فيلم السهرة، عرض أول.",
+      "year": 2006
+    },
+    {
+      "id": "fm-fo2sh-el-geel",
+      "title": "فؤش الجيل",
+      "youtube": "hVpGVcDqXH8",
+      "duration": 7374,
+      "channel": "EMPC TV",
+      "description": "كوميديا من إنتاج مدينة الإنتاج الإعلامي."
+    },
+    {
+      "id": "fm-hendy",
+      "title": "هندي",
+      "youtube": "ZypWaD7jNcE",
+      "duration": 6522,
+      "channel": "EMPC TV",
+      "description": "أحمد آدم ومنة شلبي وسامح حسين في كوميديا.",
+      "year": 2003
+    },
+    {
+      "id": "fm-fawzeya-el-borgwazeya",
+      "title": "فوزية البرجوازية",
+      "youtube": "3fwXF6kWqaI",
+      "duration": 6714,
+      "channel": "ذاكرة ماسبيرو",
+      "description": "كوميديا كلاسيكية من أرشيف ماسبيرو.",
+      "year": 1985
+    },
+    {
+      "id": "fm-saheb-el-emara",
+      "title": "صاحب العمارة",
+      "youtube": "4dneyFT1gho",
+      "duration": 6497,
+      "channel": "صباحو دراما",
+      "description": "من أفلام ماسبيرو الكلاسيكية.",
+      "year": 1988
+    },
+    {
+      "id": "fm-tarweed-el-ragol",
+      "title": "ترويض الرجل",
+      "youtube": "IznRVFY1KBQ",
+      "duration": 7036,
+      "channel": "ماستر دراما",
+      "description": "دراما اجتماعية كلاسيكية من أرشيف ماسبيرو.",
+      "year": 1989
+    },
+    {
+      "id": "fm-seid-el-heetan",
+      "title": "صيد الحيتان",
+      "youtube": "Pvtox35ntdM",
+      "duration": 5331,
+      "channel": "ماستر دراما",
+      "description": "من أرشيف ماسبيرو الكلاسيكي.",
+      "year": 2002
+    },
+    {
+      "id": "fm-el-rehla-el-mashboha",
+      "title": "الرحلة المشبوهة",
+      "youtube": "L8zeMOnxfOk",
+      "duration": 6462,
+      "channel": "أنتيكا دراما",
+      "description": "محمود عبد العزيز ووفاء عامر في دراما من أرشيف ماسبيرو.",
+      "year": 2002
+    },
+    {
+      "id": "fm-el-ragol-wel-qodban",
+      "title": "الرجل والقضبان",
+      "youtube": "NlBkugvXNh0",
+      "duration": 5302,
+      "channel": "ماستر دراما",
+      "description": "من روائع أفلام ماسبيرو زمان."
+    },
+    {
+      "id": "fm-shoroo3-fy-qatl",
+      "title": "شروع في قتل",
+      "youtube": "szKzTHhVr-0",
+      "duration": 6612,
+      "channel": "Golden TV",
+      "description": "من أرشيف السينما المصرية.",
+      "year": 2000
+    },
+    {
+      "id": "fm-gawaz-fel-serr",
+      "title": "جواز في السر",
+      "youtube": "gdM0kheXebQ",
+      "duration": 5941,
+      "channel": "Egyptian Sitcom",
+      "description": "كوميديا من أرشيف ماسبيرو.",
+      "year": 1988
+    },
+    {
+      "id": "fm-el-awda-wel-osfoor",
+      "title": "العودة والعصفور",
+      "youtube": "bEYeZ4iIVXw",
+      "duration": 5573,
+      "channel": "أفلام عربي",
+      "description": "فيلم مصري كلاسيكي كامل.",
+      "year": 1991
+    },
+    {
+      "id": "fm-qabl-el-wosool",
+      "title": "قبل الوصول لسن الانتحار",
+      "youtube": "cXQPIMyMuLw",
+      "duration": 5680,
+      "channel": "دراما كلاسيك",
+      "description": "من أفلام التليفزيون الكلاسيكية.",
+      "year": 1987
+    },
+    {
+      "id": "fm-safi",
+      "title": "صافي",
+      "youtube": "2UVlNAfj5OY",
+      "duration": 6650,
+      "channel": "EMPC TV",
+      "description": "فيلم بطولة دينا، عرض أول على يوتيوب."
+    },
+    {
+      "id": "fm-8-percent",
+      "title": "8%",
+      "youtube": "ALIt3wuchtY",
+      "duration": 6122,
+      "channel": "EMPC TV",
+      "description": "أوكا وأورتيجا في فيلم كوميدي.",
+      "year": 2013
+    },
+    {
+      "id": "fm-el-zawga-el-taysha",
+      "title": "الزوجة الطائشة",
+      "youtube": "EVOB2tekRUY",
+      "duration": 4233,
+      "channel": "ماسبيرو دراما",
+      "description": "تمثيلية تليفزيونية من أرشيف ماسبيرو."
+    },
+    {
+      "id": "fm-el-ragol-el-monaseb",
+      "title": "الرجل المناسب",
+      "youtube": "XwbgnJvrGUs",
+      "duration": 4206,
+      "channel": "ماسبيرو دراما",
+      "description": "تمثيلية تليفزيونية من أرشيف ماسبيرو."
+    },
+    {
+      "id": "fm-el-taqm-el-modahhab",
+      "title": "الطقم المدهب",
+      "youtube": "_bw_FrHYOc8",
+      "duration": 5317,
+      "channel": "ماسبيرو دراما",
+      "description": "فيلم عربي من أرشيف ماسبيرو.",
+      "year": 1990
+    },
+    {
+      "id": "fm-kan-yom-hobak",
+      "title": "كان يوم حبك",
+      "youtube": "Q31PrA0f5gA",
+      "duration": 5693,
+      "channel": "EMPC TV",
+      "description": "خالد سليم وداليا البحيري في فيلم رومانسي.",
+      "year": 2004
+    },
+    {
+      "id": "fm-enta-omri",
+      "title": "انت عمري",
+      "youtube": "fVspGNOWhVg",
+      "duration": 7509,
+      "channel": "EMPC TV",
+      "description": "هاني سلامة ونيللي كريم في فيلم رومانسي.",
+      "year": 2005
+    },
+    {
+      "id": "fm-el-madi",
+      "title": "الماضي",
+      "youtube": "CLszDxz9FSE",
+      "duration": 10069,
+      "channel": "EMPC TV",
+      "description": "فيلم بطولة دينا، دراما."
+    },
+    {
+      "id": "fm-ury446nsr5q",
+      "title": "فيلم عشماوي ضد عشماوي",
+      "youtube": "uRY446NSR5Q",
+      "duration": 5488,
+      "channel": "ماسبيرو دراما",
+      "description": "فيلم من أرشيف ماسبيرو دراما"
+    },
+    {
+      "id": "fm-inpnsu34tzg",
+      "title": "فيلم لصوص خمس نجوم Five Star Thieves Movie",
+      "youtube": "Inpnsu34tzg",
+      "duration": 4913,
+      "channel": "ماسبيرو دراما",
+      "description": "فيلم من أرشيف ماسبيرو دراما"
+    },
+    {
+      "id": "fm-2a6tlkxc1-0",
+      "title": "من روائع السينما المصريه الفيلم المصري الحرام",
+      "youtube": "2a6TlKXc1-0",
+      "duration": 5793,
+      "channel": "ماسبيرو زمان",
+      "description": "فيلم من أرشيف ماسبيرو زمان"
+    },
+    {
+      "id": "fm-65a-tzeffd8",
+      "title": "افلام مصريه قديمه جدا الفيلم النادر المتسول بطولة عادل إمام وهياتم",
+      "youtube": "65a-TZeffD8",
+      "duration": 7366,
+      "channel": "ماسبيرو زمان",
+      "description": "فيلم من أرشيف ماسبيرو زمان"
+    },
+    {
+      "id": "fm-ghz0gnptijq",
+      "title": "افلام مصريه قديمه البحث عن المتاعب الفنان عادل امام",
+      "youtube": "GHz0gNptijQ",
+      "duration": 6599,
+      "channel": "ماسبيرو زمان",
+      "description": "فيلم من أرشيف ماسبيرو زمان"
+    },
+    {
+      "id": "fm-el-kanz",
+      "title": "الكنز",
+      "youtube": "KL9viSYxrBY",
+      "duration": 9406,
+      "channel": "روتانا سينما",
+      "description": "فيلم الكنز بطولة محمد رمضان ومحمد سعد وهند صبري — نسخة كاملة من قناة روتانا سينما الرسمية.",
+      "year": 2017
+    },
+    {
+      "id": "fm-emraa-men-el-saeed-el-gawni",
+      "title": "امرأة من الصعيد الجواني",
+      "youtube": "tBhWN3o5mGI",
+      "duration": 7656,
+      "channel": "EMPC TV",
+      "description": "فيلم من روائع الدراما الصعيدية — عرض كامل من قناة EMPC الرسمية."
+    },
+    {
+      "id": "fm-yt_q4s24jtnzi",
+      "title": "الحرب العالمية الثالثة",
+      "youtube": "-q4S24JTNZI",
+      "duration": 6333,
+      "channel": "السبكي للإنتاج الفني",
+      "description": "كوميديا الحرب العالمية الثالثة بطولة أحمد فهمي وشيكو وهشام ماجد — الفيلم كامل من قناة شركة السبكي الرسمية."
+    },
+    {
+      "id": "fm-yt4b8v52oxjve",
+      "title": "عسل أسود",
+      "youtube": "4B8V52OxJvE",
+      "duration": 7908,
+      "channel": "روتانا ستوديوز",
+      "description": "فيلم عسل أسود كامل بطولة أحمد حلمي — نسخة روتانا ستوديوز الرسمية."
+    },
+    {
+      "id": "fm-ytikl1d9fjy7o",
+      "title": "سيدة القصر",
+      "youtube": "IKl1d9FjY7o",
+      "duration": 5206,
+      "channel": "روتانا كلاسيك",
+      "description": "دراما كلاسيكية بطولة فاتن حمامة وعمر الشريف — نسخة روتانا كلاسيك."
+    },
+    {
+      "id": "fm-ytgghwhulhulc",
+      "title": "لن أبكي أبدا",
+      "youtube": "GghwHulhULc",
+      "duration": 7115,
+      "channel": "روتانا كلاسيك",
+      "description": "من أفلام الخمسينات بطولة فاتن حمامة وعماد حمدي ورشدي أباظة — روتانا كلاسيك."
+    },
+    {
+      "id": "fm-ytu8mrksqm_uk",
+      "title": "قلب من دهب",
+      "youtube": "u8MrKsqm_uk",
+      "duration": 5365,
+      "channel": "روتانا كلاسيك",
+      "description": "بطولة مريم فخر الدين وعماد حمدي وعبد الوارث عسر — نسخة روتانا كلاسيك."
+    },
+    {
+      "id": "fm-ytxpzfvbfxty0",
+      "title": "توبة",
+      "youtube": "xpzFVbFxTy0",
+      "duration": 7537,
+      "channel": "روتانا كلاسيك",
+      "description": "فيلم رومانسي بطولة صباح وعماد حمدي ومحمود المليجي — روتانا كلاسيك."
+    },
+    {
+      "id": "fm-yt10lsotd9s_e",
+      "title": "بيت النتاش",
+      "youtube": "10LSoTD9s_E",
+      "duration": 5482,
+      "channel": "روتانا كلاسيك",
+      "description": "فيلم نادر بطولة شادية وإسماعيل يس وزينات صدقي — نسخة HD من روتانا كلاسيك."
+    },
+    {
+      "id": "fm-ytmkwnxsfqzbg",
+      "title": "المرأة الأخرى",
+      "youtube": "MKWNxSfQzbg",
+      "duration": 4715,
+      "channel": "روتانا سينما السعودية",
+      "description": "بطولة ميرفت أمين ونور الشريف ونبيلة عبيد — نسخة روتانا سينما الرسمية."
+    },
+    {
+      "id": "fm-ytdsrtd669i90",
+      "title": "المعلم بلبل",
+      "youtube": "DSrtd669I90",
+      "duration": 5902,
+      "channel": "روتانا كلاسيك",
+      "description": "كوميديا بطولة إسماعيل يس وكمال الشناوي ومحمود شكوكو — روتانا كلاسيك."
+    },
+    {
+      "id": "fm-ytssbz4rr3fts",
+      "title": "محاكمة علي بابا",
+      "youtube": "SsBz4rr3fTs",
+      "duration": 6157,
+      "channel": "ماسبيرو زمان",
+      "description": "فيلم عربي بطولة يحيى الفخراني من أرشيف ماسبيرو زمان الرسمي."
+    },
+    {
+      "id": "fm-ytztp2f_x2tjg",
+      "title": "رأفت الهجان",
+      "youtube": "ztp2F_X2TJg",
+      "duration": 12986,
+      "channel": "ماسبيرو زمان",
+      "description": "الفيلم التليفزيوني بطولة محمود عبد العزيز — من أرشيف ماسبيرو زمان."
+    },
+    {
+      "id": "fm-ytq4mgftwrls8",
+      "title": "الستات مايعرفوش يكدبوا",
+      "youtube": "q4mGFtWRlS8",
+      "duration": 5923,
+      "channel": "ميلودي كلاسيك",
+      "description": "فيلم كلاسيكي من قناة ميلودي كلاسيك الرسمية."
+    },
+    {
+      "id": "fm-ytyioufskj_co",
+      "title": "انت حبيبي وبس",
+      "youtube": "yIOUFskj_Co",
+      "duration": 4897,
+      "channel": "روتانا سينما",
+      "description": "كوميديا بطولة محمود الليثي وبوسي وصافينار — نسخة روتانا سينما."
+    },
+    {
+      "id": "fm-yt4d9rnsseizo",
+      "title": "الهاربة",
+      "youtube": "4D9rNSSeIZo",
+      "duration": 5238,
+      "channel": "شركة أفلام النصر",
+      "description": "بطولة شادية وشكري سرحان وزكي رستم — من قناة شركة أفلام النصر الرسمية."
+    },
+    {
+      "id": "fm-ytcuflewlkv54",
+      "title": "كلم ماما",
+      "youtube": "CUFlewlkV54",
+      "duration": 5211,
+      "channel": "السبكي للإنتاج الفني",
+      "description": "كوميديا بطولة عبلة كامل وحسن حسني ومنة شلبي — السبكي للإنتاج الفني."
+    },
+    {
+      "id": "fm-yt1obs9emxnai",
+      "title": "اوعى وشك",
+      "youtube": "1obs9eMxNAI",
+      "duration": 6357,
+      "channel": "روتانا ستوديوز",
+      "description": "بطولة أحمد رزق وأحمد عيد — نسخة روتانا ستوديوز بجودة عالية."
+    },
+    {
+      "id": "fm-yth08nyebav9i",
+      "title": "محمد حسين",
+      "youtube": "H08Nyebav9I",
+      "duration": 6426,
+      "channel": "روتانا ستوديوز",
+      "description": "فيلم بطولة محمد سعد — نسخة روتانا ستوديوز الرسمية."
+    },
+    {
+      "id": "fm-ytjctetmqpgf0",
+      "title": "رغدة متوحشة",
+      "youtube": "JCTETMqpgf0",
+      "duration": 5345,
+      "channel": "روتانا ستوديوز",
+      "description": "كوميديا بطولة رامز جلال ومحمد ثروت — نسخة روتانا ستوديوز."
+    },
+    {
+      "id": "fm-ytostslxafjg4",
+      "title": "كركر",
+      "youtube": "oSTslxAfJG4",
+      "duration": 6299,
+      "channel": "روتانا ستوديوز",
+      "description": "بطولة محمد سعد وحسن حسني وياسمين عبد العزيز — روتانا ستوديوز."
+    },
+    {
+      "id": "fm-ytucvmpxr8yna",
+      "title": "بنك الحظ",
+      "youtube": "UCvmPXR8YNA",
+      "duration": 7048,
+      "channel": "روتانا ستوديوز",
+      "description": "كوميديا بطولة محمد ممدوح وأكرم حسني ومحمد ثروت — روتانا ستوديوز."
+    },
+    {
+      "id": "fm-ytmwlaml50d_e",
+      "title": "الكنز: الحقيقة والخيال",
+      "youtube": "mwlAMl50d-E",
+      "duration": 9407,
+      "channel": "روتانا سينما السعودية",
+      "description": "بطولة محمد سعد ومحمد رمضان وهند صبري — نسخة روتانا سينما الرسمية."
+    },
+    {
+      "id": "fm-ytubfvkb5vmdg",
+      "title": "الغسالة",
+      "youtube": "UBFVkb5VMDg",
+      "duration": 5062,
+      "channel": "روتانا كوميدي",
+      "description": "كوميديا ومغامرة — أول عرض من قناة روتانا كوميدي الرسمية."
+    },
+    {
+      "id": "fm-ytahh1krokviq",
+      "title": "المجنون",
+      "youtube": "aHH1kROKviQ",
+      "duration": 7197,
+      "channel": "ماسبيرو زمان",
+      "description": "بطولة وحيد سيف وأنعام سالوسة — من أرشيف ماسبيرو زمان الرسمي."
+    },
+    {
+      "id": "fm-ytjpevjqdaaay",
+      "title": "131 أشغال",
+      "youtube": "JPevjQDAAaY",
+      "duration": 6879,
+      "channel": "شركة أفلام النصر",
+      "description": "بطولة نور الشريف ونجاح الموجي — الفيلم الكامل من شركة أفلام النصر."
+    },
+    {
+      "id": "fm-ytqd9__5afe00",
+      "title": "شد أجزاء",
+      "youtube": "Qd9__5aFE00",
+      "duration": 5962,
+      "channel": "السبكي للإنتاج الفني",
+      "description": "بطولة محمد رمضان ودونيا سمير غانم وياسر جلال — السبكي للإنتاج الفني."
+    },
+    {
+      "id": "fm-yti6pc_oyjrhi",
+      "title": "حياتي مبهدلة 2 — تتح",
+      "youtube": "I6pc_OYjRHI",
+      "duration": 6042,
+      "channel": "السبكي للإنتاج الفني",
+      "description": "الجزء الثاني بطولة محمد سعد ونيكول سابا — السبكي للإنتاج الفني."
+    },
+    {
+      "id": "fm-ytakt6jx42dek",
+      "title": "حد سامع حاجة",
+      "youtube": "AkT6jx42Dek",
+      "duration": 5056,
+      "channel": "السبكي للإنتاج الفني",
+      "description": "كوميديا بطولة رامز جلال وماجد الكدواني ومحيي إسماعيل — السبكي للإنتاج الفني."
+    },
+    {
+      "id": "fm-ytc7zdcg2w92i",
+      "title": "حماتي بتحبني",
+      "youtube": "C7zdCG2w92I",
+      "duration": 5740,
+      "channel": "السبكي للإنتاج الفني",
+      "description": "بطولة حمادة هلال وإيمان العاصي وسمير غانم — السبكي للإنتاج الفني."
+    },
+    {
+      "id": "fm-ytzvy56r6a_fo",
+      "title": "أبو شنب",
+      "youtube": "ZVy56r6a-Fo",
+      "duration": 6544,
+      "channel": "السبكي للإنتاج الفني",
+      "description": "بطولة ياسمين عبد العزيز وظافر العابدين وبيومي فؤاد — السبكي للإنتاج الفني."
+    },
+    {
+      "id": "fm-yttzw_enyl74m",
+      "title": "أنا الماضي",
+      "youtube": "Tzw-enyl74M",
+      "duration": 7934,
+      "channel": "ميلودي كلاسيك",
+      "description": "فيلم أنا الماضي — نسخة قناة ميلودي كلاسيك الرسمية."
+    },
+    {
+      "id": "fm-ytp2bmrle2qsi",
+      "title": "1000 حمدالله ع السلامة",
+      "youtube": "P2BmrLE2QSI",
+      "duration": 6773,
+      "channel": "مجموعة العدل",
+      "description": "كوميديا ومغامرة بطولة يسرا وشيماء سيف — مجموعة العدل الرسمية."
+    },
+    {
+      "id": "fm-131-ashghal",
+      "title": "131 أشغال",
+      "youtube": "HhTMndrWO54",
+      "duration": 7329,
+      "channel": "شركة أفلام النصر",
+      "description": "فيلم من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/HhTMndrWO54/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-el-ragol-el-shares",
+      "title": "الرجل الشرس",
+      "youtube": "lm6GNpHy7m0",
+      "duration": 7030,
+      "channel": "شركة أفلام النصر",
+      "description": "فيلم أكشن من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/lm6GNpHy7m0/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-ghaltet-om",
+      "title": "غلطة أم",
+      "youtube": "SdBaCqR_TWU",
+      "duration": 7005,
+      "channel": "شركة أفلام النصر",
+      "description": "دراما عائلية من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/SdBaCqR_TWU/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-abna2-el-samt",
+      "title": "أبناء الصمت",
+      "youtube": "PZpoh02Mf_A",
+      "duration": 6756,
+      "channel": "شركة أفلام النصر",
+      "description": "دراما من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/PZpoh02Mf_A/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-el-raseef",
+      "title": "الرصيف",
+      "youtube": "oRWUYmNM7-g",
+      "duration": 6568,
+      "channel": "شركة أفلام النصر",
+      "description": "فيلم من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/oRWUYmNM7-g/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-mostafa-kamel",
+      "title": "مصطفى كامل",
+      "youtube": "pJ_5_Zhy4Uc",
+      "duration": 6515,
+      "channel": "شركة أفلام النصر",
+      "description": "فيلم تاريخي من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/pJ_5_Zhy4Uc/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-asfor-laho-anyab",
+      "title": "عصفور له أنياب",
+      "youtube": "PbAO8zOsbPA",
+      "duration": 6022,
+      "channel": "شركة أفلام النصر",
+      "description": "دراما من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/PbAO8zOsbPA/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-khafaya-el-donia",
+      "title": "خفايا الدنيا",
+      "youtube": "YOI-CBSMEGU",
+      "duration": 5548,
+      "channel": "شركة أفلام النصر",
+      "description": "من أندر الأفلام المصرية، من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/YOI-CBSMEGU/maxresdefault.jpg",
+      "year": 1942
+    },
+    {
+      "id": "fm-set-el-qasr",
+      "title": "سيدة القصر",
+      "youtube": "dPNER-h9KLQ",
+      "duration": 5192,
+      "channel": "شركة أفلام النصر",
+      "description": "فيلم من أرشيف شركة أفلام النصر الرسمية.",
+      "poster": "https://i.ytimg.com/vi/dPNER-h9KLQ/hqdefault.jpg"
+    },
+    {
+      "id": "fm-ayoub",
+      "title": "أيوب",
+      "youtube": "9gKx7RbSTcM",
+      "duration": 6525,
+      "channel": "ماسبيرو زمان",
+      "description": "الفيلم العربي من أرشيف ماسبيرو زمان الرسمي.",
+      "poster": "https://i.ytimg.com/vi/9gKx7RbSTcM/hqdefault.jpg"
+    },
+    {
+      "id": "fm-saheb-el-emara",
+      "title": "صاحب العمارة",
+      "youtube": "dZS1YGsAFfU",
+      "duration": 6497,
+      "channel": "ماسبيرو زمان",
+      "description": "الفيلم العربي من أرشيف ماسبيرو زمان الرسمي.",
+      "poster": "https://i.ytimg.com/vi/dZS1YGsAFfU/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-el-ragol-wel-qodban",
+      "title": "الرجل والقضبان",
+      "youtube": "kKjIgJc61Qs",
+      "duration": 5302,
+      "channel": "ماسبيرو زمان",
+      "description": "الفيلم العربي من أرشيف ماسبيرو زمان الرسمي.",
+      "poster": "https://i.ytimg.com/vi/kKjIgJc61Qs/hqdefault.jpg"
+    },
+    {
+      "id": "fm-el-moraheqat",
+      "title": "المراهقات",
+      "youtube": "VXsHNjD4b-E",
+      "duration": 6991,
+      "channel": "ميلودي كلاسيك",
+      "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
+      "poster": "https://i.ytimg.com/vi/VXsHNjD4b-E/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-qessa-mamnoua",
+      "title": "قصة ممنوعة",
+      "youtube": "9T4-khJWNtw",
+      "duration": 6439,
+      "channel": "ميلودي كلاسيك",
+      "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
+      "poster": "https://i.ytimg.com/vi/9T4-khJWNtw/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-el-mal-wel-banoun",
+      "title": "المال والبنون",
+      "youtube": "dd1Zh2iqaqg",
+      "duration": 6238,
+      "channel": "ميلودي كلاسيك",
+      "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
+      "poster": "https://i.ytimg.com/vi/dd1Zh2iqaqg/sddefault.jpg"
+    },
+    {
+      "id": "fm-bent-17",
+      "title": "بنت 17",
+      "youtube": "ZbkhG8WCs8A",
+      "duration": 6222,
+      "channel": "ميلودي كلاسيك",
+      "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
+      "poster": "https://i.ytimg.com/vi/ZbkhG8WCs8A/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-nashid-el-amal",
+      "title": "نشيد الأمل",
+      "youtube": "0l3vHgETuG8",
+      "duration": 5463,
+      "channel": "ميلودي كلاسيك",
+      "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
+      "poster": "https://i.ytimg.com/vi/0l3vHgETuG8/sddefault.jpg"
+    },
+    {
+      "id": "fm-ala-kifak",
+      "title": "على كيفك",
+      "youtube": "Q1-EltXwiDM",
+      "duration": 5378,
+      "channel": "ميلودي كلاسيك",
+      "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
+      "poster": "https://i.ytimg.com/vi/Q1-EltXwiDM/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-el-regal-la-yatazawagon",
+      "title": "الرجال لا يتزوجون الجميلات",
+      "youtube": "npYJtHjkxD0",
+      "duration": 5296,
+      "channel": "ميلودي كلاسيك",
+      "description": "من كلاسيكيات السينما المصرية، من قناة ميلودي كلاسيك الرسمية.",
+      "poster": "https://i.ytimg.com/vi/npYJtHjkxD0/sddefault.jpg"
+    },
+    {
+      "id": "fm-said-el-hitan",
+      "title": "صيد الحيتان",
+      "youtube": "UYdU_8PxJUY",
+      "duration": 5331,
+      "channel": "أنتيكا دراما",
+      "description": "من أرشيف السينما المصرية على قناة أنتيكا دراما.",
+      "poster": "https://i.ytimg.com/vi/UYdU_8PxJUY/maxresdefault.jpg"
+    },
+    {
+      "id": "fm-el-shaytan-yastaeed",
+      "title": "الشيطان يستعد للرحيل",
+      "youtube": "wT0q8Cgy7Uo",
+      "duration": 5481,
+      "channel": "صباحو دراما",
+      "description": "من أرشيف ماسبيرو زمان على قناة صباحو دراما.",
+      "poster": "https://i.ytimg.com/vi/wT0q8Cgy7Uo/maxresdefault.jpg"
+    }
+  ],
+  "live": [
+    {
+      "id": "lv-alqahera-news",
+      "name": "القاهرة الإخبارية",
+      "category": "أخبار",
+      "youtube": "6dcQ5sh99YQ"
+    },
+    {
+      "id": "lv-alkahera-walnas",
+      "name": "القاهرة والناس",
+      "category": "أخبار",
+      "youtube": "ENOR_-SUZkA"
+    },
+    {
+      "id": "lv-maspero-drama",
+      "name": "ماسبيرو دراما",
+      "category": "دراما",
+      "youtube": "oEUNOgvim1s"
+    },
+    {
+      "id": "lv-maspero-zaman",
+      "name": "ماسبيرو زمان",
+      "category": "دراما",
+      "youtube": "RpOyP0JmtVs"
+    },
+    {
+      "id": "lv-quran-makkah",
+      "name": "قناة القرآن الكريم",
+      "category": "دينية",
+      "youtube": "IsJTAdC3-Jw"
+    }
+  ],
+  "sports": [
+    {
+      "id": "sp-mahalla-ahly-r10",
+      "title": "غزل المحلة 1-2 الأهلي",
+      "teams": "غزل المحلة × الأهلي",
+      "date": "2026-12-10",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "u9vw4yRNJ1w",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-petrol-zed-r10",
+      "title": "بترول أسيوط 0-2 زد",
+      "teams": "بترول أسيوط × زد",
+      "date": "2026-12-10",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "uNZ80qqBiC0",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-suez-pyramids-r10",
+      "title": "منتخب السويس بتروجت 0-2 بيراميدز",
+      "teams": "منتخب السويس بتروجت × بيراميدز",
+      "date": "2026-12-10",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "bHsmU7bPlh4",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-modern-qanah-r10",
+      "title": "مودرن سبورت 0-0 القناة",
+      "teams": "مودرن سبورت × القناة",
+      "date": "2026-12-09",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "SSP1caM1Xcw",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-zamalek-masry-r10",
+      "title": "الزمالك 1-1 المصري",
+      "teams": "الزمالك × المصري",
+      "date": "2026-12-09",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "lJuwwXPGL8M",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-palmeiras-toluca-ic",
+      "title": "Palmeiras vs Toluca",
+      "teams": "بالميراس × تولوكا",
+      "date": "2026-12-09",
+      "comp": "كأس إنتركونتيننتال FIFA — ملخص",
+      "youtube": "35dhGgsYzOE",
+      "channel": "beIN SPORTS USA"
+    },
+    {
+      "id": "sp-ceramica-mokawloon-r10",
+      "title": "سيراميكا كليوباترا 0-0 المقاولون العرب",
+      "teams": "سيراميكا كليوباترا × المقاولون العرب",
+      "date": "2026-12-08",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "8aGlHRVV4eM",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-ittihad-sharqia-r10",
+      "title": "الاتحاد السكندري 2-2 الشرقية إنبي",
+      "teams": "الاتحاد السكندري × الشرقية إنبي",
+      "date": "2026-12-08",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "giJy5EAWyK4",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-talaa-geish-wadi-degla-r10",
+      "title": "طلائع الجيش 1-1 وادي دجلة",
+      "teams": "طلائع الجيش × وادي دجلة",
+      "date": "2026-12-08",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "u91Cbbo5U8I",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-bank-ahly-gouna-r10",
+      "title": "البنك الأهلي 3-0 الجونة",
+      "teams": "البنك الأهلي × الجونة",
+      "date": "2026-12-08",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "ZpH78DCtCug",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-bein-uitlz-ncnrm",
+      "title": "ملخص مباراة الهلال والعين | دوري أبطال آسيا للنخبة - الجولة السادسة",
+      "teams": "الهلال والعين",
+      "date": "2026-12-07",
+      "comp": "دوري أبطال آسيا للنخبة",
+      "youtube": "uitLZ-NCnrM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-wl6wlavvdgs",
+      "title": "ملخص مباراة السد والقوة الجوية | دوري أبطال آسيا للنخبة - الجولة السادسة",
+      "teams": "السد والقوة الجوية",
+      "date": "2026-12-07",
+      "comp": "دوري أبطال آسيا للنخبة",
+      "youtube": "WL6wlavvdGs",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-vaavi-ofjru",
+      "title": "ملخص مباراة أتليتيكو مدريد وريال بيتيس | الدوري الإسباني - الجولة 15",
+      "teams": "أتليتيكو مدريد وريال بيتيس",
+      "date": "2026-12-06",
+      "comp": "الدوري الإسباني",
+      "youtube": "VAAvI-oFjrU",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-acz_asyu9os",
+      "title": "ملخص مباراة إف سي نواذيبو الموريتاني والترجي التونسي | دوري أبطال إفريقيا - الجولة 2",
+      "teams": "إف سي نواذيبو الموريتاني والترجي التونسي",
+      "date": "2026-12-06",
+      "comp": "دوري أبطال إفريقيا",
+      "youtube": "ACz_asyU9Os",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-iirkavmp2cg",
+      "title": "ملخص مباراة طرابزون سبور وتشوروم | الدوري التركي - الجولة 14",
+      "teams": "طرابزون سبور وتشوروم",
+      "date": "2026-12-06",
+      "comp": "الدوري التركي",
+      "youtube": "iIRkaVmP2Cg",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-nntd4hls3hk",
+      "title": "ملخص مباراة أسكو دي كارا والأهلي المصري | كأس الاتحاد الإفريقي - الجولة 2",
+      "teams": "أسكو دي كارا والأهلي المصري",
+      "date": "2026-12-06",
+      "comp": "كأس الاتحاد الإفريقي",
+      "youtube": "nntd4hLS3Hk",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-6wce6yumzuq",
+      "title": "ملخص مباراة توتنهام وأرسنال | الدوري الإنجليزي الممتاز - الجولة 14",
+      "teams": "توتنهام وأرسنال",
+      "date": "2026-12-06",
+      "comp": "الدوري الإنجليزي الممتاز",
+      "youtube": "6WcE6yumzUQ",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-jz5n8f8skh0",
+      "title": "ملخص مباراة أتلتيك بلباو وريال مدريد | الدوري الإسباني - الجولة 15",
+      "teams": "أتلتيك بلباو وريال مدريد",
+      "date": "2026-12-06",
+      "comp": "الدوري الإسباني",
+      "youtube": "jz5n8F8sKh0",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-tersana-entag-harby",
+      "title": "الترسانة 1-0 الإنتاج الحربي",
+      "teams": "الترسانة × الإنتاج الحربي",
+      "date": "2026-12-04",
+      "comp": "دوري المحترفين المصري — ملخص",
+      "youtube": "OsfEM55Ni6Q",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-baladeya-mahalla-dairut",
+      "title": "بلدية المحلة 1-0 ديروط",
+      "teams": "بلدية المحلة × ديروط",
+      "date": "2026-12-04",
+      "comp": "دوري المحترفين المصري — ملخص",
+      "youtube": "aXN5zjGbA1w",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-talaa-geish-ittihad",
+      "title": "طلائع الجيش 1-1 الاتحاد السكندري",
+      "teams": "طلائع الجيش × الاتحاد السكندري",
+      "date": "2026-12-03",
+      "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+      "youtube": "TwPRQ134kmY",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-farco-ismaily",
+      "title": "فاركو 2-0 الإسماعيلي",
+      "teams": "فاركو × الإسماعيلي",
+      "date": "2026-12-03",
+      "comp": "دوري المحترفين المصري — ملخص",
+      "youtube": "kqYtXZQRDTw",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-mansoura-sikka-hadid",
+      "title": "المنصورة 2-2 السكة الحديد",
+      "teams": "المنصورة × السكة الحديد",
+      "date": "2026-12-03",
+      "comp": "دوري المحترفين المصري — ملخص",
+      "youtube": "gFVczip7MI0",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-petrol-assiut-mokawloon",
+      "title": "بترول أسيوط 0-2 المقاولون العرب",
+      "teams": "بترول أسيوط × المقاولون العرب",
+      "date": "2026-12-03",
+      "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+      "youtube": "oIstfeGA3RA",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-suez-abuqir-goals",
+      "title": "منتخب السويس بتروجت 0-2 أبو قير للأسمدة",
+      "teams": "منتخب السويس بتروجت × أبو قير للأسمدة",
+      "date": "2026-12-03",
+      "comp": "كأس عاصمة مصر — ملخص",
+      "youtube": "2hL14_vXPNk",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-ceramica-mahalla",
+      "title": "سيراميكا كليوباترا 3-0 غزل المحلة",
+      "teams": "سيراميكا كليوباترا × غزل المحلة",
+      "date": "2026-12-02",
+      "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+      "youtube": "ypImsVI8M7Y",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-gouna-sharqia-enppi",
+      "title": "الجونة 0-2 الشرقية إنبي",
+      "teams": "الجونة × الشرقية إنبي",
+      "date": "2026-12-02",
+      "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+      "youtube": "wbl1YQhMyog",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-zed-wadi-degla",
+      "title": "زد 1-1 وادي دجلة",
+      "teams": "زد × وادي دجلة",
+      "date": "2026-12-02",
+      "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
+      "youtube": "HegUxSvdHSE",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-pyramids-future-goals",
+      "title": "أهداف بيراميدز 4-2 مودرن فيوتشر",
+      "teams": "بيراميدز × مودرن فيوتشر",
+      "date": "2026-12-01",
+      "comp": "كأس عاصمة مصر — الجولة 3",
+      "youtube": "L9j4u6BJOfY",
+      "channel": "ON Sport"
+    },
+    {
+      "id": "sp-ahly-pyramids-r9",
+      "title": "الأهلي 0-2 بيراميدز",
+      "teams": "الأهلي × بيراميدز",
+      "date": "2026-11-23",
+      "comp": "الدوري المصري — الجولة 9",
+      "youtube": "FV-v8quQ-io",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-gouna-zamalek-r9",
+      "title": "الجونة 1-2 الزمالك",
+      "teams": "الجونة × الزمالك",
+      "date": "2026-11-23",
+      "comp": "الدوري المصري — الجولة 9",
+      "youtube": "VO0iiTWfVP8",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-ahly-sikka-cup",
+      "title": "الأهلي 3-0 السكة الحديد",
+      "teams": "الأهلي × السكة الحديد",
+      "date": "2026-11-07",
+      "comp": "كأس مصر — دور الـ32",
+      "youtube": "0UmvKSIdELY",
+      "channel": "Sports United"
+    },
+    {
+      "id": "sp-ceramica-zed-goals",
+      "title": "أهداف سيراميكا كليوباترا 2-1 زد",
+      "teams": "سيراميكا كليوباترا × زد",
+      "date": "2026-10-31",
+      "comp": "دوري ORA — الجولة 8",
+      "youtube": "N6nlIjXBL6M",
+      "channel": "ON Sport"
+    },
+    {
+      "id": "sp-ahly-modern-r8",
+      "title": "الأهلي 0-1 مودرن سبورت",
+      "teams": "الأهلي × مودرن سبورت",
+      "date": "2026-10-29",
+      "comp": "دوري ORA — الجولة 8",
+      "youtube": "AN0j70b5JQs",
+      "channel": "ON Sport"
+    },
+    {
+      "id": "sp-zamalek-mokawloon-r8",
+      "title": "الزمالك 2-1 المقاولون العرب",
+      "teams": "الزمالك × المقاولون العرب",
+      "date": "2026-10-28",
+      "comp": "الدوري المصري — الجولة 8",
+      "youtube": "OL4KgkwDlZA",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-assiut-zamalek-r7",
+      "title": "بترول أسيوط 0-1 الزمالك",
+      "teams": "بترول أسيوط × الزمالك",
+      "date": "2026-10-20",
+      "comp": "الدوري المصري — الجولة 7",
+      "youtube": "NMJQBR7r0Q8",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-smouha-ceramica-goals",
+      "title": "أهداف سموحة 0-2 سيراميكا كليوباترا",
+      "teams": "سموحة × سيراميكا كليوباترا",
+      "date": "2026-09-08",
+      "comp": "الدوري المصري — الجولة 4",
+      "youtube": "FRNdzwTIX74",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-suez-masry-goals",
+      "title": "أهداف منتخب السويس بتروجت 2-1 المصري",
+      "teams": "منتخب السويس بتروجت × المصري",
+      "date": "2026-09-07",
+      "comp": "الدوري المصري — الجولة 4",
+      "youtube": "Y-1rg5YKKVQ",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-ittihad-assiut-r4",
+      "title": "الاتحاد السكندري 1-0 بترول أسيوط",
+      "teams": "الاتحاد السكندري × بترول أسيوط",
+      "date": "2026-09-07",
+      "comp": "دوري ORA — الجولة 4",
+      "youtube": "5rEFe14M9d4",
+      "channel": "Sports United"
+    },
+    {
+      "id": "sp-round3-goals",
+      "title": "جميع أهداف الجولة 3",
+      "teams": "الدوري المصري",
+      "date": "2026-09-05",
+      "comp": "الدوري المصري — الجولة 3",
+      "youtube": "VSV5k9yBJH8",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-zamalek-suez-r3",
+      "title": "الزمالك 2-1 منتخب السويس بتروجت",
+      "teams": "الزمالك × منتخب السويس بتروجت",
+      "date": "2026-08-31",
+      "comp": "الدوري المصري — الجولة 3",
+      "youtube": "QLXoo9dTjp4",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-masry-pyramids-r3",
+      "title": "المصري 0-1 بيراميدز",
+      "teams": "المصري × بيراميدز",
+      "date": "2026-08-31",
+      "comp": "دوري ORA — الجولة 3",
+      "youtube": "6xcBMk7wpYQ",
+      "channel": "Sports United"
+    },
+    {
+      "id": "sp-mokawloon-masry-goals",
+      "title": "أهداف المقاولون العرب 2-3 المصري",
+      "teams": "المقاولون العرب × المصري",
+      "date": "2026-08-27",
+      "comp": "دوري ORA — الجولة 2",
+      "youtube": "N155mEuF4bE",
+      "channel": "ON Sport"
+    },
+    {
+      "id": "sp-ahly-sharqia-r1",
+      "title": "الأهلي 3-2 الشرقية إنبي",
+      "teams": "الأهلي × الشرقية إنبي",
+      "date": "2026-08-23",
+      "comp": "الدوري المصري — الجولة 1",
+      "youtube": "9OcELOXQg2c",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-ceramica-qanah-goals",
+      "title": "أهداف سيراميكا كيلوباترا 2-1 القناة",
+      "teams": "سيراميكا كيلوباترا × القناة",
+      "date": "2026-08-23",
+      "comp": "دوري ORA — الجولة 1",
+      "youtube": "3Xid8kijkFc",
+      "channel": "ON Sport"
+    },
+    {
+      "id": "sp-mahalla-pyramids-r1",
+      "title": "غزل المحلة 0-3 بيراميدز",
+      "teams": "غزل المحلة × بيراميدز",
+      "date": "2026-08-22",
+      "comp": "الدوري المصري — الجولة 1",
+      "youtube": "UgdSPZ1XtUM",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-mahalla-pyramids-goals",
+      "title": "أهداف غزل المحلة 0-3 بيراميدز",
+      "teams": "غزل المحلة × بيراميدز",
+      "date": "2026-08-22",
+      "comp": "الدوري المصري — الجولة 1",
+      "youtube": "JxDy5OgICrU",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-zamalek-ittihad-r1",
+      "title": "الزمالك 0-0 الاتحاد السكندري",
+      "teams": "الزمالك × الاتحاد السكندري",
+      "date": "2026-08-21",
+      "comp": "الدوري المصري — الجولة 1",
+      "youtube": "HeRmcdc98fc",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-zamalek-ahly-r26",
+      "title": "الزمالك 0-3 الأهلي",
+      "teams": "الزمالك × الأهلي",
+      "date": "2026-05-02",
+      "comp": "الدوري المصري — الجولة 26",
+      "youtube": "tkhjJXANAO4",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-zamalek-ahly-goals",
+      "title": "أهداف الزمالك 0-3 الأهلي",
+      "teams": "الزمالك × الأهلي",
+      "date": "2026-05-01",
+      "comp": "الدوري المصري — الجولة 26",
+      "youtube": "msxCR_1Csf4",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-zamalek-ahly-2024",
+      "title": "الزمالك 2-1 الأهلي",
+      "teams": "الزمالك × الأهلي",
+      "date": "2024-04-15",
+      "comp": "الدوري المصري — الجولة 10",
+      "youtube": "hUhJFYGgFNo",
+      "channel": "kora plus"
+    },
+    {
+      "id": "sp-bein-kvjacu4xlus",
+      "title": "ملخص مباراة الأردن والمغرب (2-3) | كأس العرب FIFA قطر 2025™ - النهائي",
+      "teams": "الأردن والمغرب (2-3)",
+      "date": "قبل 11 شهرًا",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "KvJAcU4xlUs",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ydfnm_qck9a",
+      "title": "ملخص مباراة المغرب والإمارات (3-0) | كأس العرب FIFA قطر 2025™ - الدور النصف النهائي",
+      "teams": "المغرب والإمارات (3-0)",
+      "date": "قبل 11 شهرًا",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "YDfnM_QCK9A",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein--7mlwixrnmm",
+      "title": "ملخص مباراة تونس وسوريا (0-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "تونس وسوريا (0-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "-7mlwixrnMM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ycgq8ybcuku",
+      "title": "ملخص مباراة مصر والأردن (0-3) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "مصر والأردن (0-3)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "Ycgq8YbcUKU",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-xsakpelgdp8",
+      "title": "ملخص مباراة البحرين والجزائر (1-5) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "البحرين والجزائر (1-5)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "XsakpelGDP8",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ponf4dmfmkm",
+      "title": "ملخص مباراة فلسطين والسعودية (1-2) | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
+      "teams": "فلسطين والسعودية (1-2)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "PoNf4DmFmkM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-uufiz4e14is",
+      "title": "ملخص مباراة الكويت والأردن (1-3) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "uufiZ4E14Is",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-jgogmtf3_r8",
+      "title": "ملخص مباراة الأردن والإمارات (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "الأردن والإمارات (2-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "jgOGMTf3_R8",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-3tgruga2bs4",
+      "title": "ملخص مباراة سوريا وقطر (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "3tGRUgA2Bs4",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-qdnrs6cxrli",
+      "title": "ملخص مباراة سوريا وفلسطين (0-0) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "سوريا وفلسطين (0-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "QdNRS6cXrLI",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-snjspxneppq",
+      "title": "ملخص مباراة الأردن والعراق (1-0) | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
+      "teams": "الأردن والعراق (1-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "sNjSPXneppQ",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-jshm7yjoic4",
+      "title": "ملخص مباراة فلسطين وتونس (2-2) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "jShM7yJOIc4",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-0oz0n9vqjhk",
+      "title": "ملخص مباراة الجزائر والإمارات | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
+      "teams": "الجزائر والإمارات",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "0oZ0N9vQjhk",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ppt1-4c3t3u",
+      "title": "ملخص مباراة السعودية والأردن (0-1) | كأس العرب FIFA قطر 2025™ - الدور النصف النهائي",
+      "teams": "السعودية والأردن (0-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "PPt1-4c3t3U",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-609j_eqsv2o",
+      "title": "ملخص مباراة جزر القمر والسعودية (1-3) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "609j_eqSV2o",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-uxvaqj-rqpi",
+      "title": "ملخص مباراة السعودية وعُمان (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "UXVAQj-rqPI",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-o1xhe1n2i78",
+      "title": "ملخص مباراة السودان والعراق (0-2) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "السودان والعراق (0-2)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "o1XhE1N2i78",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-99f4izl3fvs",
+      "title": "ملخص مباراة المغرب وسوريا (1-0) | | كأس العرب FIFA قطر 2025™ - دور الربع النهائي",
+      "teams": "المغرب وسوريا (1-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "99F4izl3fvs",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-qmw_fo6_9ys",
+      "title": "ملخص مباراة الإمارات ومصر (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "الإمارات ومصر (1-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "qMW_FO6_9ys",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-hm1x5p9g30s",
+      "title": "ملخص مباراة عُمان والمغرب (0-0) | كأس العرب FIFA قطر 2025™ - الجولة الثانية",
+      "teams": "عُمان والمغرب (0-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "Hm1x5P9g30s",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-_p8grsvu7ya",
+      "title": "ملخص مباراة المغرب والسعودية (1-0) | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "المغرب والسعودية (1-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "_P8GrsVu7yA",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-rpabgwtaqhm",
+      "title": "ملخص مباراة مصر والكويت (1-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "RPAbGwTAQhM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-jlhp0shj7_4",
+      "title": "ملخص مباراة عُمان وجزر القمر (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "عُمان وجزر القمر (2-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "jlHp0sHJ7_4",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-hky7mvyyrga",
+      "title": "ملخص مباراة الإمارات والكويت (3-1) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "الإمارات والكويت (3-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "HKY7MvYyRGA",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-c3uh2ts-ehm",
+      "title": "ملخص مباراة المغرب وجزر القمر (3-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "المغرب وجزر القمر (3-1)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "c3UH2TS-EhM",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-f3btzqlndqk",
+      "title": "ملخص مباراة الجزائر والعراق (2-0) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "الجزائر والعراق (2-0)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "f3BTzqlNDqk",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-ml0mjadcyry",
+      "title": "ملخص مباراة قطر وتونس (0-3) | | كأس العرب FIFA قطر 2025™ - الجولة الثالثة",
+      "teams": "قطر وتونس (0-3)",
+      "date": "",
+      "comp": "كأس العرب FIFA قطر 2025",
+      "youtube": "ml0mJAdcyRY",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-z2zdvbc10u0",
+      "title": "ملخص مباراة الجزائر والسودان (0-0) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "z2ZdVbC10U0",
+      "channel": "beIN SPORTS",
+      "external": true
+    },
+    {
+      "id": "sp-bein-a9wj4pau4zm",
+      "title": "ملخص مباراة العراق والبحرين (2-1) | كأس العرب FIFA قطر 2025™ - الجولة الأولى",
+      "teams": "",
+      "date": "",
+      "comp": "ملخص مباراة",
+      "youtube": "a9wj4pau4zM",
+      "channel": "beIN SPORTS",
+      "external": true
+    }
+  ],
+  "specials": [
+    {
+      "id": "sp-aou4qorxpnq",
+      "title": "مسرحية غربة بطولة دريد لحام ونهاد قلعي - نسخة محسّنة بالذكاء الاصطناعي",
+      "guest": "مسرحية كاملة",
+      "youtube": "AoU4QORXpnQ",
+      "duration": 9704,
+      "channel": "القناة الرسمية للفنان دريد لحام",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-zyejemqmxqq",
+      "title": "مسرحية كامل ابتسم - مسرح مصر",
+      "guest": "مسرحية كاملة",
+      "youtube": "zyejEMqMXQQ",
+      "duration": 5804,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-8eenpdank7w",
+      "title": "مسرحية ضيعة تشرين بطولة دريد لحام ونهاد قلعي - دقة محسّنة بالذكاء الاصطناعي",
+      "guest": "مسرحية كاملة",
+      "youtube": "8eEnPDAnK7w",
+      "duration": 8616,
+      "channel": "القناة الرسمية للفنان دريد لحام",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-aoqvtevgom4",
+      "title": "مسرحية صعيدي فوق صفيح ساخن | مسرح مصر",
+      "guest": "مسرحية كاملة",
+      "youtube": "AoqvTevGoM4",
+      "duration": 4340,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-zld6apat9d8",
+      "title": "مسرحية المغامرون | مسرح مصر",
+      "guest": "مسرحية كاملة",
+      "youtube": "Zld6aPAT9d8",
+      "duration": 5284,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية"
+    },
+    {
+      "id": "sp-jrzkgps8dqm",
+      "title": "مسرحية سعيد بهججة",
+      "guest": "حمدي الميرغني",
+      "youtube": "JRZkgPS8DqM",
+      "duration": 2721,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-zyqsxnk-uqi",
+      "title": "مسرحية شكشوكة المحامي",
+      "guest": "حمدي الميرغني",
+      "youtube": "ZyqSXnk-uQI",
+      "duration": 2806,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-ci9lewwif58",
+      "title": "مسرحية سعيد كلهم",
+      "guest": "حمدي الميرغني",
+      "youtube": "ci9LEWwif58",
+      "duration": 2509,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-2g_3zyf9xqw",
+      "title": "مسرحية هريدي في مصر",
+      "guest": "حمدي الميرغني",
+      "youtube": "2g_3Zyf9XQw",
+      "duration": 2612,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-4xkx48qgnkk",
+      "title": "مسرحية ساعة ضحك مع علي ربيع",
+      "guest": "مسرحية كاملة",
+      "youtube": "4xkX48QGnkk",
+      "duration": 3866,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-5ivwzyqeo9o",
+      "title": "مسرحية الكينج",
+      "guest": "علي ربيع",
+      "youtube": "5iVwzyqeO9o",
+      "duration": 2820,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-mz_hg4wcjpy",
+      "title": "مسرحية المايسترو",
+      "guest": "علي ربيع",
+      "youtube": "Mz_hg4wCJPY",
+      "duration": 2850,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-raqiuhcwlno",
+      "title": "مسرحية الأعرج",
+      "guest": "علي ربيع",
+      "youtube": "RaQiuhCwlNo",
+      "duration": 2824,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-_-pabjh7qrg",
+      "title": "مسرحية شيكو وإبليس",
+      "guest": "اوس اوس",
+      "youtube": "_-Pabjh7Qrg",
+      "duration": 2718,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-a0eqchcet5m",
+      "title": "مسرحية دكتور فاهم",
+      "guest": "علي ربيع",
+      "youtube": "a0EqCHcET5M",
+      "duration": 2421,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-jq1pe0zclfg",
+      "title": "مسرحية المعلم شعبان",
+      "guest": "علي ربيع",
+      "youtube": "jQ1PE0ZclFg",
+      "duration": 2724,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-wrgix7dxcyu",
+      "title": "مسرحية القاتل",
+      "guest": "اوس اوس",
+      "youtube": "wrGIx7dxcyU",
+      "duration": 2399,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-8zpkkymi9zc",
+      "title": "مسرحية فرقة عبد العال الشعبية",
+      "guest": "مسرحية كاملة",
+      "youtube": "8zPKkYmi9zc",
+      "duration": 3217,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-swmwjnzf25m",
+      "title": "مسرحية الي فاكر فاكر",
+      "guest": "مسرحية كاملة",
+      "youtube": "sWMwJnzF25M",
+      "duration": 3797,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-wnch1ukm6nw",
+      "title": "مسرحية ساعة الصفر",
+      "guest": "مسرحية كاملة",
+      "youtube": "wNCh1uKM6nw",
+      "duration": 4420,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-n12t423uk9m",
+      "title": "مسرحية هروب ليلة الدخلة",
+      "guest": "مسرحية كاملة",
+      "youtube": "N12t423uK9M",
+      "duration": 4107,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-ntikurwpzss",
+      "title": "مسرحية البضاعة معايا",
+      "guest": "مسرحية كاملة",
+      "youtube": "ntiKuRwPzss",
+      "duration": 6119,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-0w6uuz3bwi0",
+      "title": "مسرحية آخر العنقود",
+      "guest": "مسرحية كاملة",
+      "youtube": "0w6uuZ3Bwi0",
+      "duration": 4776,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-u3aumd90g8g",
+      "title": "مسرحية صفقة العمر",
+      "guest": "مسرحية كاملة",
+      "youtube": "U3AuMd90G8g",
+      "duration": 4162,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-ulhkrnrudla",
+      "title": "مسرحية جدو حبيبي",
+      "guest": "مسرحية كاملة",
+      "youtube": "ULhkrnRudLA",
+      "duration": 4782,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-n60czhdf1lg",
+      "title": "مسرحية يوم ملوش لازمة",
+      "guest": "مسرحية كاملة",
+      "youtube": "N60Czhdf1lg",
+      "duration": 5578,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-qt8dj2fq-lw",
+      "title": "مسرحية البطل الخارق",
+      "guest": "مسرحية كاملة",
+      "youtube": "QT8Dj2fq-Lw",
+      "duration": 2747,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-qfsqgx3dl1w",
+      "title": "مسرحية الأختين الحلوين",
+      "guest": "مسرحية كاملة",
+      "youtube": "qFSQgX3dl1w",
+      "duration": 3017,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-cizd_t85gs0",
+      "title": "مسرحية الست ثومة",
+      "guest": "مسرحية كاملة",
+      "youtube": "cIzd_T85GS0",
+      "duration": 4035,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-zu9fumv9alm",
+      "title": "مسرحية هنود ولكن ظرفاء",
+      "guest": "مسرحية كاملة",
+      "youtube": "zU9fUMv9alM",
+      "duration": 3137,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-nohlc0x-r5s",
+      "title": "مسرحية بساط الريح",
+      "guest": "مسرحية كاملة",
+      "youtube": "nOHlC0x-r5s",
+      "duration": 4585,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-3ishlxtkjjk",
+      "title": "مسرحية الباشا والفلاح",
+      "guest": "مسرحية كاملة",
+      "youtube": "3ISHlxTkjJk",
+      "duration": 3941,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-xcellaipzlo",
+      "title": "مسرحية المصلحة",
+      "guest": "مسرحية كاملة",
+      "youtube": "xcELlAipZLo",
+      "duration": 3959,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-mxk-_bnydj8",
+      "title": "مسرحية المصحة",
+      "guest": "مسرحية كاملة",
+      "youtube": "mxk-_bNyDJ8",
+      "duration": 4484,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-eydj8-ufrgs",
+      "title": "مسرحية صعيدي في ورطة",
+      "guest": "مسرحية كاملة",
+      "youtube": "eYdj8-UFrGs",
+      "duration": 3024,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-tarxltujkoi",
+      "title": "مسرحية النمر الأسود",
+      "guest": "مسرحية كاملة",
+      "youtube": "tARxltUJkoI",
+      "duration": 2438,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-1phzofjnvp4",
+      "title": "مسرحية سمك لبن تمر هندي",
+      "guest": "مسرحية كاملة",
+      "youtube": "1PHZoFJNvp4",
+      "duration": 5312,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-v71i_5npbgw",
+      "title": "مسرحية ابن الارندلي",
+      "guest": "مسرحية كاملة",
+      "youtube": "V71i_5npbgw",
+      "duration": 4263,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp--1etbyxcpl0",
+      "title": "مسرحية اللص والكتاب",
+      "guest": "مسرحية كاملة",
+      "youtube": "-1etByXCPL0",
+      "duration": 3753,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-hrjwxjqexsi",
+      "title": "مسرحية خلافات أسرية",
+      "guest": "مسرحية كاملة",
+      "youtube": "HRJWxJqeXsI",
+      "duration": 2697,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-2zpuuenpfbk",
+      "title": "مسرحية صندوق الأحلام",
+      "guest": "مسرحية كاملة",
+      "youtube": "2ZpuuENpFBk",
+      "duration": 3525,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-sbzvjsq4fxs",
+      "title": "مسرحية بواب العمارة",
+      "guest": "مسرحية كاملة",
+      "youtube": "SBZVJSQ4FXs",
+      "duration": 3945,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-6sjdrwnbf6e",
+      "title": "مسرحية جدو حبيبي",
+      "guest": "مسرحية كاملة",
+      "youtube": "6SJdRWnBf6E",
+      "duration": 4269,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-r2v5yxmhjme",
+      "title": "مسرحية أوعى القطر",
+      "guest": "مسرحية كاملة",
+      "youtube": "r2V5yxmhjME",
+      "duration": 3720,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-oi6nsknvwra",
+      "title": "مسرحية من عابدين يا يابانيين",
+      "guest": "مسرحية كاملة",
+      "youtube": "OI6NSKnvwrA",
+      "duration": 4865,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-98j5r5zyuwg",
+      "title": "مسرحية معانا ولا علينا",
+      "guest": "مسرحية كاملة",
+      "youtube": "98J5R5zYUwg",
+      "duration": 4812,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-btraruw337i",
+      "title": "مسرحية خلاويص؟.. لسه!",
+      "guest": "مسرحية كاملة",
+      "youtube": "BtRAruw337I",
+      "duration": 3354,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-wnmyo8idxmg",
+      "title": "مسرحية شاطئ الأسرار",
+      "guest": "مسرحية كاملة",
+      "youtube": "WNmyO8idXmg",
+      "duration": 4012,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-crzleljz6l4",
+      "title": "مسرحية العيادة",
+      "guest": "مسرحية كاملة",
+      "youtube": "crZLELjz6l4",
+      "duration": 3156,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-_p5nnjq7jny",
+      "title": "مسرحية مشكل جبن",
+      "guest": "مسرحية كاملة",
+      "youtube": "_P5nNJQ7JNY",
+      "duration": 3283,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-2epy1_dy1e8",
+      "title": "مسرحية العروسة حامل",
+      "guest": "مسرحية كاملة",
+      "youtube": "2EPY1_Dy1E8",
+      "duration": 4517,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-r3ntz8yrgy8",
+      "title": "مسرحية واحد ياباني",
+      "guest": "مسرحية كاملة",
+      "youtube": "R3ntz8YRGY8",
+      "duration": 4865,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-h6ppforf1_w",
+      "title": "مسرحية بحب الفلوس أوي",
+      "guest": "مسرحية كاملة",
+      "youtube": "H6PpForF1_w",
+      "duration": 4689,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-rorg1ddivui",
+      "title": "مسرحية مطاردة غرامية",
+      "guest": "مسرحية كاملة",
+      "youtube": "RORg1ddIVUI",
+      "duration": 4928,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-sibfr3mx5a8",
+      "title": "مسرحية الشركة الألمانية",
+      "guest": "مسرحية كاملة",
+      "youtube": "sibfR3mx5a8",
+      "duration": 4247,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-rakum6byzy8",
+      "title": "مسرحية المارشال برعي",
+      "guest": "مسرحية كاملة",
+      "youtube": "raKUm6ByZy8",
+      "duration": 3995,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-ply6otx6wxe",
+      "title": "مسرحية كارت أحمر",
+      "guest": "مسرحية كاملة",
+      "youtube": "PlY6otx6WXE",
+      "duration": 4093,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-qqjqjpon6hg",
+      "title": "مسرحية عصابة حماده وسوسو",
+      "guest": "مسرحية كاملة",
+      "youtube": "qQjqjPon6Hg",
+      "duration": 5356,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-1lybg7dh_pu",
+      "title": "مسرحية يابخت من زار وسف",
+      "guest": "مسرحية كاملة",
+      "youtube": "1lyBG7DH_PU",
+      "duration": 3925,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-luin9-f429s",
+      "title": "مسرحية خاتم سليمان",
+      "guest": "مسرحية كاملة",
+      "youtube": "luIn9-F429s",
+      "duration": 3562,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-h3loukzmbhw",
+      "title": "مسرحية المهمة المستحيلة",
+      "guest": "مسرحية كاملة",
+      "youtube": "H3LOUKzmbHw",
+      "duration": 5100,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-ghstlhnlrww",
+      "title": "مسرحية شجيع السيما",
+      "guest": "مسرحية كاملة",
+      "youtube": "GHsTlHnlrww",
+      "duration": 5548,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-uufnnsaxpak",
+      "title": "مسرحية كده أوك",
+      "guest": "مسرحية كاملة",
+      "youtube": "UuFNnsAxpAk",
+      "duration": 4132,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-xgcwkdxjxi4",
+      "title": "مسرحية هي فوضى",
+      "guest": "مسرحية كاملة",
+      "youtube": "xgCWkdXjXi4",
+      "duration": 3851,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-exz9qswwwf8",
+      "title": "مسرحية مؤلف مع مرتبة الشرف",
+      "guest": "مسرحية كاملة",
+      "youtube": "eXZ9QsWwwf8",
+      "duration": 4811,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-ymmvbsvgpdu",
+      "title": "مسرحية السلطان والسياف",
+      "guest": "مسرحية كاملة",
+      "youtube": "yMmvbsVgPDU",
+      "duration": 4339,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-w6wbwus_ydy",
+      "title": "مسرحية أسد يلا",
+      "guest": "مسرحية كاملة",
+      "youtube": "w6WBwUS_YdY",
+      "duration": 4874,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-7i3wbknl2-8",
+      "title": "مسرحية اضحك مع مسرحية عريسي يا بوي",
+      "guest": "مسرحية كاملة",
+      "youtube": "7i3WbKNl2-8",
+      "duration": 3888,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-nrjs9kln3dy",
+      "title": "مسرحية لن أعيش في جلباب أبي",
+      "guest": "مسرحية كاملة",
+      "youtube": "NRjs9kLN3DY",
+      "duration": 6006,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-bbxd318mddq",
+      "title": "مسرحية ورا الكالوس",
+      "guest": "مسرحية كاملة",
+      "youtube": "BbxD318mdDQ",
+      "duration": 5458,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-90nscw6oafw",
+      "title": "مسرحية اللعب مع الكبار",
+      "guest": "مسرحية كاملة",
+      "youtube": "90nSCW6OaFw",
+      "duration": 4449,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-a6fhkgtbziq",
+      "title": "مسرحية بحيرة البجع",
+      "guest": "مسرحية كاملة",
+      "youtube": "a6fhKgtbzIQ",
+      "duration": 3919,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-aqsiu6if4da",
+      "title": "مسرحية حاجه مهمة بس ناسيها",
+      "guest": "مسرحية كاملة",
+      "youtube": "aQsiu6IF4DA",
+      "duration": 3414,
+      "channel": "مسرح مصر - Masrah Masr",
+      "description": "عرض مسرحي كامل من القناة الرسمية لمسرح مصر"
+    },
+    {
+      "id": "sp-sooud-bela-nehaya",
+      "title": "صعود بلا نهاية",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "6fyO8NuELd4",
+      "duration": 6611,
+      "channel": "ART TV Network",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/6fyO8NuELd4/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-el-laab-ala-el-makshouf",
+      "title": "اللعب على المكشوف",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "Vk04EOcN3Sg",
+      "duration": 6697,
+      "channel": "ART TV Network",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/Vk04EOcN3Sg/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-el-ragol-el-mozaif",
+      "title": "الرجل المزيف",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "J8gX-z698VA",
+      "duration": 6673,
+      "channel": "ART TV Network",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/J8gX-z698VA/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-ana-w-okhti-wel-hob",
+      "title": "أنا وأختي والحب",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "Yd2nYH4QvLE",
+      "duration": 6126,
+      "channel": "ART TV Network",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/Yd2nYH4QvLE/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-sekat-rogoo",
+      "title": "سكة رجوع",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "ZMDDyWi40aQ",
+      "duration": 5416,
+      "channel": "ART TV Network",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/ZMDDyWi40aQ/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-moalefa-waqeaya",
+      "title": "مؤلفة واقعية جدًا",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "Di0O1o1mA78",
+      "duration": 5332,
+      "channel": "ART TV Network",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/Di0O1o1mA78/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-leabet-el-ayam",
+      "title": "لعبة الأيام",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "h3Kpe97PYZQ",
+      "duration": 5067,
+      "channel": "ART TV Network",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/h3Kpe97PYZQ/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-leil-bela-nehaya",
+      "title": "ليل بلا نهاية",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "dFOxFE_v4sI",
+      "duration": 4739,
+      "channel": "ART TV Network",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/dFOxFE_v4sI/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-el-rehan-el-qatel",
+      "title": "الرهان القاتل",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "4kmgxbeDpuw",
+      "duration": 4493,
+      "channel": "ماسبيرو زمان",
+      "description": "سهرة تلفزيونية من أرشيف ماسبيرو زمان الرسمي.",
+      "poster": "https://i.ytimg.com/vi/4kmgxbeDpuw/maxresdefault.jpg"
+    },
+    {
+      "id": "sp-el-rehla-el-mashbouha",
+      "title": "الرحلة المشبوهة",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "8eBk1jYnPoY",
+      "duration": 6519,
+      "channel": "دراما كلاسيك",
+      "description": "سهرة تشويق من قناة دراما كلاسيك.",
+      "poster": "https://i.ytimg.com/vi/8eBk1jYnPoY/hqdefault.jpg"
+    },
+    {
+      "id": "sp-el-shaboura",
+      "title": "الشبورة",
+      "guest": "سهرة تلفزيونية",
+      "youtube": "Bk3jvor-ZSs",
+      "duration": 6191,
+      "channel": "ART منوعات",
+      "description": "سهرة تلفزيونية من أرشيف ART الرسمي.",
+      "poster": "https://i.ytimg.com/vi/Bk3jvor-ZSs/maxresdefault.jpg"
+    }
+  ],
+  "filmsEn": [
+    {
+      "id": "fx-hbtoksbrwbs",
+      "title": "The Red Tent",
+      "youtube": "HBtOKSbRWbs",
+      "duration": 9360,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
+      "year": 1969
+    },
+    {
+      "id": "fx-cjgxi2yecym",
+      "title": "Ilya Muromets",
+      "youtube": "cjgXI2YecyM",
+      "duration": 5460,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
+      "year": 1956
+    },
+    {
+      "id": "fx-pbdfqrnvobm",
+      "title": "The Land of Sannikov",
+      "youtube": "PbdFQRNvObM",
+      "duration": 5580,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
+      "year": 1974
+    },
+    {
+      "id": "fx-pyjb7qnt8he",
+      "title": "The Garnet Bracelet",
+      "youtube": "PyJB7QnT8hE",
+      "duration": 5340,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
+      "year": 1964
+    },
+    {
+      "id": "fx-ua0bq306nq4",
+      "title": "Sportloto-82",
+      "youtube": "UA0Bq306Nq4",
+      "duration": 5580,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
+      "year": 1982
+    },
+    {
+      "id": "fx-qb_ldzl_poy",
+      "title": "Plumbum, or The Dangerous Game",
+      "youtube": "qb_LdzL_poY",
+      "duration": 5700,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
+      "year": 1987
+    },
+    {
+      "id": "fx-ci_sqa6olq0",
+      "title": "Lenin in Paris",
+      "youtube": "cI_sqa6olQ0",
+      "duration": 6240,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية.",
+      "year": 1981
+    },
+    {
+      "id": "fx-c4zlmlrbgoc",
+      "title": "Dersu Uzala",
+      "youtube": "C4zLmLrbgoc",
+      "duration": 8460,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
+    },
+    {
+      "id": "fx-mfsqriz_wz0",
+      "title": "Take Care of Men!",
+      "youtube": "mfsqRIZ_wZ0",
+      "duration": 4740,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
+    },
+    {
+      "id": "fx-luzg5_fnxry",
+      "title": "Lunar Rainbow",
+      "youtube": "Luzg5_FNXrY",
+      "duration": 5340,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
+    },
+    {
+      "id": "fx-oebldsfpgyk",
+      "title": "Guys!",
+      "youtube": "oEbLdsfpgyk",
+      "duration": 5760,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
+    },
+    {
+      "id": "fx-llqjdenfa24",
+      "title": "In the Area of Special Attention",
+      "youtube": "LLQJDENFa24",
+      "duration": 5760,
+      "channel": "Mosfilm (القناة الرسمية)",
+      "description": "فيلم كلاسيك عالمي كامل من أرشيف Mosfilm الرسمي، بترجمة إنجليزية."
+    }
+  ],
+  "shorts": [
+    {
+      "id": "open-WhWc3b3KhnY",
+      "title": "Spring",
+      "youtube": "WhWc3b3KhnY",
+      "year": 2019,
+      "channel": "Blender",
+      "description": "فيلم قصير مفتوح. © Blender Foundation / Blender Studio — رخصة CC BY 4.0 (creativecommons.org/licenses/by/4.0/)"
+    },
+    {
+      "id": "open-R6MlUcmOul8",
+      "title": "Tears of Steel",
+      "youtube": "R6MlUcmOul8",
+      "year": 2012,
+      "channel": "Blender",
+      "description": "فيلم قصير مفتوح. © Blender Foundation / Blender Studio — رخصة CC BY 3.0 (creativecommons.org/licenses/by/3.0/)"
+    },
+    {
+      "id": "open-eRsGyueVLvQ",
+      "title": "Sintel",
+      "youtube": "eRsGyueVLvQ",
+      "year": 2010,
+      "channel": "Blender",
+      "description": "فيلم قصير مفتوح. © Blender Foundation / Blender Studio — رخصة CC BY 3.0 (creativecommons.org/licenses/by/3.0/)"
+    },
+    {
+      "id": "open-aqz-KE-bpKQ",
+      "title": "Big Buck Bunny",
+      "youtube": "aqz-KE-bpKQ",
+      "year": 2008,
+      "channel": "Blender",
+      "description": "فيلم قصير مفتوح. © Blender Foundation / Blender Studio — رخصة CC BY 3.0 (creativecommons.org/licenses/by/3.0/)"
+    },
+    {
+      "id": "sh-malaz-gaps",
+      "title": "لا داعي للقلق — مسافات",
+      "youtube": "qH-itJgjiys",
+      "duration": 447,
+      "channel": "Malaz Films",
+      "description": "فيلم قصير من إنتاج Malaz Films على قناتهم الرسمية"
+    },
+    {
+      "id": "sh-600kilo",
+      "title": "٦٠٠ كيلو",
+      "youtube": "zw7avi-U6PQ",
+      "duration": 1019,
+      "channel": "ابن عثمان",
+      "year": "2021",
+      "description": "فيلم قصير ٢٠٢١ من قناة صانعه ابن عثمان"
+    },
+    {
+      "id": "sh-tuktuk",
+      "title": "توك توك",
+      "youtube": "roJeHIIB0W8",
+      "duration": 1613,
+      "channel": "Tuktuk Short Film",
+      "description": "فيلم قصير من القناة الرسمية للفيلم"
+    },
+    {
+      "id": "sh-mediterranean",
+      "title": "رحلة عبر المتوسط",
+      "youtube": "DBlJpuTXuwg",
+      "duration": 1061,
+      "channel": "Chesster Films",
+      "year": "2025",
+      "description": "فيلم قصير ٢٠٢٥ من شركة Chesster Films"
+    },
+    {
+      "id": "sh-nightshift",
+      "title": "شفت مسائي",
+      "youtube": "w-aamvlT5C4",
+      "duration": 853,
+      "channel": "كريم شعبان",
+      "description": "فيلم قصير من قناة المخرج كريم شعبان"
+    },
+    {
+      "id": "sh-worldcollapse",
+      "title": "إن شاالله الدنيا تتهد",
+      "youtube": "tjQudhs8LNQ",
+      "duration": 1229,
+      "channel": "كريم شعبان",
+      "description": "فيلم قصير من قناة المخرج كريم شعبان"
+    },
+    {
+      "id": "sh-fael-fade7",
+      "title": "فعل فاضح",
+      "youtube": "4NChmUhrPjM",
+      "duration": 1799,
+      "channel": "خالد خلة",
+      "description": "فيلم قصير لخالد خلة على قناته الرسمية"
+    },
+    {
+      "id": "sh-umm-eldunya",
+      "title": "أم الدنيا",
+      "youtube": "I0-M5WvOXgI",
+      "duration": 931,
+      "channel": "مروان طارق",
+      "description": "فيلم قصير من قناة صانعه مروان طارق"
+    },
+    {
+      "id": "sh-leila-ghariba",
+      "title": "ليلة غريبة",
+      "youtube": "uCeSGVmZPA8",
+      "duration": 1270,
+      "channel": "عمرو جودة",
+      "description": "فيلم قصير من قناة صانعه عمرو جودة"
+    },
+    {
+      "id": "sh-elsat7",
+      "title": "السطح — Watermelon Nights",
+      "youtube": "K-9woe7imV4",
+      "duration": 1048,
+      "channel": "حسن صبري",
+      "description": "فيلم قصير من قناة صانعه حسن صبري"
+    },
+    {
+      "id": "sh-catsaros",
+      "title": "كاتساروس",
+      "youtube": "lNqDzdlzK-s",
+      "duration": 1345,
+      "channel": "محمد الحديدي",
+      "description": "فيلم قصير من قناة صانعه محمد الحديدي"
+    },
+    {
+      "id": "sh-ila-rema",
+      "title": "إلي ريما",
+      "youtube": "4ko78q6yips",
+      "duration": 1238,
+      "channel": "حسام جمال",
+      "description": "فيلم قصير من قناة صانعه حسام جمال"
+    },
+    {
+      "id": "sh-leilat-elmilad",
+      "title": "ليلة الميلاد",
+      "youtube": "BCWr44t0KmM",
+      "duration": 1150,
+      "channel": "أحمد عماد خليفة",
+      "description": "فيلم قصير من قناة صانعه أحمد عماد خليفة"
+    },
+    {
+      "id": "sh-cairo-not-love",
+      "title": "القاهرة ليست مدينة للحب",
+      "youtube": "cu8VzIK1Hjk",
+      "duration": 756,
+      "channel": "محمود جودة",
+      "year": "2021",
+      "description": "فيلم قصير ٢٠٢١ من قناة صانعه محمود جودة"
+    },
+    {
+      "id": "sh-elmoqabla",
+      "title": "المقابلة",
+      "youtube": "H2hy_ZTeSCY",
+      "duration": 819,
+      "channel": "Threadlight",
+      "description": "فيلم قصير مصري من قناة فريق Threadlight"
+    },
+    {
+      "id": "sh-mesh-sodfa",
+      "title": "مش صدفة",
+      "youtube": "bhjSa1l4Hqo",
+      "duration": 1733,
+      "channel": "Bingbong",
+      "description": "فيلم قصير من قناة فريق Bingbong"
+    },
+    {
+      "id": "sh-ytyguayqbjsiy",
+      "title": "حاسب تحلم",
+      "youtube": "ygUaYqBjsIY",
+      "duration": 1424,
+      "channel": "إنه - Enaho",
+      "description": "فيلم قصير من إنتاج Enaho — فيلمهم الرسمي على قناتهم."
+    },
+    {
+      "id": "sh-ytvzkmxoxr1u4",
+      "title": "قاهرة",
+      "youtube": "vzKmXoxR1U4",
+      "duration": 365,
+      "channel": "Ahmad Alaa",
+      "description": "فيلم قصير قصير المدة عن القاهرة — من قناة صانعه."
+    },
+    {
+      "id": "sh-yt7w_a6kgvks0",
+      "title": "الإسم إنثى",
+      "youtube": "7W-A6Kgvks0",
+      "duration": 597,
+      "channel": "Ramy Rizkallah",
+      "description": "فيلم قصير عن اسم مؤنث — من قناة المخرج."
+    },
+    {
+      "id": "sh-ytbcu1ui_betc",
+      "title": "شيفون",
+      "youtube": "bcu1uI-betc",
+      "duration": 601,
+      "channel": "Ramy Rizkallah",
+      "description": "فيلم قصير من قناة المخرج."
+    },
+    {
+      "id": "sh-yt5_nmhlqmh3c",
+      "title": "نفس الدرجة",
+      "youtube": "5-NmHLqMh3c",
+      "duration": 1564,
+      "channel": "Mina El Dafashy",
+      "description": "فيلم قصير «نفس الدرجة» — من قناة صانعه."
+    },
+    {
+      "id": "sh-yt2vspriuqi0q",
+      "title": "سيف",
+      "youtube": "2VsprIUQi0Q",
+      "duration": 1538,
+      "channel": "Mohamed Abdelfatah Elshenawy",
+      "description": "فيلم قصير «سيف» — من قناة صانعه."
+    },
+    {
+      "id": "sh-ytnn3_pfjnbdm",
+      "title": "ضل حيطة",
+      "youtube": "NN3-PfJnBDM",
+      "duration": 1261,
+      "channel": "Ahmed Atif",
+      "description": "فيلم قصير «ضل حيطة» +18 — من قناة المخرج."
+    },
+    {
+      "id": "sh-ytugya61p9svq",
+      "title": "سيجارة",
+      "youtube": "UgyA61P9svQ",
+      "duration": 1376,
+      "channel": "Tarek Ezzat",
+      "description": "فيلم روائي قصير «سيجارة» — من قناة صانعه."
+    },
+    {
+      "id": "sh-ytcshiypog9zm",
+      "title": "الأحلام الممكنة",
+      "youtube": "CShIypog9ZM",
+      "duration": 1857,
+      "channel": "عطيات الأبنودي",
+      "description": "فيلم وثائقي قصير للمخرجة عطيات الأبنودي من قناتها الرسمية.",
+      "year": 1982
+    },
+    {
+      "id": "sh-ytb6isqvucjzw",
+      "title": "تصبح رماد",
+      "youtube": "b6isqVUcJZw",
+      "duration": 2423,
+      "channel": "Bingbong",
+      "description": "خمس حكايات عن الفقد — فيلم قصير من قناة صنّاعه."
+    },
+    {
+      "id": "sh-ytenmacpqo90k",
+      "title": "طاطا والكشك",
+      "youtube": "ENMAcpqO90k",
+      "duration": 2097,
+      "channel": "Kmedia Production",
+      "description": "فيلم قصير كوميدي من إنتاج Kmedia Production."
+    },
+    {
+      "id": "sh-ytkcz4szc__am",
+      "title": "أقولك على سر؟",
+      "youtube": "kcZ4szc__AM",
+      "duration": 888,
+      "channel": "Can You Keep a Secret?",
+      "description": "فيلم قصير مصري — من قناة صنّاعه الرسمية."
+    },
+    {
+      "id": "sh-yt9610jvtacv0",
+      "title": "من حُبي فيك يا جاري",
+      "youtube": "9610jVTaCv0",
+      "duration": 457,
+      "channel": "Reham El-Tahawy",
+      "description": "فيلم روائي قصير من قناة صانعته."
+    },
+    {
+      "id": "sh-ytrwyhlot6boc",
+      "title": "بعد التخرج",
+      "youtube": "RWyHlOt6BOc",
+      "duration": 288,
+      "channel": "أحمد رمزي",
+      "description": "فيلم قصير — After Grad."
+    },
+    {
+      "id": "sh-ytzhtgbxaqxle",
+      "title": "بطل رأس السنة",
+      "youtube": "zHtgBxaQXLE",
+      "duration": 676,
+      "channel": "Omar El Mohandes",
+      "description": "فيلم قصير من قناة صانعه."
+    },
+    {
+      "id": "sh-ytsz5lkagnp_8",
+      "title": "لما النور بيقطع",
+      "youtube": "sz5lkAgnP-8",
+      "duration": 940,
+      "channel": "Entertainment Pictures",
+      "description": "فيلم قصير — When The Lights Go Out."
+    },
+    {
+      "id": "sh-ytqvg6v5iad7y",
+      "title": "سَاكِنَّة",
+      "youtube": "QvG6V5Iad7Y",
+      "duration": 669,
+      "channel": "بص وراك",
+      "description": "فيلم رعب مصري قصير."
+    },
+    {
+      "id": "sh-yt0_cqpwwbtog",
+      "title": "أنا",
+      "youtube": "0-CqpwwbTOg",
+      "duration": 423,
+      "channel": "Ahmed Walid",
+      "description": "فيلم رعب مصري قصير — Me."
+    },
+    {
+      "id": "sh-ytio9ngfwbda8",
+      "title": "هان",
+      "youtube": "iO9NgfWbda8",
+      "duration": 1381,
+      "channel": "Hamdy Ashour",
+      "description": "فيلم قصير من قناة صانعه."
+    },
+    {
+      "id": "sh-ytuxuhznt8kw8",
+      "title": "باب معزول",
+      "youtube": "UxuHZnT8kW8",
+      "duration": 1448,
+      "channel": "Rezo Entertainment",
+      "description": "فيلم قصير بطولة إنجي المقدم — Rezo Entertainment."
+    },
+    {
+      "id": "sh-ytllhthcbt7m8",
+      "title": "حاضر مع المتهم",
+      "youtube": "llhTHcbt7M8",
+      "duration": 509,
+      "channel": "Alaa Ismail",
+      "description": "فيلم قصير من قناة صانعه."
+    },
+    {
+      "id": "sh-ytua9qoy8_mii",
+      "title": "غفوة",
+      "youtube": "uA9Qoy8-mII",
+      "duration": 434,
+      "channel": "Mahmoud Fooda",
+      "description": "فيلم وثائقي قصير بلغة الإشارة."
+    },
+    {
+      "id": "sh-ytids7dpcxgec",
+      "title": "فوق الركبة",
+      "youtube": "iDS7dpcxGEc",
+      "duration": 489,
+      "channel": "Ariu Production",
+      "description": "فيلم قصير من إنتاج Ariu Production."
+    },
+    {
+      "id": "sh-ytfj38i0jifdw",
+      "title": "سي في",
+      "youtube": "FJ38I0Jifdw",
+      "duration": 924,
+      "channel": "Scroll Comedy",
+      "description": "فيلم قصير كوميدي — C V."
+    },
+    {
+      "id": "sh-ytg1omiihswfm",
+      "title": "فاتورة العمر",
+      "youtube": "g1OMiIhSwfM",
+      "duration": 486,
+      "channel": "شير بلس",
+      "description": "فيلم قصير مصري — The Bill of a Lifetime."
+    },
+    {
+      "id": "sh-ytjn7cg4txhme",
+      "title": "سبرتايه",
+      "youtube": "jn7cG4TXhME",
+      "duration": 1872,
+      "channel": "Ahmed Haddad",
+      "description": "فيلم قصير 2013 من قناة صانعه."
+    },
+    {
+      "id": "sh-ytrcwd1jwaktu",
+      "title": "وحده كده",
+      "youtube": "rCwd1JWaktU",
+      "duration": 887,
+      "channel": "حلول",
+      "description": "فيلم قصير 2021."
+    },
+    {
+      "id": "sh-ytd5ckpr_ihkc",
+      "title": "الدمية — ألعاب الجن",
+      "youtube": "D5CkPR-ihkc",
+      "duration": 775,
+      "channel": "MaidoOo",
+      "description": "أول فيلم رعب قصير مصري — من قناة صنّاعه."
+    }
+  ],
+  "osn": [
+    {
+      "id": "osn-gia",
+      "title": "جيا",
+      "url": "https://open.osnplus.com/kR3fQvG7G8b",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR376720/MV009070_LTT150430924.jpg?width=480",
+      "note": "الرابط اللي بعته — المشاهدة محتاجة اشتراك OSN+"
+    },
+    {
+      "id": "osn-weapons-70637",
+      "title": "ويبونز",
+      "url": "https://osnplus.com/ar-eg/movie/weapons-70637",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR693500/MV017667_LTT094345339.jpg?width=480",
+      "note": "شاهد فيلم ويبونز بأعلى جودة HD. انضم إلى +OSN لمشاهدة ويبونز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    },
+    {
+      "id": "osn-edge-of-tomorrow-22130",
+      "title": "إيدج أوف تومورو",
+      "url": "https://osnplus.com/ar-eg/movie/edge-of-tomorrow-22130",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR338038/MV006680_LTT093548464.jpg?width=480",
+      "note": "شاهد فيلم إيدج أوف تومورو بأعلى جودة HD. انضم إلى +OSN لمشاهدة إيدج أوف تومورو وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآ"
+    },
+    {
+      "id": "osn-the-prestige-22701",
+      "title": "ذا بريستيج",
+      "url": "https://osnplus.com/ar-eg/movie/the-prestige-22701",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR201694/MV000583_LTT152411675.jpg?width=480",
+      "note": "شاهد فيلم ذا بريستيج بأعلى جودة HD. انضم إلى +OSN لمشاهدة ذا بريستيج وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    },
+    {
+      "id": "osn-dune-part-two-43748",
+      "title": "كثيب: الجزء الثاني - ديون: الجزء الثاني",
+      "url": "https://osnplus.com/ar-eg/movie/dune-part-two-43748",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR647003/MV016338_LTT111111156.jpg?width=480",
+      "note": "يقوم بول بالكشف عن رحلته الملحمية مع شاني وفريمين، ساعياً للانتقام من أعداء عائلته."
+    },
+    {
+      "id": "osn-dune-21189",
+      "title": "ديون",
+      "url": "https://osnplus.com/ar-eg/movie/dune-21189",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR597473/MV014703_LTT081409048.jpg?width=480",
+      "note": "بول أريتريديس يجب أن يبحر في عالم خطير لضمان مستقبل شعبه على كوكب خطير."
+    },
+    {
+      "id": "osn-interstellar-19038",
+      "title": "بين النجوم - إنترستيلر",
+      "url": "https://osnplus.com/ar-eg/movie/interstellar-19038",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR350552/MV007397_LTT110040126.jpg?width=480",
+      "note": "رائد فضاء سابق يتولى قيادة مهمة للعثور على موطن جديد للبشرية بين النجوم."
+    },
+    {
+      "id": "osn-batman-begins-22886",
+      "title": "بداية باتمان - باتمان بيغنز",
+      "url": "https://osnplus.com/ar-eg/movie/batman-begins-22886",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR368176/MV008533_LTT091210692.jpg?width=480",
+      "note": "بروس واين الشاب يصبح باتمان لمحاربة الجريمة في مدينة جوثام."
+    },
+    {
+      "id": "osn-mortal-kombat-18518",
+      "title": "مورتال كومبات",
+      "url": "https://osnplus.com/ar-eg/movie/mortal-kombat-18518",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR586594/MV014347_LTT084342926.jpg?width=480",
+      "note": "شاهد فيلم مورتال كومبات بأعلى جودة HD. انضم إلى +OSN لمشاهدة مورتال كومبات وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    },
+    {
+      "id": "osn-troy-21070",
+      "title": "تروي",
+      "url": "https://osnplus.com/ar-eg/movie/troy-21070",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR287624/MV003664_LTT123333113.jpg?width=480",
+      "note": "شاهد فيلم تروي بأعلى جودة HD. انضم إلى +OSN لمشاهدة تروي وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    },
+    {
+      "id": "osn-tenet-15642",
+      "title": "تينيت",
+      "url": "https://osnplus.com/ar-eg/movie/tenet-15642",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR545963/MV013477_LTT100439767.jpg?width=480",
+      "note": "عميل في وكالة المخابرات المركزية يخوض في عالم الجاسوسية لإنقاذ العالم في زمن واقعي مرن."
+    },
+    {
+      "id": "osn-backrooms-77706",
+      "title": "باك روومز",
+      "url": "https://osnplus.com/ar-eg/movie/backrooms-77706",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR701158/MV018117_LTT134706838.jpg?width=480",
+      "note": "شاهد فيلم باك روومز بأعلى جودة HD. انضم إلى +OSN لمشاهدة باك روومز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    },
+    {
+      "id": "osn-the-hangover-31700",
+      "title": "ذا هانغوفر",
+      "url": "https://osnplus.com/ar-eg/movie/the-hangover-31700",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR203020/MV000939_LTT153429453.jpg?width=480",
+      "note": "بعد حفلة توديع عزوبية جامحة في فيغاس، يحاول ثلاثة أصدقاء تذكر ما حدث للعثور على العريس قبل حفل زفافه في هذه الكوميديا المثيرة."
+    },
+    {
+      "id": "osn-the-substance-46590",
+      "title": "ذا سبستانس",
+      "url": "https://osnplus.com/ar-eg/movie/the-substance-46590",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR669667/MV017077_LTT.jpg?width=480",
+      "note": "مشاهير يتناولون عقار سري للشباب. اكتشف الثمن الحقيقي للغرور في هذا المزيج الجذاب من الدراما والرعب والخيال العلمي."
+    },
+    {
+      "id": "osn-gone-girl-23251",
+      "title": "غون غيرل",
+      "url": "https://osnplus.com/ar-eg/movie/gone-girl-23251",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR344334/MV007159_LTT091445079.jpg?width=480",
+      "note": "تثار الأسئلة حول براءة رجل بعد اختفاء زوجته في دوامة إعلامية. إثارة."
+    },
+    {
+      "id": "osn-the-lord-of-the-rings-the-fellowship-of-the-ring-20986",
+      "title": "سيد الخواتم: رفقة الخاتم",
+      "url": "https://osnplus.com/ar-eg/movie/the-lord-of-the-rings-the-fellowship-of-the-ring-20986",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR585185/MV014293_LTT092129690.jpg?width=480",
+      "note": "يرث الهوبيت الشاب خاتماً قوياً يحمل مفتاح مصير العالم. انضم إلى المغامرة لإنقاذ العالم الأوسط في هذه الرحلة الخيالية الملحمية."
+    },
+    {
+      "id": "osn-superman-69842",
+      "title": "سوبرمان",
+      "url": "https://osnplus.com/ar-eg/movie/superman-69842",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR690763/MV017522_LTT112438561.jpg?width=480",
+      "note": "شاهد فيلم سوبرمان بأعلى جودة HD. انضم إلى +OSN لمشاهدة سوبرمان وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    },
+    {
+      "id": "osn-final-destination-bloodlines-68321",
+      "title": "فاينل دستنيشن بلودلاينز",
+      "url": "https://osnplus.com/ar-eg/movie/final-destination-bloodlines-68321",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR686742/MV017419_LTT063608102.jpg?width=480",
+      "note": "شاهد فيلم فاينل دستنيشن بلودلاينز بأعلى جودة HD. انضم إلى +OSN لمشاهدة فاينل دستنيشن بلودلاينز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إب"
+    },
+    {
+      "id": "osn-i-am-legend-22203",
+      "title": "آيم لاجيند",
+      "url": "https://osnplus.com/ar-eg/movie/i-am-legend-22203",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR201698/MV000587_LTT094836473.jpg?width=480",
+      "note": "شاهد فيلم آيم لاجيند بأعلى جودة HD. انضم إلى +OSN لمشاهدة آيم لاجيند وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    },
+    {
+      "id": "osn-godzilla-vs-kong-16211",
+      "title": "غودزيلا فيرزس كونغ",
+      "url": "https://osnplus.com/ar-eg/movie/godzilla-vs-kong-16211",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR580345/MV014221_LTT113228990.jpg?width=480",
+      "note": "شاهد فيلم غودزيلا فيرزس كونغ بأعلى جودة HD. انضم إلى +OSN لمشاهدة غودزيلا فيرزس كونغ وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاه"
+    },
+    {
+      "id": "osn-one-battle-after-another-70553",
+      "title": "وان باتل أفتر أناذر",
+      "url": "https://osnplus.com/ar-eg/movie/one-battle-after-another-70553",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR694387/MV017750_LTT153839232.jpg?width=480",
+      "note": "شاهد فيلم وان باتل أفتر أناذر بأعلى جودة HD. انضم إلى +OSN لمشاهدة وان باتل أفتر أناذر وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمش"
+    },
+    {
+      "id": "osn-a-minecraft-movie-65332",
+      "title": "أيه ماينكرافت موفي",
+      "url": "https://osnplus.com/ar-eg/movie/a-minecraft-movie-65332",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR682938/MV017283_LTT094848725.jpg?width=480",
+      "note": "شاهد فيلم أيه ماينكرافت موفي بأعلى جودة HD. انضم إلى +OSN لمشاهدة أيه ماينكرافت موفي وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاه"
+    },
+    {
+      "id": "osn-the-shawshank-redemption-19607",
+      "title": "ذا شوشانك ريدمبشن",
+      "url": "https://osnplus.com/ar-eg/movie/the-shawshank-redemption-19607",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR481892/MV011960_ltt.jpg?width=480",
+      "note": "شاهد فيلم ذا شوشانك ريدمبشن بأعلى جودة HD. انضم إلى +OSN لمشاهدة ذا شوشانك ريدمبشن وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة"
+    },
+    {
+      "id": "osn-v-for-vendetta-21825",
+      "title": "في فور فانديتا",
+      "url": "https://osnplus.com/ar-eg/movie/v-for-vendetta-21825",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR353556/MV007522_LTT160818689.jpg?width=480",
+      "note": "شاهد فيلم في فور فانديتا بأعلى جودة HD. انضم إلى +OSN لمشاهدة في فور فانديتا وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    },
+    {
+      "id": "osn-sinners-65330",
+      "title": "سينيرز",
+      "url": "https://osnplus.com/ar-eg/movie/sinners-65330",
+      "poster": "https://osn-artwork.anghcdn.co/landscape_tt_PR686743/MV017420_LTT063118703.jpg?width=480",
+      "note": "شاهد فيلم سينيرز بأعلى جودة HD. انضم إلى +OSN لمشاهدة سينيرز وأفضل محتوى ترفيهي في أي وقت  وفي أي مكان. إبدأ بالمشاهدة الآن!"
+    }
+  ],
+  "series": [
+    {
+      "id": "el-daw-el-shared",
+      "title": "الضوء الشارد",
+      "year": 1998,
+      "genres": [
+        "دراما",
+        "اجتماعي"
+      ],
+      "description": "مسلسل مصري من إنتاج صوت القاهرة سنة 1998، تأليف محمد صفاء عامر وإخراج مجدي أبو عميرة، بطولة ممدوح عبد العليم ويوسف شعبان ومنى زكي ومحمد رياض وسميحة أيوب. القصة حوالين صراع طبقي بين عيلة العزايزة الإقطاعيين وعيلة السوالم اللي كانوا أجراء عندهم، والاتنين بيتنافسوا على كرسي مجلس الشعب اللي كان محتكّر على العزايزة.",
+      "popularity": 96,
+      "episodes": [
+        {
+          "id": "e1",
+          "number": 1,
+          "title": "الحلقة 1",
+          "youtube": "AkgxFsAcifc",
+          "duration": 2032
+        },
+        {
+          "id": "e2",
+          "number": 2,
+          "title": "الحلقة 2",
+          "youtube": "xhxk2j4bZqY",
+          "duration": 2674
+        },
+        {
+          "id": "e3",
+          "number": 3,
+          "title": "الحلقة 3",
+          "youtube": "TV5zdQVXZy0",
+          "duration": 2545
+        },
+        {
+          "id": "e4",
+          "number": 4,
+          "title": "الحلقة 4",
+          "youtube": "_8Sqh8jm48M",
+          "duration": 2424
+        },
+        {
+          "id": "e5",
+          "number": 5,
+          "title": "الحلقة 5",
+          "youtube": "djYttr6LPoY",
+          "duration": 2429
+        },
+        {
+          "id": "e6",
+          "number": 6,
+          "title": "الحلقة 6",
+          "youtube": "ZiQGMyyN6KU",
+          "duration": 2460
+        },
+        {
+          "id": "e7",
+          "number": 7,
+          "title": "الحلقة 7",
+          "youtube": "sustu-FlIMs",
+          "duration": 2547
+        },
+        {
+          "id": "e8",
+          "number": 8,
+          "title": "الحلقة 8",
+          "youtube": "NSb6le3tGpU",
+          "duration": 2355
+        },
+        {
+          "id": "e9",
+          "number": 9,
+          "title": "الحلقة 9",
+          "youtube": "VHy5f8ZDrPc",
+          "duration": 2417
+        },
+        {
+          "id": "e10",
+          "number": 10,
+          "title": "الحلقة 10",
+          "youtube": "ukQ5TVnYTcI",
+          "duration": 2501
+        },
+        {
+          "id": "e11",
+          "number": 11,
+          "title": "الحلقة 11",
+          "youtube": "yfZtKKlYh2w",
+          "duration": 2594
+        },
+        {
+          "id": "e12",
+          "number": 12,
+          "title": "الحلقة 12",
+          "youtube": "UvDHLVI4KhQ",
+          "duration": 2644
+        },
+        {
+          "id": "e13",
+          "number": 13,
+          "title": "الحلقة 13",
+          "youtube": "xyhG4ABiibQ",
+          "duration": 2267
+        },
+        {
+          "id": "e14",
+          "number": 14,
+          "title": "الحلقة 14",
+          "youtube": "fhWBYUC_MuI",
+          "duration": 2372
+        },
+        {
+          "id": "e15",
+          "number": 15,
+          "title": "الحلقة 15",
+          "youtube": "lpFzGC4ZjWo",
+          "duration": 2388
+        },
+        {
+          "id": "e16",
+          "number": 16,
+          "title": "الحلقة 16",
+          "youtube": "ey3pozOMUyA",
+          "duration": 2453
+        },
+        {
+          "id": "e17",
+          "number": 17,
+          "title": "الحلقة 17",
+          "youtube": "0JRQxUZcHbk",
+          "duration": 2326
+        },
+        {
+          "id": "e18",
+          "number": 18,
+          "title": "الحلقة 18",
+          "youtube": "DTkAwbtHirE",
+          "duration": 2306
+        },
+        {
+          "id": "e19",
+          "number": 19,
+          "title": "الحلقة 19",
+          "youtube": "7PS94-rWwK0",
+          "duration": 2389
+        },
+        {
+          "id": "e20",
+          "number": 20,
+          "title": "الحلقة 20",
+          "youtube": "EwrtHQyad2s",
+          "duration": 2480
+        },
+        {
+          "id": "e21",
+          "number": 21,
+          "title": "الحلقة 21",
+          "youtube": "8p_zjnKsj3M",
+          "duration": 2478
+        },
+        {
+          "id": "e22",
+          "number": 22,
+          "title": "الحلقة 22",
+          "youtube": "a-yGU2PS8Uc",
+          "duration": 2318
+        },
+        {
+          "id": "e23",
+          "number": 23,
+          "title": "الحلقة 23",
+          "youtube": "F1F2Uk0UG40",
+          "duration": 2444
+        },
+        {
+          "id": "e24",
+          "number": 24,
+          "title": "الحلقة 24",
+          "youtube": "Y0CDTyhqS_8",
+          "duration": 2482
+        },
+        {
+          "id": "e25",
+          "number": 25,
+          "title": "الحلقة 25",
+          "youtube": "Wvx9ztgjFmY",
+          "duration": 2379
+        },
+        {
+          "id": "e26",
+          "number": 26,
+          "title": "الحلقة 26",
+          "youtube": "VtAzJLYJwu4",
+          "duration": 2436
+        },
+        {
+          "id": "e27",
+          "number": 27,
+          "title": "الحلقة 27",
+          "youtube": "qlmKrr6Cod0",
+          "duration": 2606
+        },
+        {
+          "id": "e28",
+          "number": 28,
+          "title": "الحلقة 28",
+          "youtube": "6YDGQFu_7JY",
+          "duration": 2565
+        },
+        {
+          "id": "e29",
+          "number": 29,
+          "title": "الحلقة 29",
+          "youtube": "Rw6_XyAjaIw",
+          "duration": 2682
+        },
+        {
+          "id": "e30",
+          "number": 30,
+          "title": "الحلقة 30",
+          "youtube": "UxbI7uBaj4M",
+          "duration": 3955
+        }
+      ],
+      "backdrop": "https://i.ytimg.com/vi/AkgxFsAcifc/maxresdefault.jpg",
+      "posterImage": "https://i.ytimg.com/vi/AkgxFsAcifc/mqdefault.jpg"
+    }
+  ]
 }
