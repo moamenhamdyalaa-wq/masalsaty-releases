@@ -783,6 +783,42 @@
  ],
  "sports": [
   {
+   "id": "sp-palmeiras-sundowns-ic",
+   "title": "Palmeiras vs Mamelodi Sundowns",
+   "teams": "بالميراس × ماميلودي صن داونز",
+   "date": "2026-12-12",
+   "comp": "كأس إنتركونتيننتال FIFA — ملخص",
+   "youtube": "T-6Uo9XCZVY",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-eyupspor-galatasaray",
+   "title": "Eyüpspor vs Galatasaray",
+   "teams": "أيوب سبور × جالطة سراي",
+   "date": "2026-12-12",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "m1rC-xk4g_o",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-psg-paris-fc",
+   "title": "Paris Saint-Germain vs Paris FC",
+   "teams": "باريس سان جيرمان × باريس إف سي",
+   "date": "2026-12-12",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "rGB9-EadeCE",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-auxerre-toulouse",
+   "title": "Auxerre vs Toulouse",
+   "teams": "أوكسير × تولوز",
+   "date": "2026-12-11",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "epzuxXjuND4",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-ismaily-kahraba-r10",
    "title": "الإسماعيلي 1-2 كهرباء الإسماعيلية",
    "teams": "الإسماعيلي × كهرباء الإسماعيلية",
@@ -3367,4 +3403,4 @@
    "posterImage": "https://i.ytimg.com/vi/JY6pYva_ihY/mqdefault.jpg"
   }
  ]
-}
+  }
