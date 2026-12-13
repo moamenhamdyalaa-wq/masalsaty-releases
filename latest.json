@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "2.32",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.32/masalsaty-2.32.apk",
-  "notes": "مسلسل «מונא — منى» بقى ٨ حلقات: ١ و٢ و٧ و٨ بتتفرج عليها جوه التطبيق، وحلقات ٣-٦ ليها أزرار لينكات رسمية (صفحة الناشر + يوتيوب لحلقة ٣) بتفتح في متصفح التطبيق، وممكن تكون محجوبة في بلدك."
+  "versionCode": 44,
+  "versionName": "2.33",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.33/masalsaty-2.33.apk",
+  "notes": "ترتيب القوائم: ٥ تبويبات بدل ٧ (الرئيسية · تصفح · مباشر · قائمتي · روابطي)، وتصفح بقى مجموعات (مسلسلات / أفلام / سهرات ومسرحيات / رياضة)، وكل صف ليه صفحته بسهم رجوع واسم القائمة وعددها، وزرار رجوع الموبايل بيرجع للرئيسية بدل ما يطلّع التطبيق."
 }
