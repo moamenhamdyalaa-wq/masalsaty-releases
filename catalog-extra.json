@@ -783,6 +783,60 @@
  ],
  "sports": [
   {
+   "id": "sp-fenerbahce-trabzonspor",
+   "title": "Fenerbahçe vs Trabzonspor",
+   "teams": "فنربخشة × طرابزون سبور",
+   "date": "2026-12-13",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "wqmrfRpPAUo",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-rennes-monaco",
+   "title": "Rennes vs Monaco",
+   "teams": "رين × موناكو",
+   "date": "2026-12-13",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "MMv5MwAqK80",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-lorient-lille",
+   "title": "Lorient vs Lille",
+   "teams": "لوريان × ليل",
+   "date": "2026-12-13",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "v102P40OmzY",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-salah-assist-goal-1213",
+   "title": "هدف محمد صلاح وتمريرته الحاسمة",
+   "teams": "محمد صلاح",
+   "date": "2026-12-13",
+   "comp": "الدوري التركي — لقطات",
+   "youtube": "IHH7hM-h26g",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-nice-lens",
+   "title": "Nice vs Lens",
+   "teams": "نيس × لانس",
+   "date": "2026-12-12",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "yU59y2e_384",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-angers-strasbourg",
+   "title": "Angers vs Strasbourg",
+   "teams": "أنجيه × ستراسبورج",
+   "date": "2026-12-12",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "7piZy6pQ7KE",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-palmeiras-sundowns-ic",
    "title": "Palmeiras vs Mamelodi Sundowns",
    "teams": "بالميراس × ماميلودي صن داونز",
@@ -4171,4 +4225,4 @@
    "posterImage": "https://i.ytimg.com/vi/vVTgwVlgXD8/mqdefault.jpg"
   }
  ]
-}
+    }
