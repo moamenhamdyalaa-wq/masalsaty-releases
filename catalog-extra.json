@@ -4080,6 +4080,47 @@
    ],
    "backdrop": "https://i.ytimg.com/vi/p3utg41K4Xk/maxresdefault.jpg",
    "posterImage": "https://i.ytimg.com/vi/p3utg41K4Xk/mqdefault.jpg"
+  },
+  {
+   "id": "muna",
+   "title": "מונא — منى",
+   "genres": [
+    "دراما"
+   ],
+   "description": "مسلسل من إنتاج هيئة البث العام الإسرائيلية «כאן 11». منى مصورة فلسطينية من جنوب تل أبيب، بتختار تمثّل إسرائيل في معرض تصوير كبير في باريس، فبترجع لقرية أهلها تاخد كاميرا خالتها من أبوها اللي طردها من البيت قبل ١٥ سنة. على قناة الهيئة الرسمية على يوتيوب متاح ٤ حلقات: ١، ٢، ٧، ٨ (الثامنة معلّمة «פרק הסיום» — الحلقة الأخيرة). الحلقات ٣-٦ مش منشورة على القناة.",
+   "popularity": 80,
+   "episodes": [
+    {
+     "id": "e1",
+     "number": 1,
+     "title": "גאות ושפל",
+     "youtube": "vVTgwVlgXD8",
+     "duration": 1991
+    },
+    {
+     "id": "e2",
+     "number": 2,
+     "title": "צבע אדום",
+     "youtube": "r63WaHs4OIU",
+     "duration": 1940
+    },
+    {
+     "id": "e7",
+     "number": 7,
+     "title": "נחמות קטנות",
+     "youtube": "MKor4ivnu7U",
+     "duration": 1771
+    },
+    {
+     "id": "e8",
+     "number": 8,
+     "title": "לרדת מן הגדר",
+     "youtube": "rnL2IBqo7vE",
+     "duration": 1571
+    }
+   ],
+   "backdrop": "https://i.ytimg.com/vi/vVTgwVlgXD8/maxresdefault.jpg",
+   "posterImage": "https://i.ytimg.com/vi/vVTgwVlgXD8/mqdefault.jpg"
   }
  ]
   }
