@@ -4105,6 +4105,54 @@
      "duration": 1940
     },
     {
+     "id": "e3",
+     "number": 3,
+     "title": "אורחים לרגע",
+     "links": [
+      {
+       "label": "صفحة الناشر",
+       "url": "https://www.kan.org.il/content/kan/kan-11/p-13827/98669/"
+      },
+      {
+       "label": "يوتيوب (رسمي)",
+       "url": "https://www.youtube.com/watch?v=ywzVmA4Vh0s"
+      }
+     ]
+    },
+    {
+     "id": "e4",
+     "number": 4,
+     "title": "עשו מלחמה, לא אהבה",
+     "links": [
+      {
+       "label": "صفحة الناشر",
+       "url": "https://www.kan.org.il/content/kan/kan-11/p-13827/98672/"
+      }
+     ]
+    },
+    {
+     "id": "e5",
+     "number": 5,
+     "title": "נקודות תורפה",
+     "links": [
+      {
+       "label": "صفحة الناشر",
+       "url": "https://www.kan.org.il/content/kan/kan-11/p-13827/98675/"
+      }
+     ]
+    },
+    {
+     "id": "e6",
+     "number": 6,
+     "title": "משפחה לא בוחרים",
+     "links": [
+      {
+       "label": "صفحة الناشر",
+       "url": "https://www.kan.org.il/content/kan/kan-11/p-13827/98678/"
+      }
+     ]
+    },
+    {
      "id": "e7",
      "number": 7,
      "title": "נחמות קטנות",
@@ -4123,4 +4171,4 @@
    "posterImage": "https://i.ytimg.com/vi/vVTgwVlgXD8/mqdefault.jpg"
   }
  ]
-  }
+}
