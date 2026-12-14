@@ -783,6 +783,51 @@
  ],
  "sports": [
   {
+   "id": "sp-ahly-petrol-r11",
+   "title": "الأهلي 4-1 بترول أسيوط",
+   "teams": "الأهلي × بترول أسيوط",
+   "date": "2026-12-14",
+   "comp": "الدوري المصري — الجولة 11",
+   "youtube": "Pjh-3ATpBfE",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-pyramids-bank-r11",
+   "title": "بيراميدز 2-0 البنك الأهلي",
+   "teams": "بيراميدز × البنك الأهلي",
+   "date": "2026-12-14",
+   "comp": "الدوري المصري — الجولة 11",
+   "youtube": "-pGc5ELWpxE",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zed-suez-r11",
+   "title": "زد 5-2 منتخب السويس بتروجت",
+   "teams": "زد × منتخب السويس بتروجت",
+   "date": "2026-12-14",
+   "comp": "الدوري المصري — الجولة 11",
+   "youtube": "uCu6jCkQEXA",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-gaziantep-besiktas",
+   "title": "Gaziantep vs Besiktas",
+   "teams": "غازي عنتاب × بشكتاش",
+   "date": "2026-12-14",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "I53bO83YC8A",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-lyon-marseille",
+   "title": "Lyon vs Marseille",
+   "teams": "ليون × مارسيليا",
+   "date": "2026-12-13",
+   "comp": "الدوري الفرنسي — ملخص",
+   "youtube": "3L7fEGHbGzk",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-fenerbahce-trabzonspor",
    "title": "Fenerbahçe vs Trabzonspor",
    "teams": "فنربخشة × طرابزون سبور",
@@ -4225,4 +4270,4 @@
    "posterImage": "https://i.ytimg.com/vi/vVTgwVlgXD8/mqdefault.jpg"
   }
  ]
-    }
+  }
