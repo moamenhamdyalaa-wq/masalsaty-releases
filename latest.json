@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "2.36",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.36/masalsaty-2.36.apk",
-  "notes": "البلاي ليست الكبيرة بقت تشتغل: شيلنا حد الحجم، والتطبيق بيقرا الملف سطر بسطر ويضيف القنوات أول بأول بدل ما يجمعها في الذاكرة. beIN وقنوات الأفلام زي ما هي، وباقي القنوات على دفعات."
+  "versionCode": 48,
+  "versionName": "2.37",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.37/masalsaty-2.37.apk",
+  "notes": "اختصار beIN Connect في تبويب مباشر تحت قنواتي: بيفتح تطبيق beIN Connect الرسمي أو صفحته على Google Play. مفيش يوزر ولا باسورد ولا تخزين — المشاهدة على اشتراكك هناك."
 }
