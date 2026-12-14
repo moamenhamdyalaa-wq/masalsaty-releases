@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "2.35",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.35/masalsaty-2.35.apk",
-  "notes": "قنواتي بقت جاهزة لاشتراك IPTV: الصق لينك M3U مرة واحدة، والتطبيق ينزّله من جهازك ويقسمه beIN Sports وقنوات الأفلام وباقي القنوات، ولو مش اشتغل يقولك السبب بالعربي."
+  "versionCode": 47,
+  "versionName": "2.36",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.36/masalsaty-2.36.apk",
+  "notes": "البلاي ليست الكبيرة بقت تشتغل: شيلنا حد الحجم، والتطبيق بيقرا الملف سطر بسطر ويضيف القنوات أول بأول بدل ما يجمعها في الذاكرة. beIN وقنوات الأفلام زي ما هي، وباقي القنوات على دفعات."
 }
