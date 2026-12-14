@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "2.33",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.33/masalsaty-2.33.apk",
-  "notes": "ترتيب القوائم: ٥ تبويبات بدل ٧ (الرئيسية · تصفح · مباشر · قائمتي · روابطي)، وتصفح بقى مجموعات (مسلسلات / أفلام / سهرات ومسرحيات / رياضة)، وكل صف ليه صفحته بسهم رجوع واسم القائمة وعددها، وزرار رجوع الموبايل بيرجع للرئيسية بدل ما يطلّع التطبيق."
+  "versionCode": 45,
+  "versionName": "2.34",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.34/masalsaty-2.34.apk",
+  "notes": "زرار الجودة في المشغل: بيعرض الجودات اللي يوتيوب فعلاً بيعرضها للحلقة، والزرار نفسه بيعرض الجودة الشغالة، ولو يوتيوب رفض التغيير التطبيق بيقولك. وشعار البداية بقى متحرّك."
 }
