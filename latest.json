@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "2.38",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.38/masalsaty-2.38.apk",
-  "notes": "زر تصدير في قنواتي: بيطلع قنواتك كملف M3U حقيقي (اسم، مجموعة، لوجو، ولينك البث زي ما هو) ويفتح شيت الحفظ/المشاركة بتاع أندرويد."
+  "versionCode": 50,
+  "versionName": "2.39",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.39/masalsaty-2.39.apk",
+  "notes": "تصدير الملف الأصلي: التطبيق بيحفظ البلاي ليست زي ما نزل بالحرف، وزر «الملف الأصلي» في قنواتي يطلعها من تاني بدون أي تعديل. وزر «تصدير القنوات» فضل زي ما هو."
 }
