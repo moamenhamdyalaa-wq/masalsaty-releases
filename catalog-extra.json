@@ -783,6 +783,33 @@
  ],
  "sports": [
   {
+   "id": "sp-qanah-ittihad-r11",
+   "title": "القناة 0-2 الاتحاد السكندري",
+   "teams": "القناة × الاتحاد السكندري",
+   "date": "2026-12-15",
+   "comp": "الدوري المصري — الجولة 11",
+   "youtube": "b0d7Hcj-jxk",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-gouna-abouqir-r11",
+   "title": "الجونة 1-1 أبوقير للأسمدة",
+   "teams": "الجونة × أبوقير للأسمدة",
+   "date": "2026-12-15",
+   "comp": "الدوري المصري — الجولة 11",
+   "youtube": "sn_o30S88gg",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-benfica-braga",
+   "title": "Benfica vs Braga",
+   "teams": "بنفيكا × براغا",
+   "date": "2026-12-14",
+   "comp": "الدوري البرتغالي — ملخص",
+   "youtube": "hu6ZaLEUeaw",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-ahly-petrol-r11",
    "title": "الأهلي 4-1 بترول أسيوط",
    "teams": "الأهلي × بترول أسيوط",
@@ -4270,4 +4297,4 @@
    "posterImage": "https://i.ytimg.com/vi/vVTgwVlgXD8/mqdefault.jpg"
   }
  ]
-  }
+    }
