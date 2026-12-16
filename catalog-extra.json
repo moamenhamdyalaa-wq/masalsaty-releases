@@ -783,6 +783,42 @@
  ],
  "sports": [
   {
+   "id": "sp-enppi-talaa-r11",
+   "title": "الشرقية إنبي 1-0 طلائع الجيش",
+   "teams": "الشرقية إنبي × طلائع الجيش",
+   "date": "2026-12-16",
+   "comp": "الدوري المصري — الجولة 11",
+   "youtube": "1_dnDnjAqiE",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-masry-mahalla-r11",
+   "title": "المصري 2-2 غزل المحلة",
+   "teams": "المصري × غزل المحلة",
+   "date": "2026-12-16",
+   "comp": "الدوري المصري — الجولة 11",
+   "youtube": "gHzGwgg_-bM",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-mokawloon-modern-r11",
+   "title": "المقاولون العرب 1-3 مودرن سبورت",
+   "teams": "المقاولون العرب × مودرن سبورت",
+   "date": "2026-12-16",
+   "comp": "الدوري المصري — الجولة 11",
+   "youtube": "s8L1tmK0g0o",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-psg-sundowns-ic",
+   "title": "PSG vs Mamelodi Sundowns",
+   "teams": "باريس سان جيرمان × ماميلودي صن داونز",
+   "date": "2026-12-16",
+   "comp": "كأس إنتركونتيننتال FIFA — ملخص",
+   "youtube": "QXzYtR_cLRQ",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-qanah-ittihad-r11",
    "title": "القناة 0-2 الاتحاد السكندري",
    "teams": "القناة × الاتحاد السكندري",
