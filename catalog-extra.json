@@ -783,6 +783,51 @@
  ],
  "sports": [
   {
+   "id": "sp-baladeya-sikka-1218",
+   "title": "بلدية المحلة 2-0 السكة الحديد",
+   "teams": "بلدية المحلة × السكة الحديد",
+   "date": "2026-12-18",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "I8hy7J3pCfo",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-tersana-ismaily-1218",
+   "title": "الترسانة 1-0 الإسماعيلي",
+   "teams": "الترسانة × الإسماعيلي",
+   "date": "2026-12-18",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "jC3wJpuDY_U",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-farco-tanta-1218",
+   "title": "فاركو 0-0 طنطا",
+   "teams": "فاركو × طنطا",
+   "date": "2026-12-18",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "P9x5qhTsi_E",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-pyramids-hilal-caf",
+   "title": "Pyramids vs Al-Hilal Omdurman",
+   "teams": "بيراميدز × الهلال السوداني",
+   "date": "2026-12-18",
+   "comp": "دوري أبطال أفريقيا — ملخص",
+   "youtube": "5Hx2NhkLOA0",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-kasimpasa-fenerbahce",
+   "title": "Kasimpasa vs Fenerbahce",
+   "teams": "قاسم باشا × فنربخشة",
+   "date": "2026-12-18",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "ASd6_9NN3Rk",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-enppi-talaa-r11",
    "title": "الشرقية إنبي 1-0 طلائع الجيش",
    "teams": "الشرقية إنبي × طلائع الجيش",
