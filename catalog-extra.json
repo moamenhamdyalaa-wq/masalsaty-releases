@@ -783,6 +783,24 @@
  ],
  "sports": [
   {
+   "id": "sp-zamalek-young-africans-caf",
+   "title": "Zamalek vs Young Africans",
+   "teams": "الزمالك × يانج أفريكانز",
+   "date": "2026-12-19",
+   "comp": "دوري أبطال أفريقيا — ملخص",
+   "youtube": "pdjCShnKrRA",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-galatasaray-alanyaspor",
+   "title": "Galatasaray vs Alanyaspor",
+   "teams": "جالطة سراي × ألانيا سبور",
+   "date": "2026-12-19",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "L1DrIIMqzYE",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-baladeya-sikka-1218",
    "title": "بلدية المحلة 2-0 السكة الحديد",
    "teams": "بلدية المحلة × السكة الحديد",
@@ -4378,4 +4396,4 @@
    "posterImage": "https://i.ytimg.com/vi/vVTgwVlgXD8/mqdefault.jpg"
   }
  ]
-    }
+}
