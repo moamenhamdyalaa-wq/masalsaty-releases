@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "2.39",
-  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.39/masalsaty-2.39.apk",
-  "notes": "تصدير الملف الأصلي: التطبيق بيحفظ البلاي ليست زي ما نزل بالحرف، وزر «الملف الأصلي» في قنواتي يطلعها من تاني بدون أي تعديل. وزر «تصدير القنوات» فضل زي ما هو."
+  "versionCode": 51,
+  "versionName": "2.40",
+  "apkUrl": "https://github.com/moamenhamdyalaa-wq/masalsaty-releases/releases/download/v2.40/masalsaty-2.40.apk",
+  "notes": "لمسة واحدة على الفيديو تخفي كل حاجة (الشرائط والأزرار والشارات) والفيديو يملأ الشاشة كلها، ولمسة تانية ترجّع كل حاجة."
 }
