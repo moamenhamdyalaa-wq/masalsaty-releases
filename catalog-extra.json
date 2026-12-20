@@ -783,6 +783,24 @@
  ],
  "sports": [
   {
+   "id": "sp-ahly-raja-caf",
+   "title": "Al Ahly vs Raja CA",
+   "teams": "الأهلي × الرجاء المغربي",
+   "date": "2026-12-20",
+   "comp": "كأس الكونفدرالية الأفريقية — ملخص",
+   "youtube": "5YbSiWXVtbE",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-besiktas-rizespor",
+   "title": "Beşiktaş vs Caykur Rizespor",
+   "teams": "بشكتاش × ريزه سبور",
+   "date": "2026-12-20",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "5drfpch4vjU",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-zamalek-young-africans-caf",
    "title": "Zamalek vs Young Africans",
    "teams": "الزمالك × يانج أفريكانز",
