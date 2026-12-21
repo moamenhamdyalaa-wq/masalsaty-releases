@@ -783,6 +783,24 @@
  ],
  "sports": [
   {
+   "id": "sp-trabzonspor-kocaelispor",
+   "title": "Trabzonspor vs Kocaelispor",
+   "teams": "طرابزون سبور × كوجالي سبور",
+   "date": "2026-12-21",
+   "comp": "الدوري التركي — ملخص",
+   "youtube": "6KwsyYc_R2g",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-rioave-benfica",
+   "title": "Rio Ave vs Benfica",
+   "teams": "ريو أفي × بنفيكا",
+   "date": "2026-12-21",
+   "comp": "الدوري البرتغالي — ملخص",
+   "youtube": "qCwYvuhvqls",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-ahly-raja-caf",
    "title": "Al Ahly vs Raja CA",
    "teams": "الأهلي × الرجاء المغربي",
