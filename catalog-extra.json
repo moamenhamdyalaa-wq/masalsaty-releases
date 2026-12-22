@@ -783,6 +783,51 @@
  ],
  "sports": [
   {
+   "id": "sp-mahalla-mokawloon-r12",
+   "title": "غزل المحلة 1-1 المقاولون العرب",
+   "teams": "غزل المحلة × المقاولون العرب",
+   "date": "2026-12-22",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "utHeVki4jeE",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-bank-qanah-r12",
+   "title": "البنك الأهلي 2-2 القناة",
+   "teams": "البنك الأهلي × القناة",
+   "date": "2026-12-22",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "-g1cAQlfHfo",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-abouqir-wadi-degla-r12",
+   "title": "أبوقير للأسمدة 0-0 وادي دجلة",
+   "teams": "أبوقير للأسمدة × وادي دجلة",
+   "date": "2026-12-22",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "Hr-pxrhkZDg",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-petrol-enppi-r12",
+   "title": "بترول أسيوط 1-2 الشرقية إنبي",
+   "teams": "بترول أسيوط × الشرقية إنبي",
+   "date": "2026-12-22",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "5DopyI2qliw",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-famalicao-porto",
+   "title": "Famalicao vs FC Porto",
+   "teams": "فاماليكاو × بورتو",
+   "date": "2026-12-21",
+   "comp": "الدوري البرتغالي — ملخص",
+   "youtube": "M19z1FP5CU4",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-trabzonspor-kocaelispor",
    "title": "Trabzonspor vs Kocaelispor",
    "teams": "طرابزون سبور × كوجالي سبور",
@@ -1562,15 +1607,6 @@
    "date": "2026-05-01",
    "comp": "الدوري المصري — الجولة 26",
    "youtube": "msxCR_1Csf4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ahly-2024",
-   "title": "الزمالك 2-1 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2024-04-15",
-   "comp": "الدوري المصري — الجولة 10",
-   "youtube": "hUhJFYGgFNo",
    "channel": "kora plus"
   },
   {
