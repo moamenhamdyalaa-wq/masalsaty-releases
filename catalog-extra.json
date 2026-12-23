@@ -783,6 +783,33 @@
  ],
  "sports": [
   {
+   "id": "sp-smouha-pyramids-r12",
+   "title": "سموحة 0-0 بيراميدز",
+   "teams": "سموحة × بيراميدز",
+   "date": "2026-12-23",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "D9M0yf7rq-A",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-talaa-r12",
+   "title": "الزمالك 1-0 طلائع الجيش",
+   "teams": "الزمالك × طلائع الجيش",
+   "date": "2026-12-23",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "5KhIa22XIQ8",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-masry-gouna-r12",
+   "title": "المصري 5-2 الجونة",
+   "teams": "المصري × الجونة",
+   "date": "2026-12-23",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "BROvAkQvA44",
+   "channel": "kora plus"
+  },
+  {
    "id": "sp-mahalla-mokawloon-r12",
    "title": "غزل المحلة 1-1 المقاولون العرب",
    "teams": "غزل المحلة × المقاولون العرب",
@@ -1580,33 +1607,6 @@
    "date": "2026-08-22",
    "comp": "الدوري المصري — الجولة 1",
    "youtube": "JxDy5OgICrU",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ittihad-r1",
-   "title": "الزمالك 0-0 الاتحاد السكندري",
-   "teams": "الزمالك × الاتحاد السكندري",
-   "date": "2026-08-21",
-   "comp": "الدوري المصري — الجولة 1",
-   "youtube": "HeRmcdc98fc",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ahly-r26",
-   "title": "الزمالك 0-3 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2026-05-02",
-   "comp": "الدوري المصري — الجولة 26",
-   "youtube": "tkhjJXANAO4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-ahly-goals",
-   "title": "أهداف الزمالك 0-3 الأهلي",
-   "teams": "الزمالك × الأهلي",
-   "date": "2026-05-01",
-   "comp": "الدوري المصري — الجولة 26",
-   "youtube": "msxCR_1Csf4",
    "channel": "kora plus"
   },
   {
