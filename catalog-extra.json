@@ -783,6 +783,24 @@
  ],
  "sports": [
   {
+   "id": "sp-ceramica-ahly-r12",
+   "title": "سيراميكا كليوباترا 2-2 الأهلي",
+   "teams": "سيراميكا كليوباترا × الأهلي",
+   "date": "2026-12-24",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "rP6zGGQdNWw",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-ittihad-zed-r12",
+   "title": "الاتحاد السكندري 2-0 زد",
+   "teams": "الاتحاد السكندري × زد",
+   "date": "2026-12-24",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "NGsyLP_7NCs",
+   "channel": "kora plus"
+  },
+  {
    "id": "sp-smouha-pyramids-r12",
    "title": "سموحة 0-0 بيراميدز",
    "teams": "سموحة × بيراميدز",
@@ -1590,24 +1608,6 @@
    "comp": "دوري ORA — الجولة 1",
    "youtube": "3Xid8kijkFc",
    "channel": "ON Sport"
-  },
-  {
-   "id": "sp-mahalla-pyramids-r1",
-   "title": "غزل المحلة 0-3 بيراميدز",
-   "teams": "غزل المحلة × بيراميدز",
-   "date": "2026-08-22",
-   "comp": "الدوري المصري — الجولة 1",
-   "youtube": "UgdSPZ1XtUM",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-mahalla-pyramids-goals",
-   "title": "أهداف غزل المحلة 0-3 بيراميدز",
-   "teams": "غزل المحلة × بيراميدز",
-   "date": "2026-08-22",
-   "comp": "الدوري المصري — الجولة 1",
-   "youtube": "JxDy5OgICrU",
-   "channel": "kora plus"
   },
   {
    "id": "sp-bein-kvjacu4xlus",
