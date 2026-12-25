@@ -783,6 +783,33 @@
  ],
  "sports": [
   {
+   "id": "sp-dairut-tersana-1225",
+   "title": "ديروط 1-2 الترسانة",
+   "teams": "ديروط × الترسانة",
+   "date": "2026-12-25",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "FDSK0dhWO_I",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-sikka-farco-1225",
+   "title": "السكة الحديد 1-2 فاركو",
+   "teams": "السكة الحديد × فاركو",
+   "date": "2026-12-25",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "j-a2WH83IL4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-suez-modern-r12",
+   "title": "منتخب السويس بتروجت 0-1 مودرن سبورت",
+   "teams": "منتخب السويس بتروجت × مودرن سبورت",
+   "date": "2026-12-24",
+   "comp": "الدوري المصري — الجولة 12",
+   "youtube": "aubXR9fHi74",
+   "channel": "kora plus"
+  },
+  {
    "id": "sp-ceramica-ahly-r12",
    "title": "سيراميكا كليوباترا 2-2 الأهلي",
    "teams": "سيراميكا كليوباترا × الأهلي",
@@ -1581,33 +1608,6 @@
    "comp": "دوري ORA — الجولة 3",
    "youtube": "6xcBMk7wpYQ",
    "channel": "Sports United"
-  },
-  {
-   "id": "sp-mokawloon-masry-goals",
-   "title": "أهداف المقاولون العرب 2-3 المصري",
-   "teams": "المقاولون العرب × المصري",
-   "date": "2026-08-27",
-   "comp": "دوري ORA — الجولة 2",
-   "youtube": "N155mEuF4bE",
-   "channel": "ON Sport"
-  },
-  {
-   "id": "sp-ahly-sharqia-r1",
-   "title": "الأهلي 3-2 الشرقية إنبي",
-   "teams": "الأهلي × الشرقية إنبي",
-   "date": "2026-08-23",
-   "comp": "الدوري المصري — الجولة 1",
-   "youtube": "9OcELOXQg2c",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-ceramica-qanah-goals",
-   "title": "أهداف سيراميكا كيلوباترا 2-1 القناة",
-   "teams": "سيراميكا كيلوباترا × القناة",
-   "date": "2026-08-23",
-   "comp": "دوري ORA — الجولة 1",
-   "youtube": "3Xid8kijkFc",
-   "channel": "ON Sport"
   },
   {
    "id": "sp-bein-kvjacu4xlus",
