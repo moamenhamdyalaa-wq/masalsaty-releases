@@ -783,6 +783,24 @@
  ],
  "sports": [
   {
+   "id": "sp-pyramids-zamalek-r13",
+   "title": "بيراميدز 0-1 الزمالك",
+   "teams": "بيراميدز × الزمالك",
+   "date": "2026-12-27",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "SXZnxhEu8fk",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-enppi-bank-r13",
+   "title": "الشرقية إنبي 1-0 البنك الأهلي",
+   "teams": "الشرقية إنبي × البنك الأهلي",
+   "date": "2026-12-27",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "edOO_FhJyX0",
+   "channel": "kora plus"
+  },
+  {
    "id": "sp-dairut-tersana-1225",
    "title": "ديروط 1-2 الترسانة",
    "teams": "ديروط × الترسانة",
@@ -1590,24 +1608,6 @@
    "comp": "الدوري المصري — الجولة 3",
    "youtube": "VSV5k9yBJH8",
    "channel": "kora plus"
-  },
-  {
-   "id": "sp-zamalek-suez-r3",
-   "title": "الزمالك 2-1 منتخب السويس بتروجت",
-   "teams": "الزمالك × منتخب السويس بتروجت",
-   "date": "2026-08-31",
-   "comp": "الدوري المصري — الجولة 3",
-   "youtube": "QLXoo9dTjp4",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-masry-pyramids-r3",
-   "title": "المصري 0-1 بيراميدز",
-   "teams": "المصري × بيراميدز",
-   "date": "2026-08-31",
-   "comp": "دوري ORA — الجولة 3",
-   "youtube": "6xcBMk7wpYQ",
-   "channel": "Sports United"
   },
   {
    "id": "sp-bein-kvjacu4xlus",
