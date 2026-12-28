@@ -783,6 +783,42 @@
  ],
  "sports": [
   {
+   "id": "sp-qanah-suez-r13",
+   "title": "القناة 0-0 منتخب السويس بتروجت",
+   "teams": "القناة × منتخب السويس بتروجت",
+   "date": "2026-12-28",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "mFg9MR1eOxI",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-ahly-ittihad-r13",
+   "title": "الأهلي 3-0 الاتحاد السكندري",
+   "teams": "الأهلي × الاتحاد السكندري",
+   "date": "2026-12-28",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "ny98CdCUxos",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-mokawloon-abouqir-r13",
+   "title": "المقاولون العرب 1-0 أبوقير للأسمدة",
+   "teams": "المقاولون العرب × أبوقير للأسمدة",
+   "date": "2026-12-28",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "uSLqZ1RxYR0",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-gouna-mahalla-r13",
+   "title": "الجونة 0-1 غزل المحلة",
+   "teams": "الجونة × غزل المحلة",
+   "date": "2026-12-28",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "XI3eTxpCkA4",
+   "channel": "kora plus"
+  },
+  {
    "id": "sp-pyramids-zamalek-r13",
    "title": "بيراميدز 0-1 الزمالك",
    "teams": "بيراميدز × الزمالك",
@@ -1571,42 +1607,6 @@
    "date": "2026-10-20",
    "comp": "الدوري المصري — الجولة 7",
    "youtube": "NMJQBR7r0Q8",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-smouha-ceramica-goals",
-   "title": "أهداف سموحة 0-2 سيراميكا كليوباترا",
-   "teams": "سموحة × سيراميكا كليوباترا",
-   "date": "2026-09-08",
-   "comp": "الدوري المصري — الجولة 4",
-   "youtube": "FRNdzwTIX74",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-suez-masry-goals",
-   "title": "أهداف منتخب السويس بتروجت 2-1 المصري",
-   "teams": "منتخب السويس بتروجت × المصري",
-   "date": "2026-09-07",
-   "comp": "الدوري المصري — الجولة 4",
-   "youtube": "Y-1rg5YKKVQ",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-ittihad-assiut-r4",
-   "title": "الاتحاد السكندري 1-0 بترول أسيوط",
-   "teams": "الاتحاد السكندري × بترول أسيوط",
-   "date": "2026-09-07",
-   "comp": "دوري ORA — الجولة 4",
-   "youtube": "5rEFe14M9d4",
-   "channel": "Sports United"
-  },
-  {
-   "id": "sp-round3-goals",
-   "title": "جميع أهداف الجولة 3",
-   "teams": "الدوري المصري",
-   "date": "2026-09-05",
-   "comp": "الدوري المصري — الجولة 3",
-   "youtube": "VSV5k9yBJH8",
    "channel": "kora plus"
   },
   {
