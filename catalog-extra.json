@@ -783,6 +783,42 @@
  ],
  "sports": [
   {
+   "id": "sp-modern-masry-r13",
+   "title": "مودرن سبورت 0-0 المصري",
+   "teams": "مودرن سبورت × المصري",
+   "date": "2026-12-29",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "mp74pBcs4_U",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zed-smouha-r13",
+   "title": "زد 1-0 سموحة",
+   "teams": "زد × سموحة",
+   "date": "2026-12-29",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "h0HgonuCiZE",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-talaa-ceramica-r13",
+   "title": "طلائع الجيش 1-1 سيراميكا كليوباترا",
+   "teams": "طلائع الجيش × سيراميكا كليوباترا",
+   "date": "2026-12-29",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "KcCcClU1ehw",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-wadi-degla-petrol-r13",
+   "title": "وادي دجلة 1-1 بترول أسيوط",
+   "teams": "وادي دجلة × بترول أسيوط",
+   "date": "2026-12-29",
+   "comp": "الدوري المصري — الجولة 13",
+   "youtube": "gJhJ1NMwSzg",
+   "channel": "kora plus"
+  },
+  {
    "id": "sp-qanah-suez-r13",
    "title": "القناة 0-0 منتخب السويس بتروجت",
    "teams": "القناة × منتخب السويس بتروجت",
@@ -1572,42 +1608,6 @@
    "comp": "كأس مصر — دور الـ32",
    "youtube": "0UmvKSIdELY",
    "channel": "Sports United"
-  },
-  {
-   "id": "sp-ceramica-zed-goals",
-   "title": "أهداف سيراميكا كليوباترا 2-1 زد",
-   "teams": "سيراميكا كليوباترا × زد",
-   "date": "2026-10-31",
-   "comp": "دوري ORA — الجولة 8",
-   "youtube": "N6nlIjXBL6M",
-   "channel": "ON Sport"
-  },
-  {
-   "id": "sp-ahly-modern-r8",
-   "title": "الأهلي 0-1 مودرن سبورت",
-   "teams": "الأهلي × مودرن سبورت",
-   "date": "2026-10-29",
-   "comp": "دوري ORA — الجولة 8",
-   "youtube": "AN0j70b5JQs",
-   "channel": "ON Sport"
-  },
-  {
-   "id": "sp-zamalek-mokawloon-r8",
-   "title": "الزمالك 2-1 المقاولون العرب",
-   "teams": "الزمالك × المقاولون العرب",
-   "date": "2026-10-28",
-   "comp": "الدوري المصري — الجولة 8",
-   "youtube": "OL4KgkwDlZA",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-assiut-zamalek-r7",
-   "title": "بترول أسيوط 0-1 الزمالك",
-   "teams": "بترول أسيوط × الزمالك",
-   "date": "2026-10-20",
-   "comp": "الدوري المصري — الجولة 7",
-   "youtube": "NMJQBR7r0Q8",
-   "channel": "kora plus"
   },
   {
    "id": "sp-bein-kvjacu4xlus",
