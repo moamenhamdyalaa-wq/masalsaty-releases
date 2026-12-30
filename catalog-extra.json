@@ -783,6 +783,33 @@
  ],
  "sports": [
   {
+   "id": "sp-malia-ismaily-1230",
+   "title": "مالية كفر الزيات 3-1 الإسماعيلي",
+   "teams": "مالية كفر الزيات × الإسماعيلي",
+   "date": "2026-12-30",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "psmnsb9gZes",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-masar-haras-1230",
+   "title": "مسار 1-0 حرس الحدود",
+   "teams": "مسار × حرس الحدود",
+   "date": "2026-12-30",
+   "comp": "دوري المحترفين المصري — ملخص",
+   "youtube": "WjgTDuP3Am4",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-benfica-sporting",
+   "title": "Benfica vs Sporting CP",
+   "teams": "بنفيكا × سبورتينج لشبونة",
+   "date": "2026-12-29",
+   "comp": "الدوري البرتغالي — ملخص",
+   "youtube": "4r6jsL6f3iA",
+   "channel": "beIN SPORTS USA"
+  },
+  {
    "id": "sp-modern-masry-r13",
    "title": "مودرن سبورت 0-0 المصري",
    "teams": "مودرن سبورت × المصري",
@@ -1581,33 +1608,6 @@
    "comp": "كأس عاصمة مصر — الجولة 3",
    "youtube": "L9j4u6BJOfY",
    "channel": "ON Sport"
-  },
-  {
-   "id": "sp-ahly-pyramids-r9",
-   "title": "الأهلي 0-2 بيراميدز",
-   "teams": "الأهلي × بيراميدز",
-   "date": "2026-11-23",
-   "comp": "الدوري المصري — الجولة 9",
-   "youtube": "FV-v8quQ-io",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-gouna-zamalek-r9",
-   "title": "الجونة 1-2 الزمالك",
-   "teams": "الجونة × الزمالك",
-   "date": "2026-11-23",
-   "comp": "الدوري المصري — الجولة 9",
-   "youtube": "VO0iiTWfVP8",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-ahly-sikka-cup",
-   "title": "الأهلي 3-0 السكة الحديد",
-   "teams": "الأهلي × السكة الحديد",
-   "date": "2026-11-07",
-   "comp": "كأس مصر — دور الـ32",
-   "youtube": "0UmvKSIdELY",
-   "channel": "Sports United"
   },
   {
    "id": "sp-bein-kvjacu4xlus",
