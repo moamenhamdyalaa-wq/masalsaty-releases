@@ -1,0 +1,1403 @@
+{
+ "updated": "2026-12-30",
+ "categories": [
+  {
+   "id": "tilawat",
+   "title": "تلاوات",
+   "sub": "قرآن كريم بأصوات مشاهير القراء",
+   "kind": "mp3",
+   "items": [
+    {
+     "id": "tw-102-001",
+     "title": "سورة الفاتحة",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/001.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-018",
+     "title": "سورة الكهف",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/018.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-036",
+     "title": "سورة يس",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/036.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-055",
+     "title": "سورة الرحمن",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/055.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-056",
+     "title": "سورة الواقعة",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/056.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-067",
+     "title": "سورة الملك",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/067.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-075",
+     "title": "سورة القيامة",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/075.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-078",
+     "title": "سورة النبأ",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/078.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-091",
+     "title": "سورة الشمس",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/091.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-093",
+     "title": "سورة الضحى",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/093.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-094",
+     "title": "سورة الشرح",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/094.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-097",
+     "title": "سورة القدر",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/097.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-099",
+     "title": "سورة الزلزلة",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/099.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-103",
+     "title": "سورة العصر",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/103.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-108",
+     "title": "سورة الكوثر",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/108.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-112",
+     "title": "سورة الإخلاص",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/112.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-113",
+     "title": "سورة الفلق",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/113.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-102-114",
+     "title": "سورة الناس",
+     "sub": "ماهر المعيقلي",
+     "src": "https://cdn.mp3quran.net/audio/maher-muaiqly/r3/114.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-001",
+     "title": "سورة الفاتحة",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/001.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-018",
+     "title": "سورة الكهف",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/018.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-036",
+     "title": "سورة يس",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/036.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-055",
+     "title": "سورة الرحمن",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/055.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-056",
+     "title": "سورة الواقعة",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/056.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-067",
+     "title": "سورة الملك",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/067.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-075",
+     "title": "سورة القيامة",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/075.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-078",
+     "title": "سورة النبأ",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/078.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-091",
+     "title": "سورة الشمس",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/091.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-093",
+     "title": "سورة الضحى",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/093.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-094",
+     "title": "سورة الشرح",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/094.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-097",
+     "title": "سورة القدر",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/097.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-099",
+     "title": "سورة الزلزلة",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/099.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-103",
+     "title": "سورة العصر",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/103.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-108",
+     "title": "سورة الكوثر",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/108.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-112",
+     "title": "سورة الإخلاص",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/112.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-113",
+     "title": "سورة الفلق",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/113.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-112-114",
+     "title": "سورة الناس",
+     "sub": "محمد صديق المنشاوي",
+     "src": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/114.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-001",
+     "title": "سورة الفاتحة",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/001.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-018",
+     "title": "سورة الكهف",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/018.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-036",
+     "title": "سورة يس",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/036.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-055",
+     "title": "سورة الرحمن",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/055.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-056",
+     "title": "سورة الواقعة",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/056.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-067",
+     "title": "سورة الملك",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/067.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-075",
+     "title": "سورة القيامة",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/075.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-078",
+     "title": "سورة النبأ",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/078.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-091",
+     "title": "سورة الشمس",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/091.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-093",
+     "title": "سورة الضحى",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/093.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-094",
+     "title": "سورة الشرح",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/094.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-097",
+     "title": "سورة القدر",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/097.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-099",
+     "title": "سورة الزلزلة",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/099.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-103",
+     "title": "سورة العصر",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/103.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-108",
+     "title": "سورة الكوثر",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/108.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-112",
+     "title": "سورة الإخلاص",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/112.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-113",
+     "title": "سورة الفلق",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/113.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-118-114",
+     "title": "سورة الناس",
+     "sub": "محمود خليل الحصري",
+     "src": "https://cdn.mp3quran.net/audio/mahmoud-husary/r6/114.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-001",
+     "title": "سورة الفاتحة",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/001.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-018",
+     "title": "سورة الكهف",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/018.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-036",
+     "title": "سورة يس",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/036.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-055",
+     "title": "سورة الرحمن",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/055.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-056",
+     "title": "سورة الواقعة",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/056.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-067",
+     "title": "سورة الملك",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/067.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-075",
+     "title": "سورة القيامة",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/075.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-078",
+     "title": "سورة النبأ",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/078.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-091",
+     "title": "سورة الشمس",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/091.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-093",
+     "title": "سورة الضحى",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/093.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-094",
+     "title": "سورة الشرح",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/094.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-097",
+     "title": "سورة القدر",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/097.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-099",
+     "title": "سورة الزلزلة",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/099.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-103",
+     "title": "سورة العصر",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/103.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-108",
+     "title": "سورة الكوثر",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/108.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-112",
+     "title": "سورة الإخلاص",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/112.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-113",
+     "title": "سورة الفلق",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/113.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-123-114",
+     "title": "سورة الناس",
+     "sub": "مشاري العفاسي",
+     "src": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/114.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-001",
+     "title": "سورة الفاتحة",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/001.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-018",
+     "title": "سورة الكهف",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/018.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-036",
+     "title": "سورة يس",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/036.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-055",
+     "title": "سورة الرحمن",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/055.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-056",
+     "title": "سورة الواقعة",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/056.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-067",
+     "title": "سورة الملك",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/067.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-075",
+     "title": "سورة القيامة",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/075.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-078",
+     "title": "سورة النبأ",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/078.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-091",
+     "title": "سورة الشمس",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/091.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-093",
+     "title": "سورة الضحى",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/093.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-094",
+     "title": "سورة الشرح",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/094.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-097",
+     "title": "سورة القدر",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/097.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-099",
+     "title": "سورة الزلزلة",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/099.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-103",
+     "title": "سورة العصر",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/103.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-108",
+     "title": "سورة الكوثر",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/108.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-112",
+     "title": "سورة الإخلاص",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/112.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-113",
+     "title": "سورة الفلق",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/113.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-30-114",
+     "title": "سورة الناس",
+     "sub": "سعد الغامدي",
+     "src": "https://cdn.mp3quran.net/audio/saad-ghamdi/r1/114.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-001",
+     "title": "سورة الفاتحة",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/001.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-018",
+     "title": "سورة الكهف",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/018.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-036",
+     "title": "سورة يس",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/036.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-055",
+     "title": "سورة الرحمن",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/055.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-056",
+     "title": "سورة الواقعة",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/056.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-067",
+     "title": "سورة الملك",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/067.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-075",
+     "title": "سورة القيامة",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/075.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-078",
+     "title": "سورة النبأ",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/078.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-091",
+     "title": "سورة الشمس",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/091.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-093",
+     "title": "سورة الضحى",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/093.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-094",
+     "title": "سورة الشرح",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/094.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-097",
+     "title": "سورة القدر",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/097.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-099",
+     "title": "سورة الزلزلة",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/099.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-103",
+     "title": "سورة العصر",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/103.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-108",
+     "title": "سورة الكوثر",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/108.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-112",
+     "title": "سورة الإخلاص",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/112.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-113",
+     "title": "سورة الفلق",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/113.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-31-114",
+     "title": "سورة الناس",
+     "sub": "سعود الشريم",
+     "src": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/114.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-001",
+     "title": "سورة الفاتحة",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/001.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-018",
+     "title": "سورة الكهف",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/018.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-036",
+     "title": "سورة يس",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/036.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-055",
+     "title": "سورة الرحمن",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/055.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-056",
+     "title": "سورة الواقعة",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/056.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-067",
+     "title": "سورة الملك",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/067.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-075",
+     "title": "سورة القيامة",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/075.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-078",
+     "title": "سورة النبأ",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/078.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-091",
+     "title": "سورة الشمس",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/091.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-093",
+     "title": "سورة الضحى",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/093.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-094",
+     "title": "سورة الشرح",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/094.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-097",
+     "title": "سورة القدر",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/097.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-099",
+     "title": "سورة الزلزلة",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/099.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-103",
+     "title": "سورة العصر",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/103.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-108",
+     "title": "سورة الكوثر",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/108.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-112",
+     "title": "سورة الإخلاص",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/112.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-113",
+     "title": "سورة الفلق",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/113.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-5-114",
+     "title": "سورة الناس",
+     "sub": "أحمد بن علي العجمي",
+     "src": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/114.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-001",
+     "title": "سورة الفاتحة",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/001.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-018",
+     "title": "سورة الكهف",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/018.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-036",
+     "title": "سورة يس",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/036.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-055",
+     "title": "سورة الرحمن",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/055.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-056",
+     "title": "سورة الواقعة",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/056.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-067",
+     "title": "سورة الملك",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/067.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-075",
+     "title": "سورة القيامة",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/075.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-078",
+     "title": "سورة النبأ",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/078.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-091",
+     "title": "سورة الشمس",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/091.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-093",
+     "title": "سورة الضحى",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/093.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-094",
+     "title": "سورة الشرح",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/094.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-097",
+     "title": "سورة القدر",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/097.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-099",
+     "title": "سورة الزلزلة",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/099.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-103",
+     "title": "سورة العصر",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/103.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-108",
+     "title": "سورة الكوثر",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/108.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-112",
+     "title": "سورة الإخلاص",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/112.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-113",
+     "title": "سورة الفلق",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/113.mp3",
+     "dur": 0
+    },
+    {
+     "id": "tw-54-114",
+     "title": "سورة الناس",
+     "sub": "عبدالرحمن السديس",
+     "src": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/114.mp3",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "title": "بودكاست",
+   "sub": "حلقات كاملة من الناشرين الرسميين",
+   "kind": "mp3",
+   "items": [
+    {
+     "title": "لماذا تخلّى علماء الإسلام عن عروبتهم",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/9327/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1774706545118-4299.jpg",
+     "dur": 7985,
+     "id": "pd-فنجانمععبدال-0"
+    },
+    {
+     "title": "لماذا خلق العباسيون فتنة خلق القرآن",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/7037/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1771736295465-7437.jpg",
+     "dur": 6730,
+     "id": "pd-فنجانمععبدال-1"
+    },
+    {
+     "title": "كيف نجعل القرآن أسلوب حياة",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/7013/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1771124328118-6628.jpg",
+     "dur": 7799,
+     "id": "pd-فنجانمععبدال-2"
+    },
+    {
+     "title": "اعرف كيف تخسر وزنك ومتى تكمم",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/6991/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1770497669706-631.jpg",
+     "dur": 9869,
+     "id": "pd-فنجانمععبدال-3"
+    },
+    {
+     "title": "التاريخ الظالم لبدو مصر",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/6965/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1769917595993-8730.jpg",
+     "dur": 7018,
+     "id": "pd-فنجانمععبدال-4"
+    },
+    {
+     "title": "نهاية العالم الذي نعرفه",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/6929/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1769310229872-6800.jpg",
+     "dur": 8517,
+     "id": "pd-فنجانمععبدال-5"
+    },
+    {
+     "title": "سياسي صعيدي في الغرب",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/6843/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1767153369445-2909.jpg",
+     "dur": 9081,
+     "id": "pd-فنجانمععبدال-6"
+    },
+    {
+     "title": "معتقل عراقي في سجن أبوغريب",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/6782/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1765090433347-8146.jpg",
+     "dur": 7536,
+     "id": "pd-فنجانمععبدال-7"
+    },
+    {
+     "title": "إعادة اكتشاف الصلاة",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/6761/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1764472194584-6358.jpg",
+     "dur": 5885,
+     "id": "pd-فنجانمععبدال-8"
+    },
+    {
+     "title": "التعلق النافع",
+     "sub": "فنجان مع عبدالرحمن أبومالح",
+     "src": "https://api.hosting.thmanyah.com/episodeAudioFile/6703/file.mp3",
+     "art": "https://files.hosting.thmanyah.com/images/episodes/1763261806939-6570.jpg",
+     "dur": 5838,
+     "id": "pd-فنجانمععبدال-9"
+    },
+    {
+     "title": "فهم خلل التنظيم العاطفي: رحلة نحو الوعي النفسي",
+     "sub": "بودكاست وعي",
+     "src": "https://anchor.fm/s/b241e300/podcast/play/82533631/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-11%2F919a5195-6db9-526b-64a6-2780c0dc58a1.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/29806624/29806624-1707676026037-11ec2297174b8.jpg",
+     "dur": 521,
+     "id": "pd-بودكاستوعي-0"
+    },
+    {
+     "title": "كيف نفهم نوبات الهلع على الوجه الصحيح؟",
+     "sub": "بودكاست وعي",
+     "src": "https://anchor.fm/s/b241e300/podcast/play/80900947/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-6%2F311597f4-823e-e25d-df18-e67a9792425a.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/29806624/29806624-1704576484851-929c2cf1f85b3.jpg",
+     "dur": 548,
+     "id": "pd-بودكاستوعي-1"
+    },
+    {
+     "title": "الحدود غير المرئية في أعماق اضطراب الرهاب الاجتماعي، والوحدة، العزلة الاجتماعية",
+     "sub": "بودكاست وعي",
+     "src": "https://anchor.fm/s/b241e300/podcast/play/79866901/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-11%2F39d7f238-497f-7c93-0504-dda81eceaa4e.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/29806624/29806624-1702306795217-995c00ee41101.jpg",
+     "dur": 690,
+     "id": "pd-بودكاستوعي-2"
+    },
+    {
+     "title": "صدمات الطفولة",
+     "sub": "بودكاست وعي",
+     "src": "https://anchor.fm/s/b241e300/podcast/play/78454885/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-11%2F355100684-44100-2-ee5b17986b1.m4a",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/29806624/29806624-1699634389795-ba55a36b0999.jpg",
+     "dur": 741,
+     "id": "pd-بودكاستوعي-3"
+    },
+    {
+     "title": "الصلابة النفسية",
+     "sub": "بودكاست وعي",
+     "src": "https://anchor.fm/s/b241e300/podcast/play/76980589/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-9%2F43c419b3-e5d4-34d0-539f-861689fc60ee.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/29806624/29806624-1696868436379-a91ce90efb90d.jpg",
+     "dur": 500,
+     "id": "pd-بودكاستوعي-4"
+    },
+    {
+     "title": "فسولوجية الضحك",
+     "sub": "بودكاست وعي",
+     "src": "https://anchor.fm/s/b241e300/podcast/play/73789009/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-6-24%2F2d244929-089f-5341-6900-f616d03fe290.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/29806624/29806624-1690212233757-3acd750e88635.jpg",
+     "dur": 312,
+     "id": "pd-بودكاستوعي-5"
+    },
+    {
+     "title": "فسولوجية النوم",
+     "sub": "بودكاست وعي",
+     "src": "https://anchor.fm/s/b241e300/podcast/play/72596522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-25%2Fa1e3b1ed-5643-8331-81e1-e00c6e632f2c.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/29806624/29806624-1687720319838-417335e5b9629.jpg",
+     "dur": 479,
+     "id": "pd-بودكاستوعي-6"
+    },
+    {
+     "title": "فسولوجية التوتر",
+     "sub": "بودكاست وعي",
+     "src": "https://anchor.fm/s/b241e300/podcast/play/69738143/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-4-3%2Feed254c1-a918-406c-b494-7284df69b6c1.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/29806624/29806624-1683143012996-aca560ac2b1a1.jpg",
+     "dur": 232,
+     "id": "pd-بودكاستوعي-7"
+    },
+    {
+     "title": "قصة أغنية أنثى السنجاب / بودكاست قبل النوم",
+     "sub": "بودكاست قبل النوم",
+     "src": "https://anchor.fm/s/334a35fc/podcast/play/85281406/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-3-11%2F30cc7794-44a5-e8e9-7096-4bb2d66d56f9.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/8505015/8505015-1712845735751-bad28ea84576c.jpg",
+     "dur": 586,
+     "id": "pd-بودكاستقبلال-0"
+    },
+    {
+     "title": "قصة معتز في عزوتنا/ بودكاست قبل النوم",
+     "sub": "بودكاست قبل النوم",
+     "src": "https://anchor.fm/s/334a35fc/podcast/play/78197288/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-5%2F8d06edba-f184-27f8-3589-a913a333b5df.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/8505015/8505015-1699199178808-26d21a86ccbc7.jpg",
+     "dur": 397,
+     "id": "pd-بودكاستقبلال-1"
+    },
+    {
+     "title": "أغنية دوها يا دوها / بودكاست قبل النوم",
+     "sub": "بودكاست قبل النوم",
+     "src": "https://anchor.fm/s/334a35fc/podcast/play/63855729/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-22%2F1650f793-2c74-84ed-50a6-4ab0b1630bda.mp3",
+     "art": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/8505015/8505015-1601772461723-5c64734ad7dca.jpg",
+     "dur": 126,
+     "id": "pd-بودكاستقبلال-2"
+    }
+   ]
+  },
+  {
+   "id": "songs",
+   "title": "أغاني",
+   "sub": "من القنوات الرسمية لشركات الإنتاج على يوتيوب",
+   "kind": "yt",
+   "items": [
+    {
+     "id": "sg-Nr4NCH3mSfE",
+     "title": "رميت نفسك فى حضن",
+     "sub": "Mazzika",
+     "yt": "Nr4NCH3mSfE",
+     "art": "https://i.ytimg.com/vi/Nr4NCH3mSfE/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-j24TtRxF8-U",
+     "title": "عقبالك يوم ميلادك",
+     "sub": "Mazzika",
+     "yt": "j24TtRxF8-U",
+     "art": "https://i.ytimg.com/vi/j24TtRxF8-U/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-fH7IsfLqd-Y",
+     "title": "دا الامل في عنينا والفرح حوالينا",
+     "sub": "Mazzika",
+     "yt": "fH7IsfLqd-Y",
+     "art": "https://i.ytimg.com/vi/fH7IsfLqd-Y/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-I5AN7R8It-g",
+     "title": "بس قلبي لسه خايف",
+     "sub": "Mazzika",
+     "yt": "I5AN7R8It-g",
+     "art": "https://i.ytimg.com/vi/I5AN7R8It-g/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-0SyZeocbEpc",
+     "title": "ونسينا يا حبيبي مين إنت ومين أنا",
+     "sub": "Mazzika",
+     "yt": "0SyZeocbEpc",
+     "art": "https://i.ytimg.com/vi/0SyZeocbEpc/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-sYn3yY1WFeE",
+     "title": "أول مرة تحب يا قلبي و أول يوم أتهنا",
+     "sub": "Mazzika",
+     "yt": "sYn3yY1WFeE",
+     "art": "https://i.ytimg.com/vi/sYn3yY1WFeE/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-v1cKmYXoiII",
+     "title": "من تكون حبيبتي من تكون حبيبتي",
+     "sub": "Mazzika",
+     "yt": "v1cKmYXoiII",
+     "art": "https://i.ytimg.com/vi/v1cKmYXoiII/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-M-eABFAP2lA",
+     "title": "حتى في أحضان الحبايب شوك شوك يا قلبي",
+     "sub": "Mazzika",
+     "yt": "M-eABFAP2lA",
+     "art": "https://i.ytimg.com/vi/M-eABFAP2lA/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-X4cXQb6Ib4c",
+     "title": "قلبي اللى فاتني وعاش معاكم وقال حبايبي",
+     "sub": "Mazzika",
+     "yt": "X4cXQb6Ib4c",
+     "art": "https://i.ytimg.com/vi/X4cXQb6Ib4c/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-6LjxlcQTppE",
+     "title": "تحت القمر غنينا .. وسهرنا وحكينا",
+     "sub": "Mazzika",
+     "yt": "6LjxlcQTppE",
+     "art": "https://i.ytimg.com/vi/6LjxlcQTppE/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-EpAJZRdb4GI",
+     "title": "مرة تانية بردو صدفة",
+     "sub": "Mazzika",
+     "yt": "EpAJZRdb4GI",
+     "art": "https://i.ytimg.com/vi/EpAJZRdb4GI/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-h2rt8HJJ8Qw",
+     "title": "لا انا ولا انت هنعشق تاني",
+     "sub": "Mazzika",
+     "yt": "h2rt8HJJ8Qw",
+     "art": "https://i.ytimg.com/vi/h2rt8HJJ8Qw/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-W-T6X4P-C_w",
+     "title": "و ااااه من الهوا",
+     "sub": "Mazzika",
+     "yt": "W-T6X4P-C_w",
+     "art": "https://i.ytimg.com/vi/W-T6X4P-C_w/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-sqV7MyzGivQ",
+     "title": "كنت عايز اسأله !",
+     "sub": "Mazzika",
+     "yt": "sqV7MyzGivQ",
+     "art": "https://i.ytimg.com/vi/sqV7MyzGivQ/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-h_Bg4uoy93A",
+     "title": "قلبي ليه تخونوه",
+     "sub": "Mazzika",
+     "yt": "h_Bg4uoy93A",
+     "art": "https://i.ytimg.com/vi/h_Bg4uoy93A/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-6Jry5Oljfho",
+     "title": "واهى دنيا بتلعب بينا",
+     "sub": "Mazzika",
+     "yt": "6Jry5Oljfho",
+     "art": "https://i.ytimg.com/vi/6Jry5Oljfho/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-JT6sXCNIj2M",
+     "title": "عاش الى قال",
+     "sub": "Mazzika",
+     "yt": "JT6sXCNIj2M",
+     "art": "https://i.ytimg.com/vi/JT6sXCNIj2M/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-asFil3xfwH8",
+     "title": "زي الهوى يا حبيبي زي الهوى .. واه من الهوى يا حبيبي اه من الهوى",
+     "sub": "Mazzika",
+     "yt": "asFil3xfwH8",
+     "art": "https://i.ytimg.com/vi/asFil3xfwH8/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-6LqMQJegrbI",
+     "title": "تخونوه وعمره ماخانكم ولا اشتكى منكم",
+     "sub": "Mazzika",
+     "yt": "6LqMQJegrbI",
+     "art": "https://i.ytimg.com/vi/6LqMQJegrbI/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-5lL26R1_xZ0",
+     "title": "يفكرون .. يتسالون .. يتهامسون .. يتخيلون",
+     "sub": "Mazzika",
+     "yt": "5lL26R1_xZ0",
+     "art": "https://i.ytimg.com/vi/5lL26R1_xZ0/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-gPelUvq-L6U",
+     "title": "ابكي تحت الليالي والخوف ملو الضلوع",
+     "sub": "Mazzika",
+     "yt": "gPelUvq-L6U",
+     "art": "https://i.ytimg.com/vi/gPelUvq-L6U/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    },
+    {
+     "id": "sg-cqZf4dcWeGI",
+     "title": "كنت عايز أسأله .. هو كمان حس بيها وانشغل",
+     "sub": "Mazzika",
+     "yt": "cqZf4dcWeGI",
+     "art": "https://i.ytimg.com/vi/cqZf4dcWeGI/hqdefault.jpg",
+     "dur": 0,
+     "noEmbed": false
+    }
+   ]
+  }
+ ]
+}
