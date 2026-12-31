@@ -783,6 +783,24 @@
  ],
  "sports": [
   {
+   "id": "sp-pyramids-bankahly-1231",
+   "title": "بيراميدز 1-0 البنك الأهلي",
+   "teams": "بيراميدز × البنك الأهلي",
+   "date": "2026-12-31",
+   "comp": "كأس مصر 2026/2027 — ملخص",
+   "youtube": "AG0T_lPXoAI",
+   "channel": "kora plus"
+  },
+  {
+   "id": "sp-zamalek-inby-1231",
+   "title": "الزمالك 0-1 الشرقية إنبي",
+   "teams": "الزمالك × الشرقية إنبي",
+   "date": "2026-12-31",
+   "comp": "كأس مصر 2026/2027 — ملخص",
+   "youtube": "yTlstrnPfjA",
+   "channel": "kora plus"
+  },
+  {
    "id": "sp-malia-ismaily-1230",
    "title": "مالية كفر الزيات 3-1 الإسماعيلي",
    "teams": "مالية كفر الزيات × الإسماعيلي",
@@ -844,6 +862,24 @@
    "comp": "الدوري المصري — الجولة 13",
    "youtube": "gJhJ1NMwSzg",
    "channel": "kora plus"
+  },
+  {
+   "id": "sp-porto-nacional",
+   "title": "FC Porto vs Nacional",
+   "teams": "بورتو × ناسيونال",
+   "date": "2026-12-28",
+   "comp": "الدوري البرتغالي — ملخص",
+   "youtube": "IOwA7oak1AU",
+   "channel": "beIN SPORTS USA"
+  },
+  {
+   "id": "sp-maritimo-braga",
+   "title": "Maritimo vs Braga",
+   "teams": "ماريتيمو × براغا",
+   "date": "2026-12-28",
+   "comp": "الدوري البرتغالي — ملخص",
+   "youtube": "CdVVclKW7VE",
+   "channel": "beIN SPORTS USA"
   },
   {
    "id": "sp-qanah-suez-r13",
@@ -1572,42 +1608,6 @@
    "comp": "كأس عاصمة مصر — ملخص",
    "youtube": "2hL14_vXPNk",
    "channel": "kora plus"
-  },
-  {
-   "id": "sp-ceramica-mahalla",
-   "title": "سيراميكا كليوباترا 3-0 غزل المحلة",
-   "teams": "سيراميكا كليوباترا × غزل المحلة",
-   "date": "2026-12-02",
-   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
-   "youtube": "ypImsVI8M7Y",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-gouna-sharqia-enppi",
-   "title": "الجونة 0-2 الشرقية إنبي",
-   "teams": "الجونة × الشرقية إنبي",
-   "date": "2026-12-02",
-   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
-   "youtube": "wbl1YQhMyog",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-zed-wadi-degla",
-   "title": "زد 1-1 وادي دجلة",
-   "teams": "زد × وادي دجلة",
-   "date": "2026-12-02",
-   "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
-   "youtube": "HegUxSvdHSE",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-pyramids-future-goals",
-   "title": "أهداف بيراميدز 4-2 مودرن فيوتشر",
-   "teams": "بيراميدز × مودرن فيوتشر",
-   "date": "2026-12-01",
-   "comp": "كأس عاصمة مصر — الجولة 3",
-   "youtube": "L9j4u6BJOfY",
-   "channel": "ON Sport"
   },
   {
    "id": "sp-bein-kvjacu4xlus",
