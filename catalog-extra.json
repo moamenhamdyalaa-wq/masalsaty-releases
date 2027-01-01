@@ -783,6 +783,15 @@
  ],
  "sports": [
   {
+   "id": "sp-ahly-suez-0101",
+   "title": "الأهلي 2-0 منتخب السويس بتروجت",
+   "teams": "الأهلي × منتخب السويس بتروجت",
+   "date": "2027-01-01",
+   "comp": "كأس مصر 2026/2027 — ملخص",
+   "youtube": "jJZ-gSZ3nAg",
+   "channel": "kora plus"
+  },
+  {
    "id": "sp-pyramids-bankahly-1231",
    "title": "بيراميدز 1-0 البنك الأهلي",
    "teams": "بيراميدز × البنك الأهلي",
@@ -1598,15 +1607,6 @@
    "date": "2026-12-03",
    "comp": "كأس عاصمة مصر 2026/2027 — ملخص",
    "youtube": "oIstfeGA3RA",
-   "channel": "kora plus"
-  },
-  {
-   "id": "sp-suez-abuqir-goals",
-   "title": "منتخب السويس بتروجت 0-2 أبو قير للأسمدة",
-   "teams": "منتخب السويس بتروجت × أبو قير للأسمدة",
-   "date": "2026-12-03",
-   "comp": "كأس عاصمة مصر — ملخص",
-   "youtube": "2hL14_vXPNk",
    "channel": "kora plus"
   },
   {
